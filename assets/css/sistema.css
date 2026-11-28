@@ -863,7 +863,7 @@ main > .section:first-child { border-top: 0; margin-top: 0; padding-top: 44px; }
 .footer3 a.footer__press:hover { background: none; color: inherit; }
 .footer3__base { margin: 28px 0 0; padding-top: 16px; border-top: 2px solid var(--ink); font: 400 .9rem var(--font-mono); }
 .miga { font: 700 .75rem/1.4 var(--font-mono); letter-spacing: .08em; text-transform: uppercase; margin: 0 0 14px; }
-.miga a { text-decoration: none; border-bottom: 2px solid var(--ink); }
+.miga a { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
 .miga a:hover { background: var(--accent); color: var(--on-accent); }
 .miga span[aria-hidden] { margin: 0 6px; }
 .miga__2 { font-weight: 400; }
