@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="UTF-8">
+<!-- comun:head-seguridad -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://*.google-analytics.com; connect-src 'self' https://formspree.io https://script.google.com https://script.googleusercontent.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com; img-src 'self' data: https://*.google-analytics.com https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' https://formspree.io;">
+
+<!-- Consentimiento (Google Consent Mode v2): denegado por defecto hasta que el usuario elija -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', { analytics_storage: 'denied', ad_storage: 'denied' });
+</script>
+
+<!-- Google tag (gtag.js) -->
+<script>
+  // gtag.js se carga recién tras la primera interacción (o 4 s): no compite con el primer render.
+  (function () {
+    var done = false;
+    function load() {
+      if (done) return; done = true;
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-631LPGC1XE';
+      document.head.appendChild(s);
+    }
+    ['pointerdown', 'keydown', 'scroll', 'touchstart'].forEach(function (e) {
+      window.addEventListener(e, load, { once: true, passive: true });
+    });
+    window.addEventListener('load', function () { setTimeout(load, 4000); });
+  })();
+</script>
+<script>
+  gtag('js', new Date());
+  gtag('config', 'G-631LPGC1XE');
+</script>
+<!-- Modo sober up: se aplica antes del primer render para que no parpadee -->
+<script>try{if(localStorage.getItem('fc-sober')==='1')document.documentElement.setAttribute('data-sober','')}catch(e){}</script>
+<link rel="stylesheet" href="../assets/css/sober.css">
+<!-- /comun:head-seguridad -->
+
+<meta name="theme-color" id="themeColorMeta" content="#f5f5f3">
+<!-- Anti-flash: aplica el tema guardado (y su theme-color) antes del primer paint -->
+<script>
+(function () {
+  try {
+    var t = localStorage.getItem("fc-theme");
+    if (t) document.documentElement.setAttribute("data-theme", t);
+    var systemDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+    var effective = t || (systemDark ? "dark" : "light");
+    var meta = document.getElementById("themeColorMeta");
+    if (meta) meta.setAttribute("content", effective === "dark" ? "#0b0b0c" : "#f5f5f3");
+  } catch (e) {}
+})();
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>No hay ciencia sin metáforas: el caso del código genético | Diario de un Robot</title>
+<meta name="description" content="El lenguaje científico no es tan frío ni tan literal como parece. De Darwin al ADN, cómo las metáforas abren y limitan lo que vemos.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://ficha.github.io/ensayos/no-hay-ciencia-sin-metaforas.html">
+
+<meta property="og:type" content="article">
+<meta property="og:title" content="No hay ciencia sin metáforas: el caso del código genético | Diario de un Robot">
+<meta property="og:description" content="El lenguaje científico no es tan frío ni tan literal como parece. De Darwin al ADN, cómo las metáforas abren y limitan lo que vemos.">
+<meta property="og:url" content="https://ficha.github.io/ensayos/no-hay-ciencia-sin-metaforas.html">
+<meta property="og:image" content="https://ficha.github.io/assets/img/diario/no-hay-ciencia-sin-metaforas/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Imagen de «No hay ciencia sin metáforas: el caso del código genético»">
+<meta property="article:published_time" content="2026-11-18">
+<meta property="article:modified_time" content="2026-11-29">
+<meta property="article:author" content="Fidel Chaves">
+<meta property="article:tag" content="Ciencia y naturaleza">
+<meta property="article:tag" content="Lenguaje">
+<meta property="article:tag" content="Filosofía">
+<meta name="author" content="Fidel Chaves">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:locale" content="es_AR">
+
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/img/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="../assets/img/favicon-16.png" type="image/png" sizes="16x16">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png" sizes="180x180">
+<link rel="preload" href="../assets/fonts/anton-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/newsreader-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/sistema.css">
+
+<!-- JSON-LD: ensayo/artículo, para buscadores y LLMs -->
+<script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "No hay ciencia sin metáforas: el caso del código genético",
+    "description": "El lenguaje científico no es tan frío ni tan literal como parece. De Darwin al ADN, cómo las metáforas abren y limitan lo que vemos.",
+    "url": "https://ficha.github.io/ensayos/no-hay-ciencia-sin-metaforas.html",
+    "author": {
+      "@type": "Person",
+      "name": "Fidel Chaves",
+      "url": "https://ficha.github.io/"
+    },
+    "datePublished": "2026-11-18",
+    "dateModified": "2026-11-29",
+    "image": "https://ficha.github.io/assets/img/diario/no-hay-ciencia-sin-metaforas/og.jpg",
+    "mainEntityOfPage": "https://ficha.github.io/ensayos/no-hay-ciencia-sin-metaforas.html",
+    "inLanguage": "es-AR",
+    "wordCount": 2006,
+    "keywords": "Ciencia y naturaleza, Lenguaje, Filosofía",
+    "articleSection": "Ciencia y naturaleza",
+    "isPartOf": {
+      "@type": "Blog",
+      "name": "Diario de un Robot",
+      "url": "https://ficha.github.io/ensayos/"
+    },
+    "sameAs": "https://diariodeunrobot.substack.com/p/no-hay-ciencia-sin-metaforas-el-caso"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Blog",
+        "item": "https://ficha.github.io/blog.html"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Diario de un Robot",
+        "item": "https://ficha.github.io/ensayos/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "No hay ciencia sin metáforas: el caso del código genético",
+        "item": "https://ficha.github.io/ensayos/no-hay-ciencia-sin-metaforas.html"
+      }
+    ]
+  }
+]
+</script>
+</head>
+<body data-meta-key="diario" data-keep-meta>
+
+<a class="skip-link" href="#contenido" data-i18n="skipLink">Saltar al contenido</a>
+
+<!-- comun:cookies -->
+<div class="cookie-consent" id="cookieConsent" role="region" aria-label="Cookies">
+  <p class="cookie-consent__message" data-i18n="cookieConsent.message">Uso Google Analytics para entender qué contenido funciona. No hay cookies de publicidad ni venta de datos a terceros.</p>
+  <div class="cookie-consent__actions">
+    <button type="button" class="btn btn--accent" id="cookieAccept" data-i18n="cookieConsent.accept">Aceptar</button>
+    <button type="button" class="btn btn--ghost" id="cookieReject" data-i18n="cookieConsent.reject">Rechazar</button>
+  </div>
+</div>
+<!-- /comun:cookies -->
+
+<!-- comun:header -->
+<header class="site-header">
+  <nav class="nav" aria-label="Navegación principal">
+    <a href="../index.html" class="nav__brand"><span class="spr" aria-hidden="true"><svg width="22" height="24" viewBox="0 0 11 12" shape-rendering="crispEdges"><use href="../assets/img/sprites.svg#s-64ca95e6"/></svg></span>Fidel Chaves</a>
+    <div class="nav__right">
+      <div class="nav__controls">
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="Cambiar a modo oscuro" aria-pressed="false"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M19 13.5A8 8 0 1 1 10.5 5a6.3 6.3 0 0 0 8.5 8.5z"/></svg></button>
+        <button type="button" class="icon-btn" id="langToggle" lang="en" aria-label="Switch to English">EN</button>
+      </div>
+      <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu">
+        <span class="sr-only" data-i18n="nav.openMenu">Abrir menú</span>
+        <span aria-hidden="true">☰</span>
+      </button>
+      <ul class="nav__menu" id="navMenu">
+        <li><a href="../index.html#servicios" data-i18n="nav.work">Trabajo</a></li>
+        <li><a href="../blog.html" data-i18n="nav.writing">Escritos</a></li>
+        <li><a href="../guias/claude/index.html" data-i18n="nav.guide">Guía de Claude</a></li>
+        <li><a href="../index.html#sobre-mi" data-i18n="nav.about">Sobre mí</a></li>
+        <li><a href="../index.html#contacto" class="nav__cta" data-i18n="nav.contact">Contacto</a></li>
+      </ul>
+    </div>
+  </nav>
+</header>
+<!-- /comun:header -->
+
+<main id="contenido">
+  <article class="section wrap--narrow wrap diario">
+    <p class="miga"><a href="../blog.html" data-i18n="crumb.writing">Escritos</a><span aria-hidden="true">›</span><a href="index.html" data-i18n="crumb.essays">Ensayos</a></p>
+    <p class="hero__eyebrow"><a href="index.html">Diario de un Robot</a> · <span data-lang-content="es">18 de noviembre de 2026</span><span data-lang-content="en">November 18, 2026</span></p>
+    <h1 class="diario__titulo">No hay ciencia sin metáforas: el caso del código genético</h1>
+    <p class="section__lead">El lenguaje científico no es tan frío ni tan literal como parece. De Darwin al ADN, cómo las metáforas abren y limitan lo que vemos.</p>
+    <p class="diario__meta">9 <span data-i18n="diario.minutes">min de lectura</span> · <a class="tag" href="index.html#t-ciencia-y-naturaleza">Ciencia y naturaleza</a> <a class="tag" href="index.html#t-lenguaje">Lenguaje</a> <a class="tag" href="index.html#t-filosofia">Filosofía</a></p>
+
+    <p class="diario-aviso" data-lang-content="en">This essay is only available in Spanish for now.</p>
+    <div class="prose prose--diario" lang="es"><p class="capitular">Esta edición es un poco especial. El texto que les comparto a continuación fue publicado originalmente en <em><a href="https://cosechabiotech.com/" target="_blank" rel="noopener noreferrer">Cosecha Biotech</a></em>. Quiero aprovechar para agradecerle a <a href="https://www.linkedin.com/in/camilarusso1/" target="_blank" rel="noopener noreferrer">Camila Russo</a> por la invitación a participar y a todo el medio por el espacio. Pueden leer el <a href="https://cosechabiotech.com/notas/no-hay-ciencia-sin-metaforas/" target="_blank" rel="noopener noreferrer">artículo en su lugar original acá</a>.</p>
+<hr>
+<p>No hay ciencia exenta de metáforas porque no hay habla exenta de metáforas. Es habitual escuchar que las ciencias tienen un lenguaje objetivo, frío, calculado, certero, carente de la multiplicidad de sentidos que tienen los demás géneros literarios. Esto es falso.</p>
+<p>El pensamiento es analogía. Los cimientos de la palabra tienen bases antiguas, asumimos que 300.000 años al menos, como los humanos anatómicamente modernos. Desde esos pasos a través de África parece que acumulamos metáforas de la vida cotidiana.</p>
+<p>Así, según Lakoff y Johnson (1980), lo elevado es lo bueno, lo bajo es lo malo. La luz también es lo bueno, la oscuridad lo malo. El tiempo es concebido como sustancia, como algo hacia lo que vamos o que viene hacia nosotros. El tiempo que nos queda por delante, el tiempo que dejamos atrás. Algunas metáforas parecen estar más arraigadas a nosotros, ser más universales. Otras son específicas de nuestro grupo al punto de no poder ser reconocidas por alguien que no sea de nuestro <em>ingroup</em>.</p>
+<p>Borges (1949) escribe en “La busca de Averroes” sobre las metáforas. Como es habitual, escribe un cuento que parece un ensayo, y ahí describe ese balance que debemos buscar en las metáforas: las habituales son evidentes, clichés que querríamos evitar, como comparar a una mujer con una flor. Por otro lado, las metáforas que solo son comprensibles para la persona que las enuncia implican un grado de subjetividad que vuelve indescifrable el mensaje.</p>
+<p>La ciencia no está exenta de sus metáforas; la biología, en particular, tampoco. Cuando Darwin habla del árbol de la vida, es una metáfora. Cuando aprendemos las vías metabólicas y las rutas de señalización: metáforas. Cuando hablamos del ADN como el manual de instrucciones, la receta de cocina o el código genético: metáforas, metáforas, metáforas.</p>
+<p>Uno creería que no hay daño en la metáfora en un sentido estricto, más allá de las confusiones que podemos encontrar. Es el caso, por ejemplo, de términos físicos que eluden la definición: el calor. Sí, las ciencias tienen dificultades para definir el calor sin generar inconsistencias o dejar cosas fuera. Si me permito el salto a las ciencias formales, este problema de la termodinámica tiene su paralelismo en la aritmética de Gödel, quien ya había previsto que todo sistema completo iba a tener inconsistencias y todo sistema libre de inconsistencias iba a ser incompleto.</p>
+<p>Las metáforas, como las definiciones, abren y limitan el campo de lo perceptivo. Como la primera vez que pude ver células cuando me enseñaron a verlas. El ojo siempre está cargado de teoría: es la tesis de la carga teórica de la observación (Hanson, 1958; también Popper, 1959; Feyerabend, 1975; la lista continúa). La percepción no solo está limitada por nuestra biología, también lo está por nuestro conocimiento.</p>
+<p>Hoy quiero detenerme en una metáfora en particular: la analogía digital con el código genético. La genética tiene de base una metáfora informacional: en este modelo sus bases nitrogenadas son descritas como letras (A, T, C, G) que componen zonas codificantes, promotoras, reguladoras, <em>stop</em>, repetitivas, etc. A un nivel mayor, esta secuencia de código alojada en un soporte (los cromosomas) se transcribe a su primo hermano, el ARN, y luego se traduce a su primo lejano, las proteínas (simplificando el modelo).</p>
+<p>Según esta metáfora y la concepción mendeliana, la relación es lineal: un gen da un rasgo o una característica específica. Es habitual en los colegios escuchar hablar del gen del color de ojos, del gen de la altura, del gen de tal o cual enfermedad. Sin embargo, los genes que pueden mostrarse uno a uno con una característica son menos de los que pensamos. Genotipo y fenotipo no tienen una conexión lineal entre sí. Para ser por un momento abogado del diablo, hay quienes dirían que código y determinismo son cosas separadas (Maynard Smith, 2000), pero creo que están lo suficientemente ligadas para ahorrarnos esa distinción por esta vez.</p>
+<p>A pesar de que en clase solemos estudiar cómo los genes interactúan entre sí (epistasis o herencia poligénica), cómo un gen puede afectar varios rasgos (pleiotropía) y cómo el ambiente los afecta, poco llega de eso a la mayoría y el imaginario popular se focaliza en el determinismo más sencillo (Dar-Nimrod y Heine, 2011; Nelkin y Lindee, 1995). La epigenética apenas es mencionada y suele ser cooptada por gurús y chantas de la biodecodificación y la memoria del agua.</p>
+<p>Una analogía se vuelve notoria por sus límites y los lugares donde falla. Por ejemplo, la típica duda cuando, de padres de ojos celestes, uno sale con ojos marrones, o al revés, padres de ojos marrones que tienen hijos de ojos claros. Acá la metáfora informacional llega a uno de sus límites. El color de ojos es poligénico (depende de varios genes), por eso padres de ojos celestes pueden tener un hijo de ojos marrones, algo que los genetistas saben hace más de cien años (SubAnima, 2023): un buen contraejemplo de la regla escolar de los cuadros de Punnett que se presenta demasiado determinista. Lo mismo pasa con la propensión a ciertas enfermedades y con la calvicie.</p>
+<p>El código falla como representación por ser demasiado estático, demasiado lineal, demasiado determinista. La analogía simplifica por demás algo que en su complejidad escapa del sencillo causa-efecto. Una tirada de bagatela o de <em>pachinko</em> sería una mejor metáfora de la genética. Con la casinificación de todas las actividades humanas, quizás incluso sea más fácil de comprender. Los genes alteran nuestras probabilidades de tal o cual cosa; suben y bajan los porcentajes; sobre eso actúan el ambiente y la suerte. Los condicionantes no son estrictos, sino más bien <em>nudges</em> en tal o cual dirección.</p>
+<p>La imagen no es del todo mía. Conrad Waddington (1957) propuso pensar los genes como un terreno con pendientes y valles por donde baja una canica: el rasgo es el valle donde termina y el ambiente puede darle un empujón en el camino (SubAnima, 2023). Cómo enseñamos ciencia tiene resultados diferentes, por ejemplo, Annie Jamieson y Greg Radick (2017) compararon un curso de genética que parte de Mendel con otro que parte de las críticas de Weldon y solo en el segundo bajaron las ideas deterministas de los estudiantes.</p>
+<p>Hay mucho por decir sobre la comprensión de la estadística y la probabilidad. Ausente en la formación de la mayoría, genera dificultades para comprender la distribución de rasgos, las chances de contraer enfermedades o el verdadero peligro de exponerse a riesgos carcinogénicos, de accidentes o de salud. Quizás pedimos mucho al cerebro de esta rama específica de simios que somos los humanos.</p>
+<p>No se puede hablar sin metáforas: pensar es hacer analogías, es abstraer semejanzas y diferencias, es tender puentes entre conceptos y separar con análisis lo que parece unido. Nuestros antepasados nos dejaron una lengua plagada de metáforas y metonimias y poca tendencia natural a la alfabetización estadística, con mentes propensas a ver causas y consecuencias sencillas, a ver agentes con deseos donde no los hay, a explicar el mundo de forma determinista en un universo que descubrimos cada vez más caótico. La metáfora informacional de la genética puede estar llegando a su límite, pero, como Indiana Jones en <em>Los cazadores del arca perdida</em> (Spielberg, 1981), solo queda cambiar un ídolo por otro con la esperanza de que sea mejor.</p>
+<hr>
+<p>La escritura sigue siendo un refugio en unos meses que me tienen acelerado, de mejor humor (con algo de ayuda química) y con menos rumia (definitivamente con ayuda química). Mis neurotransmisores, receptores o los caminos neuronales (tendría que haber prestado más atención en neuro) están volviendo a un estilo tolerable de procesamiento. Los proyectos se hacen, avanzo con cosas y la inercia hace más fácil llevar la piedra de Sísifo (ya deben estar hartos de que use una y otra vez la misma metáfora)</p>
+<figure class="diario-fig"><img loading="lazy" decoding="async" width="1200" height="240" alt="" src="../assets/img/diario/no-hay-ciencia-sin-metaforas/01.webp"></figure>
+<p>Seguí con mis proyectos y espero que les interesen. Me dediqué a aprender desarrollo web y construí <a href="https://galera.com.ar/" target="_blank" rel="noopener noreferrer">https://galera.com.ar/</a> un sitio web para profesionales del libro que nació a partir de Cursada, el gestor que había armado para la facultad. Cada vez me emociona más lo que estoy armando, sobre todo con la cantidad de mensajes de agradecimiento que estuve recibiendo, no hay nada tan lindo como sentirse útil.</p>
+<figure class="diario-fig"><img loading="lazy" decoding="async" width="1200" height="240" alt="Alias: fidel.mercado" src="../assets/img/diario/no-hay-ciencia-sin-metaforas/02.webp"><figcaption>Alias: fidel.mercado</figcaption></figure>
+<p><a href="http://ficha.github.io" target="_blank" rel="noopener noreferrer">ficha.github.io</a> sigue siendo mi sitio web y pasó a conseguirme mi primer cliente (¡Yay!). Si te interesa estoy armando sitios webs de varios rubros distintos, podés enviarme un mail a fidelchaves96@gmail.com y vemos juntos si te puedo ayudar con tu proyecto.</p>
+<figure class="diario-fig"><img loading="lazy" decoding="async" width="1200" height="240" alt="" src="../assets/img/diario/no-hay-ciencia-sin-metaforas/03.webp"></figure>
+<p>Como la vez pasada, dejé bastante documentado mi uso de la IA y cómo otras personas pueden aprovecharla en estas guías gratuitas. Pronto se vienen nuevas issues con mis últimos aprendizajes de seguridad y three.js: <a href="https://ficha.github.io/guias/claude/" target="_blank" rel="noopener noreferrer">https://ficha.github.io/guias/claude/</a>.</p>
+<p>Espero que estés pudiendo soportar la humedad, yo definitivamente no.</p>
+<p>Nos leemos en la próxima entrega.</p>
+<p>Fidel</p>
+<figure class="diario-fig"><img loading="lazy" decoding="async" width="1514" height="2051" alt="By DanielJFairbanks - Own work, CC BY 4.0, https://commons.wikimedia.org/wiki/Special:Redirect/page/148668878" src="../assets/img/diario/no-hay-ciencia-sin-metaforas/04.webp"><figcaption>By DanielJFairbanks - Own work, CC BY 4.0, https://commons.wikimedia.org/wiki/Special:Redirect/page/148668878</figcaption></figure>
+<h2>Fuentes</h2>
+<blockquote>
+<p>Ball, P. (2026, 9 de octubre). How does life unfold? A landscape metaphor comes into its own. <em>Quanta Magazine</em>. https://quantamagazine.org/how-does-life-unfold-a-landscape-metaphor-comes-into-its-own-20261009</p>
+<p>Bergstrom, C. T., y Rosvall, M. (2011). The transmission sense of information. <em>Biology &amp; Philosophy, 26</em>(2), 159–176. https://doi.org/10.1007/s10539-009-9180-z</p>
+<p>Borges, J. L. (1949). <em>El Aleph</em>. Losada.</p>
+<p>Dar-Nimrod, I., y Heine, S. J. (2011). Genetic essentialism: On the deceptive determinism of DNA. <em>Psychological Bulletin, 137</em>(5), 800–818. https://doi.org/10.1037/a0021860</p>
+<p>Feyerabend, P. (1975). <em>Against method: Outline of an anarchistic theory of knowledge</em>. New Left Books.</p>
+<p>Griffiths, P. E. (2001). Genetic information: A metaphor in search of a theory. <em>Philosophy of Science, 68</em>(3), 394–412. https://doi.org/10.1086/392891</p>
+<p>Hanson, N. R. (1958). <em>Patterns of discovery: An inquiry into the conceptual foundations of science</em>. Cambridge University Press.</p>
+<p>Huang, S. (2012). The molecular and mathematical basis of Waddington’s epigenetic landscape: A framework for post-Darwinian biology? <em>BioEssays, 34</em>(2), 149–157. https://doi.org/10.1002/bies.201100031</p>
+<p>Jamieson, A., y Radick, G. (2017). Genetic determinism in the genetics curriculum: An exploratory study of the effects of Mendelian and Weldonian emphases. <em>Science &amp; Education, 26</em>(10), 1261–1290. https://doi.org/10.1007/s11191-017-9900-8</p>
+<p>Keller, E. F. (2000). <em>The century of the gene</em>. Harvard University Press.</p>
+<p>Lakoff, G., y Johnson, M. (1980). <em>Metaphors we live by</em>. University of Chicago Press.</p>
+<p>Maynard Smith, J. (2000). The concept of information in biology. <em>Philosophy of Science, 67</em>(2), 177–194. https://doi.org/10.1086/392768</p>
+<p>Nelkin, D., y Lindee, M. S. (1995). <em>The DNA mystique: The gene as a cultural icon</em>. W. H. Freeman.</p>
+<p>Pigliucci, M., y Boudry, M. (2011). Why machine-information metaphors are bad for science and science education. <em>Science &amp; Education, 20</em>(5–6), 453–471. https://doi.org/10.1007/s11191-010-9267-6</p>
+<p>Popper, K. R. (1959). <em>The logic of scientific discovery</em>. Hutchinson.</p>
+<p>Shea, N. (2007). Representation in the genome and in other inheritance systems. <em>Biology &amp; Philosophy, 22</em>(3), 313–331. https://doi.org/10.1007/s10539-006-9046-6</p>
+<p>Spielberg, S. (Director). (1981). <em>Los cazadores del arca perdida</em> [Película]. Lucasfilm.</p>
+<p>SubAnima. (2023, 20 de enero). <em>You’ve been lied to about genetics</em> [Video]. YouTube.</p>
+<p>Waddington, C. H. (1957). <em>The strategy of the genes: A discussion of some aspects of theoretical biology</em>. George Allen &amp; Unwin.</p>
+</blockquote></div>
+    
+    <div class="cierre">
+    <section class="diario-seguir" aria-labelledby="seguirTitulo">
+      <h2 id="seguirTitulo" data-i18n="diario.keepReading">Seguir leyendo</h2>
+      <ul class="diario-rels"><li class="diario-rel"><a href="sos-o-estas.html"><span class="diario-rel__tema"><span data-lang-content="es">Mismo tema: Ciencia y naturaleza</span><span data-lang-content="en">Same topic: Ciencia y naturaleza</span></span><span class="diario-rel__t">¿Sos o estás?</span><span class="diario-rel__m">16 de octubre de 2024 · 5 min</span></a></li><li class="diario-rel"><a href="que-es-el-metodo-cientifico.html"><span class="diario-rel__tema"><span data-lang-content="es">Mismo tema: Ciencia y naturaleza</span><span data-lang-content="en">Same topic: Ciencia y naturaleza</span></span><span class="diario-rel__t">¿Qué es el método científico?</span><span class="diario-rel__m">25 de octubre de 2020 · 8 min</span></a></li><li class="diario-rel"><a href="carta-de-amor-al-castellano.html"><span class="diario-rel__tema"><span data-lang-content="es">Mismo tema: Ciencia y naturaleza</span><span data-lang-content="en">Same topic: Ciencia y naturaleza</span></span><span class="diario-rel__t">Carta de amor al castellano</span><span class="diario-rel__m">1 de noviembre de 2020 · 5 min</span></a></li></ul>
+      <nav class="diario-nav" aria-label="Ensayo anterior y siguiente"><a class="diario-nav__prev" href="el-maldito-don-de-la-palabra.html"><span data-i18n="diario.prev">← Anterior</span><b>El maldito don de la palabra</b></a></nav>
+    </section>
+
+    <section class="cierre__sub" aria-labelledby="subTitulo">
+      <h2 id="subTitulo"><span data-lang-content="es">Un ensayo por semana, en tu mail.</span><span data-lang-content="en">One essay a week, in your inbox.</span></h2>
+      <p><span data-lang-content="es">Escribo ficción y ensayo desde 2020. Si te gustó este, el próximo llega a tu casilla.</span><span data-lang-content="en">I've been writing fiction and essays since 2020. If you liked this one, the next lands in your inbox.</span></p>
+      <div><a class="btn btn--accent" href="https://diariodeunrobot.substack.com/" target="_blank" rel="noopener noreferrer"><span data-lang-content="es">Suscribirme al newsletter</span><span data-lang-content="en">Subscribe to the newsletter</span></a></div>
+    </section>
+
+    <p class="cierre__cafe"><a href="https://cafecito.app/fidelchaves" target="_blank" rel="noopener noreferrer"><span data-lang-content="es">Si te sirvió, invitame un cafecito.</span><span data-lang-content="en">If this was useful, buy me a coffee.</span></a></p>
+    <p class="cierre__nota"><span data-lang-content="es">Versión corregida para el sitio.</span><span data-lang-content="en">Revised version for the site.</span> <a href="https://diariodeunrobot.substack.com/p/no-hay-ciencia-sin-metaforas-el-caso" target="_blank" rel="noopener noreferrer"><span data-lang-content="es">Original en Substack</span><span data-lang-content="en">Original on Substack</span></a>, <span data-lang-content="es">18 de noviembre de 2026</span><span data-lang-content="en">November 18, 2026</span>.</p>
+    </div>
+  </article>
+</main>
+
+<!-- comun:footer -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer3">
+      <nav aria-labelledby="footConocerme">
+        <h2 id="footConocerme" data-i18n="footer.know">Conocerme</h2>
+        <ul>
+          <li><a href="../cv.html">CV</a></li>
+          <li><a class="footer__press" href="../press-kit.html">Press kit</a></li>
+        </ul>
+      </nav>
+      <nav aria-labelledby="footSeguirme">
+        <h2 id="footSeguirme" data-i18n="footer.follow">Seguirme</h2>
+        <ul>
+          <li><a href="https://diariodeunrobot.substack.com/" target="_blank" rel="noopener noreferrer">Newsletter: Diario de un Robot</a></li>
+          <li><a href="https://www.linkedin.com/in/fidel-chaves" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          <li><a href="https://www.instagram.com/fidelchaves/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+        </ul>
+      </nav>
+      <nav aria-labelledby="footMas">
+        <h2 id="footMas" data-i18n="footer.more">Más</h2>
+        <ul>
+          <li><a class="footer__tm" href="../maquina-del-tiempo.html" data-i18n="footer.timeMachine">Máquina del tiempo</a></li>
+          <li><a class="footer__arcade" href="../arcade.html" data-i18n="footer.arcade">La guardería (arcade)</a></li>
+          <li><a href="../cursada/">Cursada</a></li>
+          <li><a href="https://cafecito.app/fidelchaves" target="_blank" rel="noopener noreferrer">Cafecito</a></li>
+        </ul>
+      </nav>
+    </div>
+    <p class="footer3__base">© <span id="year">2026</span> Fidel Chaves · Buenos Aires, Argentina · <a href="../privacidad.html"><span data-lang-content="es">Privacidad</span><span data-lang-content="en" lang="en">Privacy</span></a></p>
+    <button type="button" class="pocion" data-creature="pocion" data-px="3" aria-label="Drink me" aria-haspopup="dialog"><span class="pocion__tag" aria-hidden="true">DRINK ME</span></button>
+  </div>
+</footer>
+<!-- /comun:footer -->
+
+<script src="../assets/js/main.js" defer></script>
+<script src="../assets/js/sistema.js" defer></script>
+</body>
+</html>
