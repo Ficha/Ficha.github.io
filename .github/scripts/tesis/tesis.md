@@ -170,7 +170,7 @@ Para entender la postura fenomenalista y su relación con las teorías científi
 
 #### Monismo y pluralismo
 
-Para nuestro análisis, es necesario definir tanto la postura monista como la pluralista en el ámbito ontológico. Estas dos posiciones son contrarias. Desde el punto de vista monista la realidad última es una sola, única. En oposición, para el pluralismo el mundo está compuesto de varias realidades que pueden ser consideradas independientes o interrelacionadas (Hessen, 1925/1967).
+Para nuestro análisis, es necesario definir tanto la postura monista como la pluralista en el ámbito ontológico. Estas dos posiciones son contrarias. Desde el punto de vista monista la realidad última es una sola, única. En oposición, para el pluralismo el mundo está compuesto de varias realidades que pueden ser consideradas independientes o interrelacionadas (definición tomada con libertad a partir de Hessen, 1925/1967, y de Lombardi y Pérez Ransanz, 2012).
 
 #### Pluralismo ontológico de raíz kantiana
 
