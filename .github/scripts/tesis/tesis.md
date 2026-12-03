@@ -128,7 +128,7 @@ Por último, se confeccionó una tabla por cada una de las disciplinas estudiada
 
 *Si las puertas de la percepción se depurasen, todo aparecería a los hombres como realmente es: infinito. Pues el hombre se ha encerrado en sí mismo hasta ver todas las cosas a través de las estrechas rendijas de su caverna.*
 
-William Blake, *The Marriage of Heaven and Hell* (1790-1793/1975)
+William Blake, *The Marriage of Heaven and Hell* (1790-1793/1975), traducción propia
 
 A continuación se desarrollan las propuestas teóricas que enmarcan nuestro trabajo. El marco conceptual y de interpretación asumido no fue formulado originalmente para las ciencias históricas de la vida y los problemas que ellas estudian, sino que se nutre de propuestas de autores provenientes principalmente de la filosofía de la ciencia. Se consideran propuestas que aportan categorías que, dada su transversalidad, resultan útiles para analizar problemas científicos complejos como la DA. La delimitación de este marco teórico no intenta resolver de forma definitiva a favor de una u otra posibilidad de entender el conocimiento, sino que permite identificar posturas tomadas y explicitar los presupuestos asumidos por autores de diversos campos del saber. Las definiciones provienen entonces de cada autor original, pero los nexos con la domesticación son originales de esta tesis.
 
@@ -144,7 +144,7 @@ En este contexto, se plantea la necesidad de metaanalizar epistemológica y onto
 
 La ontología es la rama de la filosofía que estudia conceptos como la existencia, el ser y la realidad. Incluye las preguntas sobre cómo se agrupan las entidades en categorías básicas y cuáles de estas entidades existen en el nivel más fundamental. En este contexto, se consideró central indagar las posturas asumidas por los investigadores sobre la DA: ¿lo consideran un hecho real y único ocurrido en la historia de los pueblos humanos, o un fenómeno plural? Esta pregunta requiere incorporar un marco teórico específico, proveniente de la filosofía de la ciencia, que aporta las categorías necesarias para el análisis propuesto. Entre ellas, se presentarán las nociones de realidad, de verdad y de conocimiento. Dentro de las posturas realistas, se utilizaron dos clases: por una parte, el realismo ingenuo o metafísico y, por otra, el realismo fenomenológico.
 
-Johannes Hessen (1925) recupera dos posturas filosóficas en torno a la posibilidad de conocimiento, su origen y su esencia: el fenomenalismo en contraposición al realismo. Se usará el fenomenalismo como postura guía sobre la cual se monta la tesis de Olimpia Lombardi y el realismo como el *status quo* habitualmente asumido.
+Johannes Hessen (1925/1967) recupera dos posturas filosóficas en torno a la posibilidad de conocimiento, su origen y su esencia: el fenomenalismo en contraposición al realismo. Se usará el fenomenalismo como postura guía sobre la cual se monta la tesis de Olimpia Lombardi y el realismo como el *status quo* habitualmente asumido.
 
 #### El realismo
 
@@ -170,7 +170,7 @@ Para entender la postura fenomenalista y su relación con las teorías científi
 
 #### Monismo y pluralismo
 
-Para nuestro análisis, es necesario definir tanto la postura monista como la pluralista en el ámbito ontológico. Estas dos posiciones son contrarias. Desde el punto de vista monista la realidad última es una sola, única. En oposición, para el pluralismo el mundo está compuesto de varias realidades que pueden ser consideradas independientes o interrelacionadas (Hessen, 1925).
+Para nuestro análisis, es necesario definir tanto la postura monista como la pluralista en el ámbito ontológico. Estas dos posiciones son contrarias. Desde el punto de vista monista la realidad última es una sola, única. En oposición, para el pluralismo el mundo está compuesto de varias realidades que pueden ser consideradas independientes o interrelacionadas (Hessen, 1925/1967).
 
 #### Pluralismo ontológico de raíz kantiana
 
@@ -228,7 +228,7 @@ A pesar de creer que cada nivel de complejidad necesita del inferior como sustra
 
 Esta separación entre los diferentes niveles es más evidente en la física, como plantea Lombardi. Así, la termodinámica macroscópica no se vio afectada por los cambios de paradigma en los niveles microscópicos. Sean explicados por el calórico o no, su prueba empírica y su poder de predicción son independientes del supuesto “nivel inferior”.
 
-El problema es que las ciencias de la vida, haciendo un recorte arbitrario desde el nivel molecular hacia arriba, tienen un nivel de interdependencia que quizás la física no posee. De este modo, para un biólogo es prácticamente imposible pensar en ontologías donde la organización celular esté disociada del sustrato genético o que las características de los individuos escapen a la selección natural. Como veremos a través de la domesticación, el terreno de la vida implica necesariamente un diálogo entre disciplinas, o al menos un claro dibujo de fronteras (Wittgenstein, 2010).
+El problema es que las ciencias de la vida, haciendo un recorte arbitrario desde el nivel molecular hacia arriba, tienen un nivel de interdependencia que quizás la física no posee. De este modo, para un biólogo es prácticamente imposible pensar en ontologías donde la organización celular esté disociada del sustrato genético o que las características de los individuos escapen a la selección natural. Como veremos a través de la domesticación, el terreno de la vida implica necesariamente un diálogo entre disciplinas, o al menos un claro dibujo de fronteras (cf. Wittgenstein, 1921/2010, 4.112).
 
 Un fenómeno actual en las disciplinas científicas es la hiperespecialización de los investigadores. Mientras las carreras se alargan y complejizan, también aumenta el grado de especificidad dentro de los temas, así hay quienes pueden dedicar toda su carrera a un género taxonómico, un camino metabólico o el estudio de un sitio arqueológico. Lo preciso de un tema no habla de su tamaño, ya que el conocimiento obtenible en cada uno de esos tópicos es potencialmente infinito. El problema quizás radica en la falta de investigadores que hablen dos idiomas, que tengan un pie en dos disciplinas o más, y sean capaces de traducir conceptos de un lado al otro. Así como una buena traducción se logra con un traductor, es posible que la única manera de conseguir un diálogo fructífero entre disciplinas sea apostando por más investigadores generalistas que funcionen como embajadores entre ontologías al poder manejar ambas perspectivas.
 
@@ -341,7 +341,7 @@ Por otro lado, algunas voces explicitan el pluralismo presente dentro de la disc
 
 ### Escenarios sobre origen y proceso de domesticación animal
 
-La arqueología es la ciencia que estudia los cambios producidos en las sociedades pasadas o actuales (Renfrew y Bahn, 2014). Su principal fuente de evidencia son restos materiales dispersos en el territorio y conservados en el tiempo. Esta puede ser considerada como un subcampo de la antropología (Haviland et al., 2017), pero, debido a las distinciones establecidas al comienzo de este trabajo, fue considerada como una disciplina aparte ya que presentaba diferencias en cuanto al abordaje de la DA, con respecto a los trabajos provenientes de la antropología cultural. La arqueología entonces estudia tanto la prehistoria como la historia humana, y la domesticación animal como hecho o fenómeno de la historia humana entra pues dentro de su área de estudios. “Este estudio puede ser llamado zooarqueología” (o similar) (Frantz et al., 2016; M. Price et al., 2017; Vigne, 2011) o simplemente arqueología (Zeder, 2006, 2012b, 2012a).
+La arqueología es la ciencia que estudia los cambios producidos en las sociedades pasadas o actuales (Renfrew y Bahn, 2014). Su principal fuente de evidencia son restos materiales dispersos en el territorio y conservados en el tiempo. Esta puede ser considerada como un subcampo de la antropología (Haviland et al., 2008), pero, debido a las distinciones establecidas al comienzo de este trabajo, fue considerada como una disciplina aparte ya que presentaba diferencias en cuanto al abordaje de la DA, con respecto a los trabajos provenientes de la antropología cultural. La arqueología entonces estudia tanto la prehistoria como la historia humana, y la domesticación animal como hecho o fenómeno de la historia humana entra pues dentro de su área de estudios. “Este estudio puede ser llamado zooarqueología” (o similar) (Frantz et al., 2016; M. Price et al., 2017; Vigne, 2011) o simplemente arqueología (Zeder, 2006, 2012b, 2012a).
 
 Al igual que en la antropología, no se pudo identificar un escenario consensuado entre los especialistas que pueda explicar todos los casos de domesticación, tanto desde un punto de vista de las sociedades humanas domesticadoras como de los animales domesticados (Larson y Fuller, 2014; Zeder, 2012b). Sin embargo, sí hay una definición bastante consensuada, o al menos usada por muchos especialistas, según se detalla más abajo en los supuestos epistemológicos.
 
@@ -396,7 +396,7 @@ Por otro lado, Zeder (2012c), cuya mirada retomaremos más adelante, directament
 
 ### Escenarios sobre origen y proceso de domesticación animal
 
-La genética es un área de estudio dentro de la biología que tiene como objetivo entender y explicar las propiedades del material genético a varios niveles, cuyo espectro va desde las células hasta las poblaciones (Suzuki et al., 1994). La genética analiza los genes en todos sus aspectos. En este sentido, las distintas ramas de esta disciplina se especializan, aunque a veces resulten fronteras difusas, en el estudio de alguna propiedad de los genes a través de su variación, por ejemplo, Dividir en dos oraciones o pasar a enumeración con punto y coma (Ib.).
+La genética es un área de estudio dentro de la biología que tiene como objetivo entender y explicar las propiedades del material genético a varios niveles, cuyo espectro va desde las células hasta las poblaciones (Suzuki et al., 1992). La genética analiza los genes en todos sus aspectos. En este sentido, las distintas ramas de esta disciplina se especializan, aunque a veces resulten fronteras difusas, en el estudio de alguna propiedad de los genes a través de su variación, por ejemplo, Dividir en dos oraciones o pasar a enumeración con punto y coma (Ib.).
 
 Más allá del estudio estructural del ADN, la genética busca, entre otras cuestiones, dilucidar la base genética de las características fenotípicas a todos los niveles posibles. Esta búsqueda de asociación entre genotipo y fenotipo permite incorporar la DA dentro del espectro de objetos estudiados por esta disciplina ya que asume que los organismos domesticados constituyen un fenotipo cuya base genética se puede dilucidar. Existe, desde hace algunas décadas, una extensa cantidad de trabajos publicados que estudian la DA desde esta perspectiva.
 
@@ -553,7 +553,7 @@ Este trabajo consistió en un metaanálisis de los modos de construir escenarios
 
 Las publicaciones seleccionadas fueron analizadas a partir de la identificación de definiciones de domesticación animal, las evidencias consideradas para su estudio, las escalas geográficas y temporales para concebir el fenómeno, los lineamientos teóricos para la interpretación de los patrones estudiados, y la identificación de posturas ontológicas monistas y pluralistas.
 
-En primer lugar, en el plano más general, se han podido identificar dos elementos transversales a todas las disciplinas indagadas. Por una parte, la domesticación es concebida como un proceso gradual. Por otra parte, la división doméstico/salvaje es una dicotomía semántica que organiza el conocimiento sobre la DA (Cruse, 1986). Como denominador común a las cuatro disciplinas analizadas, encontramos que con el tiempo se abandonó la noción de categorías excluyentes por la de un proceso gradual. Así, estos dos términos no serían complementarios (verdadero/falso, vivo/muerto) y excluyentes el uno del otro, sino que se trataría de antónimos (largo/corto, rápido/lento, frío/caliente). Al considerarlos de este modo, el par animal doméstico / animal salvaje se presenta como una gradación. Por lo tanto, no superan la prueba de la negación: un animal no doméstico no es necesariamente salvaje, y un animal no salvaje no es necesariamente doméstico. Se retoma entonces la idea de que los términos “salvaje” y “doméstico”, muchas veces interpretados como complementarios, en realidad describen los extremos de un proceso y no una dicotomía simple. El cambio de conceptualización a través de los años ha permitido, de la mano de esta gradación semántica, incorporar modos de domesticación diferentes y así ampliar su fenomenología, la cual queda evidenciada con el metaanálisis epistémico y ontológico que ha sido realizado en este trabajo.
+En primer lugar, en el plano más general, se han podido identificar dos elementos transversales a todas las disciplinas indagadas. Por una parte, la domesticación es concebida como un proceso gradual. Por otra parte, la división doméstico/salvaje es una dicotomía semántica que organiza el conocimiento sobre la DA (Cruse, 1986). Como consenso general en las cuatro disciplinas analizadas, encontramos que con el tiempo se abandonó la noción de categorías excluyentes por la de un proceso gradual. Así, estos dos términos no serían complementarios (verdadero/falso, vivo/muerto) y excluyentes el uno del otro, sino que se trataría de antónimos (largo/corto, rápido/lento, frío/caliente). Al considerarlos de este modo, el par animal doméstico / animal salvaje se presenta como una gradación. Por lo tanto, no superan la prueba de la negación: un animal no doméstico no es necesariamente salvaje, y un animal no salvaje no es necesariamente doméstico. Se retoma entonces la idea de que los términos “salvaje” y “doméstico”, muchas veces interpretados como complementarios, en realidad describen los extremos de un proceso y no una dicotomía simple. El cambio de conceptualización a través de los años ha permitido, de la mano de esta gradación semántica, incorporar modos de domesticación diferentes y así ampliar su fenomenología, la cual queda evidenciada con el metaanálisis epistémico y ontológico que ha sido realizado en este trabajo.
 
 Desde el plano epistemológico, se obtuvo una caracterización general de la DA según cada uno de los campos disciplinares analizados. Retomamos entonces a modo de resumen la definición más citada dentro de cada disciplina:
 
@@ -679,11 +679,15 @@ Girdland Flink, L., Allen, R., Barnett, R., Malmström, H., Peters, J., Eriksson
 
 Gould, S. J. (1982). Darwinism and the expansion of evolutionary theory. *Science*, *216*(4544), 380-387. https://doi.org/10.1126/science.7041256
 
+Gould, S. J. (1989). Punctuated equilibrium in fact and theory. *Journal of Social and Biological Structures*, *12*(2-3), 117-136. https://doi.org/10.1016/0140-1750(89)90040-7
+
 Gould, S. J. (1994). Tempo and mode in the macroevolutionary reconstruction of Darwinism. *Proceedings of the National Academy of Sciences*, *91*(15), 6764-6771. https://doi.org/10.1073/pnas.91.15.6764
 
 Gould, S. J. (2002). *The structure of evolutionary theory*. Harvard University Press. https://doi.org/10.4159/9780674417922
 
-Haviland, W. A., Prins, H. E. L., McBride, B., & Walrath, D. (2017). *Cultural anthropology: The human challenge* (15.ª ed.). Cengage Learning.
+Haviland, W. A., Prins, H. E. L., Walrath, D., & McBride, B. (2008). *Cultural anthropology: The human challenge* (12.ª ed.). Thomson Wadsworth.
+
+Hessen, J. (1967). *Teoría del conocimiento* (J. Gaos, Trad.; 8.ª ed.). Losada. (Obra original publicada en 1925)
 
 Irving-Pease, E. K., Ryan, H., Jamieson, A., Dimopoulos, E. A., Larson, G., & Frantz, L. A. F. (2018). Paleogenomics of Animal Domestication. En C. Lindqvist & O. P. Rajora (Eds.), *Paleogenomics: Genome-Scale Analysis of Ancient DNA* (pp. 225-272). Springer International Publishing. https://doi.org/10.1007/13836_2018_55
 
@@ -767,6 +771,8 @@ Sossinka, R. (1982). Domestication in birds. En D. S. Farner, J. R. King, & K. C
 
 Stahl, P. W. (2008). Animal Domestication in South America. En H. Silverman & W. H. Isbell (Eds.), *The Handbook of South American Archaeology* (pp. 121-130). Springer New York. https://doi.org/10.1007/978-0-387-74907-5_8
 
+Suzuki, D. T., Griffiths, A. J. F., Miller, J. H., & Lewontin, R. C. (1992). *Introducción al análisis genético* (4.ª ed.). Interamericana-McGraw-Hill.
+
 Terrell, J. E., Hart, J. P., Barut, S., Cellinese, N., Curet, A., Denham, T., Kusimba, C. M., Latinis, K., Oka, R., Palka, J., Pohl, M. E. D., Pope, K. O., Williams, P. R., Haines, H., & Staller, J. E. (2003). Domesticated Landscapes: The Subsistence Ecology of Plant and Animal Domestication. *Journal of Archaeological Method and Theory*, *10*(4), 323-368. https://doi.org/10.1023/B:JARM.0000005510.54214.57
 
 Thomas, K. (1983). *Man and the natural world: A history of the modern sensibility*. Pantheon Books.
@@ -784,6 +790,8 @@ Walker, M., Johnsen, S., Rasmussen, S. O., Steffensen, J.-P., Popp, T., Gibbard,
 Warmuth, V., Eriksson, A., Bower, M. A., Barker, G., Barrett, E., Hanks, B. K., Li, S., Lomitashvili, D., Ochir-Goryaeva, M., Sizonov, G. V., Soyonov, V., & Manica, A. (2012). Reconstructing the origin and spread of horse domestication in the Eurasian steppe. *Proceedings of the National Academy of Sciences of the United States of America*, *109*(21), 8202-8206. https://doi.org/10.1073/pnas.1111122109
 
 Wiener, P., & Wilkinson, S. (2011). Deciphering the genetic basis of animal domestication. *Proceedings. Biological Sciences / The Royal Society*, *278*(1722), 3161-3170. https://doi.org/10.1098/rspb.2011.1376
+
+Wittgenstein, L. (2010). *Tractatus logico-philosophicus* (J. Muñoz & I. Reguera, Trads.). Alianza Editorial. (Obra original publicada en 1921)
 
 Xia, Q., Guo, Y., Zhang, Z., Li, D., Xuan, Z., Li, Z., Dai, F., Li, Y., Cheng, D., Li, R., Cheng, T., Jiang, T., Becquet, C., Xu, X., Liu, C., Zha, X., Fan, W., Lin, Y., Shen, Y., … Wang, J. (2009). Complete resequencing of 40 genomes reveals domestication events and genes in silkworm (*Bombyx*). *Science*, *326*(5951), 433-436. https://doi.org/10.1126/science.1176620
 
@@ -808,6 +816,7 @@ Zeuner, F. E. (1963). *A history of domesticated animals*. Hutchinson.
 Zheng, Z., Wang, X., Li, M., Li, Y., Yang, Z., Wang, X., Pan, X., Gong, M., Zhang, Y., Guo, Y., Wang, Y., Liu, J., Cai, Y., Chen, Q., Okpeku, M., Colli, L., Cai, D., Wang, K., Huang, S., … Jiang, Y. (2020). The origin of domestication genes in goats. *Science Advances*, *6*(21), eaaz5216. https://doi.org/10.1126/sciadv.aaz5216
 
 Zohary, D., Tchernov, E., & Horwitz, L. K. (1998). The role of unconscious selection in the domestication of sheep and goats. *Journal of Zoology*, *245*(2), 129-135. https://doi.org/10.1111/j.1469-7998.1998.tb00082.x
+
 
 [^1]: Pleistoceno: desde hace 2,58 millones de años hasta hace 11.700 años (antes del año 2000; Walker et al., 2009).
 
