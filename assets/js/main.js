@@ -473,6 +473,10 @@
         metaTitle: "Curriculum | Fidel Chaves",
         metaDescription: "CV completo de Fidel Chaves: experiencia, educación y habilidades, sin necesidad de descargar nada.",
       },
+      laBruja: {
+        metaTitle: "La bruja | Fidel Chaves",
+        metaDescription: "La bruja, cuento de Fidel Chaves: una abuela de manos verdes, una casa convertida en jungla y las plantas que siguen a su dueña.",
+      },
       laChispa: {
         eyebrow: "Ficción | adelanto",
         lead: "Prólogo de un libro de cuentos actualmente en edición. Esta es una primera versión; el texto final puede variar.",
@@ -831,6 +835,10 @@
       cvPage: {
         metaTitle: "Resume | Fidel Chaves",
         metaDescription: "Fidel Chaves' full CV: experience, education and skills, no download required.",
+      },
+      laBruja: {
+        metaTitle: "La bruja | Fidel Chaves",
+        metaDescription: "La bruja, a short story by Fidel Chaves (in Spanish): a green-thumbed grandmother, a flat turned jungle, and plants that follow their owner.",
       },
       laChispa: {
         eyebrow: "Fiction | preview",
