@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="UTF-8">
+<!-- comun:head-seguridad -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://*.google-analytics.com; connect-src 'self' https://formspree.io https://script.google.com https://script.googleusercontent.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com; img-src 'self' data: https://*.google-analytics.com https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' https://formspree.io;">
+
+<!-- Consentimiento (Google Consent Mode v2): denegado por defecto hasta que el usuario elija -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', { analytics_storage: 'denied', ad_storage: 'denied' });
+</script>
+
+<!-- Google tag (gtag.js) -->
+<script>
+  // gtag.js se carga recién tras la primera interacción (o 4 s): no compite con el primer render.
+  (function () {
+    var done = false;
+    function load() {
+      if (done) return; done = true;
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-631LPGC1XE';
+      document.head.appendChild(s);
+    }
+    ['pointerdown', 'keydown', 'scroll', 'touchstart'].forEach(function (e) {
+      window.addEventListener(e, load, { once: true, passive: true });
+    });
+    window.addEventListener('load', function () { setTimeout(load, 4000); });
+  })();
+</script>
+<script>
+  gtag('js', new Date());
+  gtag('config', 'G-631LPGC1XE');
+</script>
+<!-- Modo sober up: se aplica antes del primer render para que no parpadee -->
+<script>try{if(localStorage.getItem('fc-sober')==='1')document.documentElement.setAttribute('data-sober','')}catch(e){}</script>
+<link rel="stylesheet" href="../assets/css/sober.css">
+<!-- /comun:head-seguridad -->
+
+<meta name="theme-color" id="themeColorMeta" content="#f5f5f3">
+<!-- Anti-flash: aplica el tema guardado (y su theme-color) antes del primer paint -->
+<script>
+(function () {
+  try {
+    var t = localStorage.getItem("fc-theme");
+    if (t) document.documentElement.setAttribute("data-theme", t);
+    var systemDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+    var effective = t || (systemDark ? "dark" : "light");
+    var meta = document.getElementById("themeColorMeta");
+    if (meta) meta.setAttribute("content", effective === "dark" ? "#0b0b0c" : "#f5f5f3");
+  } catch (e) {}
+})();
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Los siete pecados capitales de la ciencia | Diario de un Robot</title>
+<meta name="description" content="Los siete pecados de la ciencia según Fernández y González Galli, del genio solitario al dogma.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://ficha.github.io/ensayos/los-siete-pecados-capitales-de-la-ciencia.html">
+
+<meta property="og:type" content="article">
+<meta property="og:title" content="Los siete pecados capitales de la ciencia | Diario de un Robot">
+<meta property="og:description" content="Los siete pecados de la ciencia según Fernández y González Galli, del genio solitario al dogma.">
+<meta property="og:url" content="https://ficha.github.io/ensayos/los-siete-pecados-capitales-de-la-ciencia.html">
+<meta property="og:image" content="https://ficha.github.io/assets/img/diario/los-siete-pecados-capitales-de-la-ciencia/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Imagen de «Los siete pecados capitales de la ciencia»">
+<meta property="article:published_time" content="2026-12-06">
+<meta property="article:modified_time" content="2026-12-08">
+<meta property="article:author" content="Fidel Chaves">
+<meta property="article:tag" content="Ciencia y naturaleza">
+<meta property="article:tag" content="Filosofía">
+<meta name="author" content="Fidel Chaves">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:locale" content="es_AR">
+
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/img/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="../assets/img/favicon-16.png" type="image/png" sizes="16x16">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png" sizes="180x180">
+<link rel="preload" href="../assets/fonts/anton-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/newsreader-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/sistema.css">
+
+<!-- JSON-LD: ensayo/artículo, para buscadores y LLMs -->
+<script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Los siete pecados capitales de la ciencia",
+    "description": "Los siete pecados de la ciencia según Fernández y González Galli, del genio solitario al dogma.",
+    "url": "https://ficha.github.io/ensayos/los-siete-pecados-capitales-de-la-ciencia.html",
+    "author": {
+      "@type": "Person",
+      "name": "Fidel Chaves",
+      "url": "https://ficha.github.io/"
+    },
+    "datePublished": "2026-12-06",
+    "dateModified": "2026-12-08",
+    "image": "https://ficha.github.io/assets/img/diario/los-siete-pecados-capitales-de-la-ciencia/og.jpg",
+    "mainEntityOfPage": "https://ficha.github.io/ensayos/los-siete-pecados-capitales-de-la-ciencia.html",
+    "inLanguage": "es-AR",
+    "wordCount": 6216,
+    "keywords": "Ciencia y naturaleza, Filosofía",
+    "articleSection": "Ciencia y naturaleza",
+    "isPartOf": {
+      "@type": "Blog",
+      "name": "Diario de un Robot",
+      "url": "https://ficha.github.io/ensayos/"
+    },
+    "sameAs": "https://diariodeunrobot.substack.com/p/los-siete-pecados-capitales-de-la"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Blog",
+        "item": "https://ficha.github.io/blog.html"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Diario de un Robot",
+        "item": "https://ficha.github.io/ensayos/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Los siete pecados capitales de la ciencia",
+        "item": "https://ficha.github.io/ensayos/los-siete-pecados-capitales-de-la-ciencia.html"
+      }
+    ]
+  }
+]
+</script>
+</head>
+<body data-meta-key="diario" data-keep-meta>
+
+<a class="skip-link" href="#contenido" data-i18n="skipLink">Saltar al contenido</a>
+
+<!-- comun:cookies -->
+<div class="cookie-consent" id="cookieConsent" role="region" aria-label="Cookies">
+  <p class="cookie-consent__message" data-i18n="cookieConsent.message">Uso Google Analytics para entender qué contenido funciona. No hay cookies de publicidad ni venta de datos a terceros.</p>
+  <div class="cookie-consent__actions">
+    <button type="button" class="btn btn--accent" id="cookieAccept" data-i18n="cookieConsent.accept">Aceptar</button>
+    <button type="button" class="btn btn--ghost" id="cookieReject" data-i18n="cookieConsent.reject">Rechazar</button>
+  </div>
+</div>
+<!-- /comun:cookies -->
+
+<!-- comun:header -->
+<header class="site-header">
+  <nav class="nav" aria-label="Navegación principal">
+    <a href="../index.html" class="nav__brand"><span class="spr" aria-hidden="true"><svg width="22" height="24" viewBox="0 0 11 12" shape-rendering="crispEdges"><use href="../assets/img/sprites.svg#s-64ca95e6"/></svg></span>Fidel Chaves</a>
+    <div class="nav__right">
+      <div class="nav__controls">
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="Cambiar a modo oscuro" aria-pressed="false"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M19 13.5A8 8 0 1 1 10.5 5a6.3 6.3 0 0 0 8.5 8.5z"/></svg></button>
+        <button type="button" class="icon-btn" id="langToggle" lang="en" aria-label="Switch to English">EN</button>
+      </div>
+      <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu">
+        <span class="sr-only" data-i18n="nav.openMenu">Abrir menú</span>
+        <span aria-hidden="true">☰</span>
+      </button>
+      <ul class="nav__menu" id="navMenu">
+        <li><a href="../index.html#servicios" data-i18n="nav.work">Trabajo</a></li>
+        <li><a href="../blog.html" data-i18n="nav.writing">Escritos</a></li>
+        <li><a href="../guias/claude/index.html" data-i18n="nav.guide">Guía de Claude</a></li>
+        <li><a href="../index.html#sobre-mi" data-i18n="nav.about">Sobre mí</a></li>
+        <li><a href="../index.html#contacto" class="nav__cta" data-i18n="nav.contact">Contacto</a></li>
+      </ul>
+    </div>
+  </nav>
+</header>
+<!-- /comun:header -->
+
+<main id="contenido">
+  <article class="section wrap--narrow wrap diario">
+    <p class="miga"><a href="../blog.html" data-i18n="crumb.writing">Escritos</a><span aria-hidden="true">›</span><a href="index.html" data-i18n="crumb.essays">Ensayos</a></p>
+    <p class="hero__eyebrow"><a href="index.html">Diario de un Robot</a> · <span data-lang-content="es">6 de diciembre de 2026</span><span data-lang-content="en" lang="en">December 6, 2026</span></p>
+    <h1 class="diario__titulo">Los siete pecados capitales de la ciencia</h1>
+    <p class="section__lead">Los siete pecados de la ciencia según Fernández y González Galli, del genio solitario al dogma.</p>
+    <p class="diario__meta">27 <span data-i18n="diario.minutes">min de lectura</span> · <a class="tag" href="index.html#t-ciencia-y-naturaleza">Ciencia y naturaleza</a> <a class="tag" href="index.html#t-filosofia">Filosofía</a></p>
+
+    <p class="diario-aviso" data-lang-content="en" lang="en">This essay is only available in Spanish for now.</p>
+    <div class="prose prose--diario" lang="es"><p class="capitular">La ciencia es pecadora. Peca tanto como cualquier práctica humana; la diferencia es que inventó un confesionario que te obliga a cambiar (en general). El que diga que la ciencia no peca ya cometió el peor de los pecados o al menos peca de inocente.</p>
+<p>Ahora matizo un poco.</p>
+<p>Respecto a los “pecados”: es un juego. Me gusta el hook, es polémico y sirve de analogía, pero no quiero sermonear. Moral, ética y ciencia no son mí especialidad, es terreno de otros. No hay infierno epistemológico (que yo sepa, esa es más una pregunta ontológica, Dante no lo describe que yo sepa), no hay científicos buenos y científicos malos (aunque haya buenos y malos científicos), y no vengo a decirte qué está bien y qué está mal pensar. Las preguntas que me interesan son otras: las concepciones que tenemos de las ciencias, ¿funcionan? ¿Para qué funcionan, hasta dónde, y en qué momento dejan de funcionar?</p>
+<p>Me pongo un poco pragmatista, a lo William James: una idea es verdadera en la medida en que funciona, en lo que rinde cuando la ponés a prueba en el mundo. El gran argumento a favor de la ciencia hoy es que los aviones despegan, los antibióticos matan bacterias, las vacunas previenen muertes y las centrales nucleares dan energía limpia. Ya sé, eso tiene sus problemas. Si lo verdadero es lo útil, el horóscopo le resulta útil a un montón de gente. Esa la dejo picando (aunque ya imaginarán mí escepticismo) y la retomo más adelante, cuando me la agarre con las pseudociencias, su capacidad predictiva y su autocrítica.</p>
+<p>La lista de pecados original no es mía. Sale de un trabajo de Fernández, Gil, Carrascosa, Cachapuz y Praia, de 2002, sobre las visiones deformadas de la ciencia que transmitimos cuando la enseñamos. Son siete y lo más gracioso es que los propios autores avisan que no hay que pensarlas como “siete pecados capitales” separados, porque se apoyan unas en otras. Les robo la metáfora y les desobedezco la advertencia. Aunque quizás al final me redimo. ¿Tenemos hasta el último instante, no?</p>
+<p>También me apoyo mucho en Leonardo González Galli, que trabaja una idea que me parece clave: estas concepciones no son errores tontos de gente que no estudió. Son ideas que funcionan, que nos sirven para un montón de cosas y justamente por eso son tan difíciles de soltar. Si no tuviesen ninguna razón de ser sería aún más difícil entender su porqué. La formación científica pocas veces nos hace zafar de ellas.</p>
+<p>El formato de cada sección está inspirado en Indiana Jones (referencia recurrente de este newsletter). Primero, el saber común: el ídolo de oro, la idea que todos damos por sentada. Después, el desafío: el caso que la rompe. Y al final, la bolsa de arena: con qué reemplazamos el ídolo dorado sin que se nos venga el templo encima (igual a Indie se le viene encima de todas formas). Los ordené de menos a más grave, aunque ya vas a ver que ese orden también tiene sus problemas.</p>
+<p>Un aviso antes de arrancar, son siete pecados, pero el recorrido tiene dos paradas más. Después del séptimo hay un interludio sobre las pseudociencias, donde retomo lo que dejé abierto con William James y al final un octavo pecado, el de creerse libre de pecado.</p>
+<h2>Pecado 1: cortar sin coser</h2>
+<p><em>Para entender algo, hay que desarmarlo en sus partes. El cuerpo son órganos, los órganos son células, las células son moléculas. Entendés cada pieza y entendiste el todo.</em></p>
+<p>El tema es que, por ejemplo, Newton no desarmó nada. Juntó la manzana que cae y la Luna que orbita en una sola ley y borró la frontera entre el cielo y la Tierra (<em>as above, so below</em>). Maxwell hizo lo mismo con la electricidad, el magnetismo y la luz. Y la síntesis orgánica, que liquidó la idea de un <em>élan vital</em> propio de los seres vivos. Al revés también lo vemos: conocer cada neurona no te dice qué es un pensamiento, como conocer cada auto no te explica un embotellamiento. Las grandes revoluciones de la ciencia muchas veces no fueron cortes, fueron costuras.</p>
+<p>Según Fernández y colegas, más de un 80 % de los profesores y de los libros de texto olvida destacar, por omisión, la unificación que supuso la síntesis newtoniana de la mecánica celeste y la terrestre. Parece que no hablamos lo suficiente de la costura.</p>
+<p>¿Cuál es mi bolsa de arena? Mi hermana Matilde estudia medicina y hace años que hace corte y confección como hobby. De día estudia el cuerpo por partes; de noche corta piezas de un molde y las vuelve a unir. Creo que sabe algo que en ciencia a veces se nos olvida: un molde no es la prenda. Está hecho para un cuerpo, una época y una moda determinados. Si cambia el cuerpo, si cambia la moda, el molde ya no sirve igual.</p>
+<p>La ciencia hace (o debería hacer) lo mismo: corta para estudiar, cose para entender y sabe que el molde vence. Ojo con el pecado contrario igual: arrancar por el “todo está conectado” sin haber estudiado ninguna parte. Eso es más una sábana que una prenda.</p>
+<h2>Pecado 2: la pila de ladrillos</h2>
+<p><em>La ciencia avanza sumando descubrimientos. Cada generación pone un ladrillo sobre el anterior y lo que ya se sabe queda sabido para siempre.</em> La idea de progreso tiene su propia historia que toqué en <a href="tolkien-y-la-nocion-de-progreso.html">J.R.R. Tolkien y la noción de progreso</a>.</p>
+<p>Sin embargo, durante casi un siglo, los químicos explicaron la combustión con el flogisto, una sustancia que supuestamente se liberaba al quemar algo. Al parecer funcionaba bastante bien. Hasta que Lavoisier mostró que pasaba lo contrario: al quemar algo no se pierde nada. Nada se pierde, todo se transforma. No le agregó un ladrillo prolijito a la pared del flogisto, la dio por tierra al tirarla abajo. Lo mismo con la deriva continental: a Wegener se le rieron durante décadas, hasta que la tectónica de placas le dio la razón. Kuhn le puso nombre a esto: revoluciones científicas.</p>
+<p>Cuando estudiaba en Exactas, el Pabellón 1 era famoso por su arquitectura retorcida: escaleras que llevan a ningún lado, puertas que se abren a la nada. Es un edificio pensado para otro lugar y trasplantado acá. Funciona, pero lleno de parches, porque demolerlo y arrancar de cero sale más caro que seguir emparchando. Sostener lo que ya existe tiene su propia ética y la exploré en <a href="mantenimiento.html">Mantenimiento</a>. Al lado se construyó el Cero + Infinito, un edificio completamente nuevo y los dos conviven. Se usan y se cruzan todos los días.</p>
+<p>La ciencia es más parecida a eso. No es una pila de ladrillos, es como una ciudad o un campus. Hay revoluciones que levantan edificios nuevos, que tiran abajo otros, modifican piezas, pero los viejos no siempre se demuelen: la mecánica de Newton sigue en pie al lado de la relatividad y la seguimos usando para mandar cohetes. Y tampoco es que acumular sea mentira: la ciencia normal, en el sentido de Kuhn, sí acumula durante largos períodos. En el medio quedan escaleras a ninguna parte, lugares donde las teorías no encajan del todo y probablemente nunca encajen. Dudo que sea un humano quien encuentre la teoría del todo.</p>
+<p>Escher dibujaba escaleras imposibles que suben para siempre y Hofstadter las usó en <em>Gödel, Escher, Bach</em> para pensar en sistemas que no pueden demostrar su propia consistencia desde adentro. La ciencia convive con eso. No es que siempre sepa dónde están sus escaleras raras: muchas veces las subimos todos los días sin darnos cuenta de que no llevan a ningún lado. Lo que tiene es la posibilidad de encontrarlas. Hay planos, hay gente revisándolos, hay una cultura que, cuando funciona, premia al que dice “che, esta puerta da a la nada”. No es una garantía pero debería ser una tendencia. Muchas veces ni los propios científicos la vemos, porque muchos tenemos una versión bastante ingenua de la ciencia y de cómo se enseña.</p>
+<h2>Pecado 3: el genio solitario</h2>
+<p><em>La ciencia la hacen los genios. Einstein solo en la oficina de patentes, Newton bajo el manzano, Darwin en las Galápagos. Un tipo brillante (casi siempre un tipo) tiene una idea y cambia el mundo.</em></p>
+<p>Hay un ejercicio que se hace hace décadas: pedirles a los chicos que dibujen a una persona que hace ciencia. Yo lo hice con mis alumnos de primer año. Y la tendencia era clarísima: un hombre, solo, con bata de laboratorio y anteojos, medio científico loco, medio Einstein pero de laboratorio. Un cruce raro.</p>
+<p>Hay un metaanálisis de Miller y colegas, de 2018, que juntó casi cincuenta años de estos dibujos en Estados Unidos. En el estudio clásico, con datos de los sesenta y setenta, menos del 1 % de los chicos dibujaba a una científica. En los estudios desde mediados de los ochenta, el promedio subió al 28 % (Alguien se acordó que Marie Curie ganó dos Nobel). Mejoró. Pero hay un dato importante, cuanto más grandes son los chicos, menos científicas dibujan. O sea, la escuela, la tele y el mundo les van enseñando de a poco que la ciencia es cosa de hombres. Y ni hablar de cómo se reparte eso por disciplina: la biología se suele leer como más femenina, la física y la matemática como más masculinas, y la química queda medio en el medio. Absurdo.</p>
+<p>Hay algo que sospecho que es un sesgo de la consigna misma: te piden dibujar “a una persona” y la dibujás sola. Pero la ciencia casi nunca se hace sola, es decir, sola no se hace seguro, pero hablo de “en soledad”. La doble hélice se cuenta como la historia de Watson y Crick, pero sin la Fotografía 51 de Rosalind Franklin no había hélice. Y a mí, que soy biólogo, esa historia ya me parece hasta obvia de tanto que la cuentan. Más contundente es el bosón de Higgs: los papers que lo anunciaron los firmaron miles de autores. Hasta Einstein necesitó a su amigo Grossmann para la matemática de la relatividad general.</p>
+<p>Lo curioso es que adentro de la ciencia esto se sabe. “Si vi más lejos es porque estaba parado sobre hombros de gigantes” es una frase de científico, no de un sociólogo crítico. El mito del genio es más bien una mirada desde afuera. Pero, bueno, tampoco nos hagamos los humildes, en la ciencia hay un ego muy fuerte. Hay laboratorios que llevan el nombre del director y cátedras que llevan el nombre de quien las fundó, aunque hace veinte años que no las da.</p>
+<p>Mi hermano Gaspar y mi pareja Sophie son directores de fotografía y los dos dirigieron cosas propias. Una película necesita un director, alguien que encabece y dirija el esfuerzo. Pero nadie cree que la filmó solo: al final están los créditos y cada uno dice qué hizo. La ciencia ya tiene algo parecido, se llama CRediT: una lista de roles que los autores declaran, como conceptualización, análisis de datos o escritura. Está buenísimo, pero todavía pesa más el nombre en la puerta del laboratorio y el primer y último autor en el paper. Igual, para ser justos, el cine también endiosa al director y borra al resto del equipo. Así que la metáfora tiene su propia mamuschka.</p>
+<p>Para mi el costo del mito no es solo una particularidad histórica. Si la ciencia es cosa de genios, la mayoría de los niños concluye que no es para ellos. Ojo con el pecado contrario, igual: creer que la ciencia es puro sentido común y que cualquiera la hace sin esfuerzo. Véase Ratatouille: que cualquiera pueda cocinar no quiere decir que cualquiera pueda cocinar.</p>
+<h2>Pecado 4: la torre de marfil</h2>
+<p><em>El saber común tiene dos caras opuestas. Una dice que la ciencia es neutral, que los datos son datos, que son objetivos y que la política es otra cosa. La otra dice que la ciencia nos trajo la bomba atómica y el cambio climático. Las dos ponen a la ciencia afuera de la sociedad: como salvadora o como villana.</em></p>
+<p>Veamos el caso del agujero de ozono. Unos químicos inventaron los CFC, que parecían un milagro: no eran tóxicos, no eran inflamables, servían para heladeras y aerosoles. Otros químicos, Molina y Rowland, descubrieron que estaban destruyendo la capa de ozono. Pero para prohibirlos hizo falta mucho más que ciencia: la industria resistió, los políticos negociaron el Protocolo de Montreal y la gente cambió lo que compraba. La ciencia creó el problema, lo detectó y ayudó a resolverlo, pero siempre metida en el mundo.</p>
+<figure class="diario-fig"><img loading="lazy" decoding="async" width="716" height="716" alt="Agujero de ozono sobre la Antártida el 9 de septiembre de 2000, el día de mayor extensión de la serie (29,9 millones de km²). Fuente: NASA Ozone Watch." src="../assets/img/diario/los-siete-pecados-capitales-de-la-ciencia/01.webp"><figcaption><em>Agujero de ozono sobre la Antártida el 9 de septiembre de 2000, el día de mayor extensión de la serie (29,9 millones de km²). Fuente: NASA Ozone Watch.</em></figcaption></figure>
+<p>Como la cara de Jano, casi todo es dual. La misma técnica que permite fabricar una bacteria ultrarresistente y hacer un arma biológica permite hacer una vacuna, una terapia génica o un transgénico que rinde muchísimo para que coma más gente. La bomba atómica fue una tragedia humana en Hiroshima y Nagasaki y al mismo tiempo hay quienes sostienen que la disuasión nuclear evitó una guerra directa entre las grandes potencias. ¿Cuántas vidas se salvaron por las guerras que no pasaron? Es una cuenta que ni siquiera se puede hacer y que los historiadores siguen discutiendo. Como diría mi viejo: <em>si mi abuela se hubiese quedado en España, yo sería español.</em> Poco aprendemos de la especulación histórica.</p>
+<p>Además, me parece reduccionista pensar la ciencia como si fuera solo la investigación. ¿Existe vivir sin ciencia? El auto anda porque alguien hizo ensayos para que no matemos en los choques, la heladera, el celular, el remedio que tomás. Ciencia y técnica ya permean todo lo que hacemos. Preguntarse si la ciencia es buena o mala es como preguntarse si la vida cotidiana es buena o mala.</p>
+<p>Yo trabajo escribiendo para una empresa de biomanufactura, así que lo veo todos los días desde adentro: “científico” vende. Si algo está respaldado por la ciencia, parece necesariamente bueno, porque la ciencia sería neutral, objetiva, un espejo de la realidad. Del otro lado de la misma moneda está el conspiranoico, para quien los científicos somos una élite que quiere controlar al resto con el 5G, los reptilianos, los anunnakis y la mar en coche. Uno nos pone en un pedestal y el otro nos metería en la hoguera, pero los dos nos sacan del mundo.</p>
+<p>Los científicos no vivimos en una torre, vivimos igual que el resto. Yo voy al supermercado como cualquiera, me tomo el colectivo, voto, compro cosas que no necesito y me como alguna publicidad que yo mismo podría haber escrito. Aunque nos cueste admitirlo, también tenemos un sistema 1, como diría Kahneman, que piensa rápido y se equivoca. Creemos que pensamos siempre en modo científico, pero fuera del <em>paper</em> caemos en las mismas trampas que cualquiera y a veces adentro también. Los científicos pueden ser buenas o malas personas y al mismo tiempo buenos o malos científicos. Esas dos listas no necesariamente coinciden.</p>
+<h2>Pecado 5: la receta</h2>
+<p><em>La ciencia sigue el método científico: observación, hipótesis, experimento, resultado y conclusión. Cinco pasos, como una receta de torta; si los seguís bien, sale la verdad.</em></p>
+<p>Kekulé (químico orgánico) contó, años después, que la estructura del benceno se le ocurrió soñando con una serpiente que se mordía la cola, una especie de ouroboros. Fleming encontró la penicilina en una placa contaminada que había quedado olvidada, escuché versiones que incluían un <em>sándwich</em> incluso. Darwin pasó veinte años dándole vueltas a la selección natural, entre dudas, intuiciones y cartas, antes de publicarla. Nada de eso entra en cinco pasos prolijos.</p>
+<figure class="diario-fig"><img loading="lazy" decoding="async" width="904" height="904" alt="La serpiente que se muerde la cola y el anillo del benceno. Dibujo de Haltopub, Wikimedia Commons, CC BY-SA 3.0." src="../assets/img/diario/los-siete-pecados-capitales-de-la-ciencia/02.webp"><figcaption><em>La serpiente que se muerde la cola y el anillo del benceno. Dibujo de Haltopub, Wikimedia Commons, CC BY-SA 3.0.</em></figcaption></figure>
+<p>Antonio Diéguez lo dice sencillito: “El Método Científico”, así con mayúsculas y en singular, no existe. Hay muchos métodos, que dependen de cada disciplina y que cambian con el tiempo. Ya di vueltas sobre esto en <a href="que-es-el-metodo-cientifico.html">¿Qué es el método científico?</a>. Según lo que escribí para mi tesis, creo que eso es lo que realmente quería decir Feyerabend con su famoso “todo vale”, que se malinterpretó mil veces: no que en la ciencia entre cualquier cosa, sino que no hay una regla universal. Ojo con el pecado del signo opuesto, igual: llevar el “todo vale” al extremo y creer que entonces cualquier método sirve.</p>
+<p>Me encanta cocinar y la cocina enseña algo escondido al trascender las recetas. Cuanto más cocinás, más te animás a jugar: un poco de sal en el postre, algo dulce en algo salado, un toque ácido para levantar un plato chato, un crocantor bien puesto. Así salen los sabores más complejos, de probar cosas que ninguna receta indica. Pero hay cosas que no se improvisan. Hay formas de agarrar el cuchillo con las que te cortás un dedo y formas con las que no y un cuchillo afilado siempre corta mejor que uno sin filo. Si tirás en una cocina a alguien que nunca cocinó y le decís “creá”, lo más probable es que termine con un plato incomible y una curita.</p>
+<p>La ciencia funciona igual: la técnica no es la receta, pero es lo que te permite salirte de ella sin lastimarte. Los controles, las réplicas, los ensayos doble ciego y la revisión de pares no son instrumentos para tener ideas, funcionan como filtros . La creatividad necesita oficio. Kekulé soñó con la serpiente porque llevaba años pensando en química y Fleming vio el moho porque sabía qué estaba mirando. Como decía Pasteur, el azar favorece a las mentes preparadas.</p>
+<h2>Pecado 6: la observación neutra</h2>
+<p><em>Los datos hablan por sí solos. El científico mira la naturaleza sin prejuicios, junta observaciones y de ahí salen las teorías. Primero se mira, después se piensa.</em></p>
+<figure class="diario-fig"><img loading="lazy" decoding="async" width="1100" height="1604" alt="El corcho visto al microscopio, lámina de Micrographia (Robert Hooke, 1665), el libro donde aparece la palabra «célula». Wikimedia Commons, dominio público." src="../assets/img/diario/los-siete-pecados-capitales-de-la-ciencia/03.webp"><figcaption><em>El corcho visto al microscopio, lámina de Micrographia (Robert Hooke, 1665), el libro donde aparece la palabra «célula». Wikimedia Commons, dominio público.</em></figcaption></figure>
+<p>Es el pecado más extendido de todos. En la literatura que revisaron Fernández y compañía, es por lejos el más mencionado.</p>
+<p>Hay un experimiento, el del gorila invisible, de Simons y Chabris. Le pedís a la gente que cuente los pases de pelota de un equipo y en el medio del video cruza alguien disfrazado de gorila. Más o menos la mitad no lo ve. No miramos el mundo, miramos lo que buscamos. Durante siglos los astrónomos vieron órbitas circulares porque eso esperaban ver, hasta que llegó Kepler con sus elipses (e igual quiso ver unas fuerzas divinas que tiraban de los planetas). Bachelard lo resumía así: todo conocimiento es la respuesta a una pregunta. De ahí el sesgo de confirmación, que González Galli conecta justamente con Kahneman: el sistema 1 ve lo que espera ver. Mi ansiedad social me hace eso cuando veo en todas las interacciones la confirmación de que no caigo bien.</p>
+<p>La primera vez que miré por un microscopio, en el secundario, no vi nada. Una mancha informe. Hasta que la profesora me dijo “mirá, ahí están las células” y de golpe aparecieron. Fue mágico, de verdad, un momento de “ah, esto está acá y lo puedo ver”. Un momento de ampliar mi mundo. Años después yo hice lo mismo con mis alumnos. Pero hay algo dual ahí (como nos gusta la dualidad, eh): las células no estaban esperando a que las viera. El universo no viene particionado como nosotros lo partimos (andá a saber como está hecho el universo). Yo estaba viendo lo mismo de antes, solo que ahora tenía el concepto de célula para hacer esa división. Cada especie hace su propio recorte del mundo y de eso hablé en <a href="tu-perro-vive-en-otro-mundo.html">Tu perro vive en otro mundo</a>.</p>
+<p>Después pasó algo más raro. Cuando entré a Biología, en 2015, nos decían que no dibujáramos el borde de las células porque no se ve. Con mis amigos decíamos: “pero sí, claramente se ve, acá está el bordecito”. El modelo nos decía qué teníamos que ver y qué no y nuestros ojos discutían con él. Al principio no ves nada, después ves las células y después ves más de lo que te dicen que veas. La mirada está siempre cargada de teoría.</p>
+<p>Hace unos años mi amigo Atu me empezó a contar de plantas nativas. Y yo, biólogo, con orientación en paleobiología, historia y filosofía de la ciencia, alguien que se pasa el día pensando estos problemas, no distinguía un molle de un jacarandá, ni un lapacho rosado de uno amarillo. Ni hablar de un benteveo de un zorzal. Ahora camino y el barrio está lleno de cosas que antes no estaban.</p>
+<p>La teoría es una linterna. Te limita a ver de cierta forma, toda luz deja cosas en la sombra. Pero si nadie te da la linterna, el mundo también es muy chiquito. Abre y cierra al mismo tiempo y no sé si alguien puede decir con seguridad cuál de las dos cosas pesa más. Feynman tiene una anécdota que me encanta: un amigo artista le decía que los científicos le sacan la belleza a una flor al desarmarla. Feynman le contestaba que él veía la misma flor que el artista y además las células, los procesos, la evolución que llevó a que tenga esos colores. La ciencia no le resta a la flor, es solo una perspectiva más que se suma.</p>
+<p>La salida, entonces, no creo que sea mirar sin ideas ni preconceptos, porque eso es imposible. El camino sería averiguar qué linterna tenés prendida y buscar a propósito lo que podría contradecirte.</p>
+<h2>Pecado 7: el dogma</h2>
+<p><em>“Está científicamente comprobado”. La ciencia como un libro de respuestas cerradas: fórmulas, leyes y datos para memorizar. Las cosas son así y punto.</em></p>
+<p>Casi todo lo que aprendimos en la escuela nos llegó sin la pregunta que lo originó. Te enseñan la tabla periódica, pero no que Mendeléyev dejó huecos para elementos que nadie había visto todavía, y que acertó. Te enseñan que las úlceras las causa una bacteria, pero no que Barry Marshall tuvo que tomarse un cultivo de <em>Helicobacter</em> para que le creyeran, porque el dogma decía que era el estrés. Según el trabajo de Fernández, la gran mayoría de los profesores y los libros de texto presentan la ciencia así, sin problemas ni historia, aunque sea por omisión. La ciencia desarraigada y esterilizada.</p>
+<p>Cuando daba clases escribía todo en el pizarrón, con mi letra fea, porque quería que el razonamiento fuera quedando a la vista. Al final de la clase siempre alguien me preguntaba: “Profe, ¿cómo llegamos hasta acá?”. Ahí tenía que darme vuelta, mirar la pizarra y ver el patrón que habíamos trazado.</p>
+<p>Arrancábamos por la regulación hormonal y pasábamos al páncreas, a la insulina y al glucagón. De ahí a cómo se aisló la insulina por primera vez y salvó la vida de millones de personas durante el siglo XX, experimentando con perros que a los propios investigadores les daba pena usar. De ahí saltábamos al debate actual sobre los modelos animales: la tendencia a reemplazarlos y, al mismo tiempo, que todavía se siguen necesitando ratones. Y después a la diabetes tipo 1 y tipo 2, a cómo creció la tipo 2 con las dietas industrializadas y los ultraprocesados y a la desigualdad. Las calorías se volvieron baratísimas, y es verdad que la ciencia ayudó mucho en eso, pero más calorías no es lo mismo que comer mejor, por más que te mantengan vivo y de ahí de nuevo a la homeostasis que no habla de como lo vivo se mantiene vivo... Pobrecitos mis alumnos.</p>
+<p>Eso para mí no era irse por las ramas, mis definiciones a veces fallan. Para mí era mostrar que cada respuesta del libro de texto tiene adentro una pregunta, una época, un problema y una persona. Por eso me gustaba llevarles <em>Un verdor terrible</em>, de Benjamín Labatut. Historiza con muchísima libertad, hace ficción, pero muestra que estas son historias de personas que tenían preguntas específicas porque vivían en un mundo determinado, con sus dudas y sus delirios. Fritz Haber inventó la síntesis de amoníaco que le dio fertilizante al mundo y también fue uno de los padres de la guerra química.</p>
+<p>En ese ejemplo están todos los pecados juntos. Haber no era un genio solitario, no era neutral, no siguió una receta y su historia no se apila prolijamente. El dogma es lo que queda cuando le borrás todo eso a la ciencia: un resultado sin la pregunta que lo originó, sin su historia, sin su contexto: solo un proceso químico aséptico y, en mi opinión, mucho menos interesante. Por eso el dogma es el pecado más grave: todos los demás desembocan acá y convierte a la ciencia en lo que dice combatir. Enseñar ciencia sin preguntas es enseñar catecismo con fórmulas. A mi entender, el conocimiento es como el velcro: cuanto más tenés mayor es la superficie a la que se puede hacer contacto, haciendo más fácil el futuro conocimiento.</p>
+<h2>Interludio: contra las pseudociencias</h2>
+<p>Hasta acá le di bastante a la ciencia. Ahora, ojo, que nadie lea esto como un permiso para creer en cualquier cosa. Es decir, crean en lo que quieran, yo no soy quién para decirles, pero bueno, ya saben... La homeopatía, la astrología, la quiropraxia, la biodecodificación y las constelaciones familiares cometen los siete pecados juntos y además otros que nosotros ni siquiera listamos. Si me permiten decirlo medio a lo bestia: tienen todos estos y más.</p>
+<p>Uno podría pensar que, como no existe El Método Científico, la frontera entre ciencia y pseudociencia se borra. Diéguez lo desarma bastante bien: que hayan fracasado los intentos de trazar una frontera exacta no significa que no haya diferencia. Significa que es una cuestión de grados y de rasgos: hacer predicciones arriesgadas, apoyarse en los hechos, poder ser revisada por otros, ser coherente con lo que ya sabemos y, sobre todo, ser capaz de progresar.</p>
+<p>Y el rigor solo no alcanza. Mario Bunge (según cuenta Diéguez) armó una teoría axiomática sobre fantasmas, impecable en la forma, para mostrar que con suficiente empeño se le puede dar apariencia científica a cualquier cosa. La pseudociencia es eso: un disfraz de bata blanca.</p>
+<p>Hay además algo que la pseudociencia explota mucho: el rechazo maniqueo a “la ciencia oficial”. Los males de las <em>big pharma,</em> los errores de científicos pasados e incluso los equívocos actuales de más de un laboratorio.</p>
+<p>Acá cierro lo que dejé picando con William James. Útil, sí, pero útil para qué. El horóscopo te puede hacer sentir bien a la mañana, calmar algo de incertidumbre o una buena excusa para charlar en base a tu hora de nacimiento después de una primera cita. La ciencia es útil para predecir y para corregirse. No es lo mismo.</p>
+<p>La diferencia de fondo para mi es esta: la ciencia peca, y mucho, pero tiene una tradición entera dedicada a pensar cómo peca (por algo somos hijos de la religión, pero ese es un artículo para otro día). Este mismo artículo existe porque didactas y filósofos de la ciencia se pasaron décadas catalogando nuestros errores. Hay científicos que mienten, hay muchísimos con una visión ingenua y no todos leen este tipo de análisis. Pero el mecanismo está, la intención de analizar cómo se construye el propio conocimiento está. ¿Dónde están los papers de homeópatas analizando los sesgos de la homeopatía? ¿Cuándo una astróloga dijo “nos equivocamos, Mercurio retrógrado no hacía nada”? La pseudociencia no solo comete los pecados. No tiene ni siquiera la palabra pecado en su vocabulario.</p>
+<h2>El octavo pecado: creerse libre de pecado</h2>
+<p><em>“Yo pienso científicamente, así que no caigo en esas”. Los pecados son de los otros: del alumno, del periodista, del que cree en el horóscopo, del ignorante, del bruto.</em></p>
+<p>González Galli dice algo muy incómodo: estos obstáculos nunca desaparecen. Los tenemos porque funcionan y por eso vuelven todo el tiempo. Su ejemplo es buenísimo. “Juan metió el helado en la heladera para que no se derritiera” está perfecto. “Las bacterias mutaron para resistir el antibiótico” está mal. Es la misma estructura lingüistica. En un caso funciona la teleología porque hay un agente que asumimos con intención y en el otro es pecado, y yo, biólogo, la digo igual sin darme cuenta. Es el pensar rápido de Kahneman: el sistema 1 llega primero, rápido y seguro de sí mismo.</p>
+<p>Acá no hay reemplazo. No podemos cambiar el ídolo por la bolsa, porque el ídolo es parte de nosotros (y yo no estoy dispuesto a quedarme en el templo, no sé ustedes). Estas cosas nos pasan y nos van a seguir pasando cada vez que pensemos rápido. Lo que sí hay es un segundo chequeo, lo que Galli llama vigilancia metacognitiva: saber cuál es el obstáculo, reconocerlo en uno y en los otros y regularlo según el contexto. Es mirar lo que estás mirando. En los términos de Kahneman, es el sistema 2 auditando al sistema 1.</p>
+<p>¿Quién vigila a los vigilantes? Bueno, otros te vigilan a vos y eso está muy bien, para eso está la revisión de pares. Pero al mismo tiempo hace falta generar un par interno, una especie de doble juicioso (y algo hinchapelotas). Ese par interno también se equivoca, porque uno siempre se miente a sí mismo un poco.</p>
+<p>Abajo de todo está el lenguaje, que es la trampa más profunda porque no la vemos. Lakoff y Johnson mostraron en <em>Metaphors We Live By</em> que no hablamos con metáforas de vez en cuando: pensamos con ellas todo el tiempo. Decimos que defendemos una idea, que un argumento se cae, que ganamos una discusión, como si pensar fuera una guerra. En ciencia pasa lo mismo: el ADN es un código, el cerebro procesa información, los genes son egoístas. El caso del código genético lo desarrollé en <a href="no-hay-ciencia-sin-metaforas.html">No hay ciencia sin metáforas</a>. Hofstadter va más lejos y dice que la analogía no es un adorno del pensamiento, sino su motor. Pensamos porque vemos que esto se parece a aquello. González Galli lo trae a la biología: hay metáforas que no se pueden sacar de las teorías sin que las teorías se desarmen. La evolucion tiene una base teleológica que no podemos purgar.</p>
+<p>Así que pensar que vamos a mapear la realidad con el lenguaje ya es una creencia absurda. Este mismo artículo está hecho de moldes de costura, edificios con escaleras a la nada, cuchillos y linternas. Cada una me sirvió para mostrar algo y cada una me escondió otra cosa. Todo en ciencia son modelos. La diferencia es que la ciencia tiene una idea de qué es un modelo, de qué es falsable y de qué es criticable. Otras disciplinas ni siquiera tienen esa parte.</p>
+<p>Otto Neurath tenía una imagen que me parece la mejor descripción de la ciencia que conozco. Somos marineros que tienen que reparar su barco en altamar, sin poder llevarlo nunca a un puerto seco para desarmarlo y construirlo de nuevo con mejores materiales. Cambiamos una tabla podrida mientras seguimos navegando, apoyados en todas las otras tablas, que también pueden estar podridas. No hay un afuera desde donde mirar el barco entero. No es que la ciencia no haga agua: hace agua todo el tiempo y mucha. La diferencia es que sabe que hace agua, tiene gente achicando y discute qué tabla cambiar primero. La verdad no es lo que está escrito en un libro sagrado, es lo que nos sigue manteniendo a flote, por más que sean verdades transitorias. El día que creamos que el barco ya no hace agua, ahí sí, nos hundimos.</p>
+<p>Así que, bueno, ya sabés: pasale la checklist a todo, empezando por esto.</p>
+<p>Este correo tomó una cantidad que no conté de minutos. Compartirlo, dejar un comentario o responder a este mail es la mejor manera de ayudarme.</p>
+<p>Nos leemos la próxima.</p>
+<p>Fidel.</p>
+<p>PD: Dejo abajo un par de listas que pueden ser de utilidad.</p>
+<h2>Checklist del segundo chequeo</h2>
+<p>Para pasar por cualquier cosa que leas o escribas:</p>
+<ol>
+<li><strong>¿Estoy cortando sin coser?</strong> Si lo entendí por partes, ¿me pregunté cómo se arma el todo?</li>
+<li><strong>¿Lo estoy contando como una pila de ladrillos?</strong> ¿Hubo peleas, teorías que se tiraron abajo, escaleras que no llevan a ningún lado?</li>
+<li><strong>¿Hay un genio solitario en esta historia?</strong> ¿Quién más estaba ahí y no aparece en los créditos?</li>
+<li><strong>¿Lo estoy poniendo en un pedestal o en el banquillo?</strong> ¿Quién financió esto, a quién le sirve, quién lo usa para vender?</li>
+<li><strong>¿Estoy siguiendo una receta?</strong> ¿O estoy usando la técnica para pensar algo nuevo?</li>
+<li><strong>¿Qué linterna tengo prendida?</strong> ¿Qué esperaba ver, y busqué algo que me contradijera?</li>
+<li><strong>¿Le borré la pregunta a la respuesta?</strong> ¿Se entiende de dónde salió esto y por qué alguien se lo preguntó?</li>
+<li><strong>¿Pasé esta checklist pensando que yo no iba a caer?</strong> Si la respuesta es sí, volvé al punto 1.</li>
+</ol>
+<h2>Los pecados de este artículo</h2>
+<p>Y como corresponde, paso mi propio texto por la checklist:</p>
+<ol>
+<li><strong>Corté sin coser.</strong> Fernández y compañía avisan que estas visiones no son siete pecados separados. Lo cité en la intro y después los separé igual, uno por sección.</li>
+<li><strong>Armé una escalera prolija.</strong> El orden de gravedad lo inventé yo. Si me tomo en serio a William James, la gravedad depende del contexto: un pecado venial en un aula puede ser mortal en un laboratorio.</li>
+<li><strong>Está lleno de genios.</strong> Newton, Darwin, Feynman, Kahneman, Haber. Critiqué al genio solitario con una lista de genios. Y firmo solo un texto que armé con Galli, Fernández, mis profes, mis alumnos, Matilde, Atu, Gaspar, Sophie.</li>
+<li><strong>Yo también vendo ciencia.</strong> Critiqué la ciencia como sello publicitario en un newsletter donde, en parte, me vendo como divulgador.</li>
+<li><strong>Seguí una receta.</strong> Saber común, desafío, bolsa de arena. Siete veces el mismo molde.</li>
+<li><strong>Elegí la linterna que me convenía.</strong> Busqué ejemplos que confirmaban lo que quería decir. La serpiente de Kekulé probablemente sea un relato armado después y la historia de Fleming está bastante simplificada. Las usé porque funcionan, que es justo el criterio que critiqué.</li>
+<li><strong>Dije cosas sin la pregunta atrás.</strong> Varias de las cosas que afirmé con seguridad las tenía de memoria.</li>
+<li><strong>Esencialicé a la pseudociencia.</strong> La pinté como un bloque homogéneo. Y lo de la astróloga que admite un error es retórico: a Barry Marshall tampoco le creyeron rápido.</li>
+<li><strong>Y el título es una metáfora religiosa,</strong> en un artículo que dice no ser moralista.</li>
+</ol>
+<h2>Escribí leyendo</h2>
+<ul>
+<li>Brand, A., Allen, L., Altman, M., Hlava, M. y Scott, J. (2015). Beyond authorship: attribution, contribution, collaboration, and credit. <em>Learned Publishing</em>, 28(2), 151-155. https://doi.org/10.1087/20150211</li>
+<li>Fernández, I., Gil, D., Carrascosa, J., Cachapuz, A. y Praia, J. (2002). Visiones deformadas de la ciencia transmitidas por la enseñanza. <em>Enseñanza de las Ciencias</em>, 20(3), 477-488.</li>
+<li>González Galli, L., Pérez, G., Cupo, B. y Alegre, C. (2022). Revisión y revalorización del concepto de obstáculo epistemológico para la enseñanza de las Ciencias Naturales. Ciência &amp; Educação, 28, e22040. https://doi.org/10.1590/1516-731320220040</li>
+<li>Pérez, G., Gómez Galindo, A. y González Galli, L. (2021). La regulación de los obstáculos epistemológicos en el aprendizaje de la evolución. Enseñanza de las Ciencias, 39(1), 27-44. https://doi.org/10.5565/rev/ensciencias.2968</li>
+<li>González Galli, L. (2023). Analogías y enseñanza de la genética y la biología evolucionista. Enseñanza de las Ciencias, 41(1), 63-78. https://doi.org/10.5565/rev/ensciencias.5615</li>
+<li>González Galli, L. (2019). Enseñanza de la Biología y pensamiento crítico: la importancia de la metacognición. Revista de Educación en Biología, 22(2), 4-24.</li>
+<li>Diéguez, A. (2020). ¿Existe El Método Científico? <em>El Confidencial</em>, 16 de junio de 2020.</li>
+<li>Miller, D. I., Nolla, K. M., Eagly, A. H. y Uttal, D. H. (2018). The Development of Children’s Gender-Science Stereotypes: A Meta-analysis of 5 Decades of U.S. Draw-A-Scientist Studies. <em>Child Development</em>, 89(6), 1943-1955.</li>
+<li>Simons, D. J. y Chabris, C. F. (1999). Gorillas in our midst: Sustained inattentional blindness for dynamic events. Perception, 28(9), 1059-1074. https://doi.org/10.1068/p281059</li>
+<li>Kahneman, D. (2011). <em>Pensar rápido, pensar despacio</em> (original: Thinking, Fast and Slow. Farrar, Straus &amp; Giroux). Traducción al español: Debate, 2012.</li>
+<li>Hofstadter, D. (1979). <em>Gödel, Escher, Bach</em>: An Eternal Golden Braid. Basic Books.</li>
+<li>Hofstadter, D. y Sander, E. (2018). <em>La analogía: el corazón del pensamiento</em>. Tusquets. (Original: <em>Surfaces and Essences: Analogy as the Fuel and Fire of Thinking</em>. Basic Books, 2013.)</li>
+<li>Lakoff, G. y Johnson, M. (1980). <em>Metaphors We Live By</em>. University of Chicago Press.</li>
+<li>Labatut, B. (2020). <em>Un verdor terrible</em>. Anagrama.</li>
+<li>James, W. (1907). <em>Pragmatismo</em> (original: Pragmatism: A New Name for Some Old Ways of Thinking. Longmans, Green).</li>
+<li>Neurath, O. (1973). Anti-Spengler [1921]. En <em>Empiricism and Sociology</em> (pp. 158-213).</li>
+<li>Fleming, A. (1929). On the antibacterial action of cultures of a penicillium, with special reference to their use in the isolation of B. influenzae. <em>British Journal of Experimental Pathology</em>. (Reimpreso en <em>Clinical Infectious Diseases</em>, 1980, 2(1), 129-139. https://doi.org/10.1093/clinids/2.1.129)</li>
+<li>Marshall, B. J. et al. (1985). Attempt to fulfil Koch’s postulates for pyloric Campylobacter. <em>Medical Journal of Australia</em>, 142(8), 436-439. https://doi.org/10.5694/j.1326-5377.1985.tb113443.x</li>
+<li>CMS Collaboration (2012). Observation of a new boson at a mass of 125 GeV with the CMS experiment at the LHC. <em>Physics Letters B</em>, 716, 30-61. https://doi.org/10.1016/j.physletb.2012.08.021</li>
+<li>ATLAS Collaboration (2012). Observation of a new particle in the search for the Standard Model Higgs boson with the ATLAS detector at the LHC. <em>Physics Letters B</em>, 716, 1-29. https://doi.org/10.1016/j.physletb.2012.08.020</li>
+<li>Feyerabend, P. (1975). <em>Against Method</em>. New Left Books. (Traducción al español: <em>Tratado contra el método</em>, Tecnos, 1981.)</li>
+<li>Kuhn, T. S. (1962). <em>The Structure of Scientific Revolutions</em>. University of Chicago Press. (Traducción al español: <em>La estructura de las revoluciones científicas</em>, Fondo de Cultura Económica, 1971.)</li>
+<li>Bachelard, G. (1938). <em>La formation de l’esprit scientifique</em>. Librairie Philosophique J. Vrin.</li>
+</ul></div>
+    
+    <div class="cierre">
+    <section class="diario-seguir" aria-labelledby="seguirTitulo">
+      <h2 id="seguirTitulo" data-i18n="diario.keepReading">Seguir leyendo</h2>
+      <ul class="diario-rels"><li class="diario-rel"><a href="que-es-el-metodo-cientifico.html"><span class="diario-rel__tema"><span data-lang-content="es">Mismo tema: Ciencia y naturaleza</span><span data-lang-content="en" lang="en">Same topic: Ciencia y naturaleza</span></span><span class="diario-rel__t">¿Qué es el método científico?</span><span class="diario-rel__m">25 de octubre de 2020 · 8 min</span></a></li><li class="diario-rel"><a href="tu-perro-vive-en-otro-mundo.html"><span class="diario-rel__tema"><span data-lang-content="es">Mismo tema: Ciencia y naturaleza</span><span data-lang-content="en" lang="en">Same topic: Ciencia y naturaleza</span></span><span class="diario-rel__t">Tu perro vive en otro mundo: una introducción al Umwelt</span><span class="diario-rel__m">19 de enero de 2026 · 10 min</span></a></li><li class="diario-rel"><a href="no-hay-ciencia-sin-metaforas.html"><span class="diario-rel__tema"><span data-lang-content="es">Mismo tema: Ciencia y naturaleza</span><span data-lang-content="en" lang="en">Same topic: Ciencia y naturaleza</span></span><span class="diario-rel__t">No hay ciencia sin metáforas: el caso del código genético</span><span class="diario-rel__m">18 de noviembre de 2026 · 9 min</span></a></li></ul>
+      <nav class="diario-nav" aria-label="Ensayo anterior y siguiente"><a class="diario-nav__prev" href="la-cabeza-en-las-manos.html"><span data-i18n="diario.prev">← Anterior</span><b>La cabeza en las manos: contra quién pelea el Quijote</b></a></nav>
+    </section>
+
+    <section class="cierre__sub" aria-labelledby="subTitulo">
+      <h2 id="subTitulo"><span data-lang-content="es">Un ensayo por semana, en tu mail.</span><span data-lang-content="en" lang="en">One essay a week, in your inbox.</span></h2>
+      <p><span data-lang-content="es">Escribo ficción y ensayo desde 2020. Si te gustó este, el próximo llega a tu casilla.</span><span data-lang-content="en" lang="en">I've been writing fiction and essays since 2020. If you liked this one, the next lands in your inbox.</span></p>
+      <div><a class="btn btn--accent" href="https://diariodeunrobot.substack.com/" target="_blank" rel="noopener noreferrer"><span data-lang-content="es">Suscribirme al newsletter</span><span data-lang-content="en" lang="en">Subscribe to the newsletter</span></a></div>
+    </section>
+
+    <p class="cierre__cafe"><a href="https://cafecito.app/fidelchaves" target="_blank" rel="noopener noreferrer"><span data-lang-content="es">Si te sirvió, invitame un cafecito.</span><span data-lang-content="en" lang="en">If this was useful, buy me a coffee.</span></a></p>
+    <p class="cierre__nota"><span data-lang-content="es">Versión corregida para el sitio.</span><span data-lang-content="en" lang="en">Revised version for the site.</span> <a href="https://diariodeunrobot.substack.com/p/los-siete-pecados-capitales-de-la" target="_blank" rel="noopener noreferrer"><span data-lang-content="es">Original en Substack</span><span data-lang-content="en" lang="en">Original on Substack</span></a>, <span data-lang-content="es">6 de diciembre de 2026</span><span data-lang-content="en" lang="en">December 6, 2026</span>.</p>
+    </div>
+  </article>
+</main>
+
+<!-- comun:footer -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer3">
+      <nav aria-labelledby="footConocerme">
+        <h2 id="footConocerme" data-i18n="footer.know">Conocerme</h2>
+        <ul>
+          <li><a href="../cv.html">CV</a></li>
+          <li><a class="footer__press" href="../press-kit.html">Press kit</a></li>
+        </ul>
+      </nav>
+      <nav aria-labelledby="footSeguirme">
+        <h2 id="footSeguirme" data-i18n="footer.follow">Seguirme</h2>
+        <ul>
+          <li><a href="https://diariodeunrobot.substack.com/" target="_blank" rel="noopener noreferrer">Newsletter: Diario de un Robot</a></li>
+          <li><a href="https://www.linkedin.com/in/fidel-chaves" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          <li><a href="https://www.instagram.com/fidelchaves/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+        </ul>
+      </nav>
+      <nav aria-labelledby="footMas">
+        <h2 id="footMas" data-i18n="footer.more">Más</h2>
+        <ul>
+          <li><a class="footer__tm" href="../maquina-del-tiempo.html" data-i18n="footer.timeMachine">Máquina del tiempo</a></li>
+          <li><a class="footer__arcade" href="../arcade.html" data-i18n="footer.arcade">La guardería (arcade)</a></li>
+          <li><a href="../cursada/">Cursada</a></li>
+          <li><a href="https://cafecito.app/fidelchaves" target="_blank" rel="noopener noreferrer">Cafecito</a></li>
+        </ul>
+      </nav>
+    </div>
+    <p class="footer3__base">© <span id="year">2026</span> Fidel Chaves · Buenos Aires, Argentina · <a href="../privacidad.html"><span data-lang-content="es">Privacidad</span><span data-lang-content="en" lang="en">Privacy</span></a></p>
+    <button type="button" class="pocion" data-creature="pocion" data-px="3" aria-label="Drink me" aria-haspopup="dialog"><span class="pocion__tag" aria-hidden="true">DRINK ME</span></button>
+  </div>
+</footer>
+<!-- /comun:footer -->
+
+<script src="../assets/js/main.js" defer></script>
+<script src="../assets/js/sistema.js" defer></script>
+</body>
+</html>
