@@ -994,6 +994,7 @@ html.tab-oculta *, [data-fuera] * { animation-play-state: paused !important; }
 
 /* Casos del portfolio: desafío, qué hice y resultado */
 .caso { margin: 4px 0 12px; }
+.card > .caso { margin-inline: 18px; font-size: 1rem; line-height: 1.5; color: var(--ink-soft); }
 .caso dt { font: 700 .72rem/1.4 var(--font-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--ink-soft); margin: 10px 0 2px; }
 .caso dd { margin: 0; }
-.caso__res { font-weight: 700; }
+.caso__res { font-weight: 700; color: var(--ink); }
