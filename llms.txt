@@ -34,6 +34,14 @@ más un cierre de cartas). Hoy está publicado el prólogo
 ([adelanto](https://ficha.github.io/ficcion/la-chispa.html)); el resto
 figura en el índice del blog como "a la espera de publicación".
 
+## Investigación
+
+- [Tesis de licenciatura (UBA, 2021)](https://ficha.github.io/tesis/):
+  "Pluralismos versus monismos en las ciencias históricas de la vida: el caso
+  de la domesticación animal en el Pleistoceno Tardío". Dirigida por Ana Liza
+  Tropea (GIBE, FCEN, UBA). Texto completo en castellano, resumen en inglés;
+  también en PDF y EPUB.
+
 ## Guías
 
 - [Cómo trabajo con Claude](https://ficha.github.io/guias/claude/): guía por

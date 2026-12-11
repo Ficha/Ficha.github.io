@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="UTF-8">
+<!-- comun:head-seguridad -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com https://*.google-analytics.com; connect-src 'self' https://formspree.io https://script.google.com https://script.googleusercontent.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com; img-src 'self' data: https://*.google-analytics.com https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' https://formspree.io;">
+
+<!-- Arranque: consentimiento de analytics (Consent Mode v2), gtag diferido y modo sober up. Es un archivo y no un script en línea para que script-src no necesite 'unsafe-inline' -->
+<script src="../assets/js/inicio.js"></script>
+<link rel="stylesheet" href="../assets/css/sober.css">
+<!-- /comun:head-seguridad -->
+
+<meta name="theme-color" id="themeColorMeta" content="#f5f5f3">
+<!-- Anti-flash: aplica el tema guardado (y su theme-color) antes del primer paint -->
+<script src="../assets/js/tema-inicial.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>La cabeza en las manos: contra quién pelea el Quijote | Diario de un Robot</title>
+<meta name="description" content="¿Cómo distinguimos cuándo conviene pelear contra un cambio y cuándo estamos peleando con un molino?">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://ficha.github.io/ensayos/la-cabeza-en-las-manos.html">
+
+<meta property="og:type" content="article">
+<meta property="og:title" content="La cabeza en las manos: contra quién pelea el Quijote | Diario de un Robot">
+<meta property="og:description" content="¿Cómo distinguimos cuándo conviene pelear contra un cambio y cuándo estamos peleando con un molino?">
+<meta property="og:url" content="https://ficha.github.io/ensayos/la-cabeza-en-las-manos.html">
+<meta property="og:image" content="https://ficha.github.io/assets/img/diario/la-cabeza-en-las-manos/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Imagen de «La cabeza en las manos: contra quién pelea el Quijote»">
+<meta property="article:published_time" content="2026-11-29">
+<meta property="article:modified_time" content="2026-12-08">
+<meta property="article:author" content="Fidel Chaves">
+<meta property="article:tag" content="Máquinas e IA">
+<meta property="article:tag" content="Filosofía">
+<meta property="article:tag" content="Escritura">
+<meta name="author" content="Fidel Chaves">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:locale" content="es_AR">
+
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/img/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="../assets/img/favicon-16.png" type="image/png" sizes="16x16">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png" sizes="180x180">
+<link rel="preload" href="../assets/fonts/anton-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/newsreader-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/sistema.css">
+
+<!-- JSON-LD: ensayo/artículo, para buscadores y LLMs -->
+<script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "La cabeza en las manos: contra quién pelea el Quijote",
+    "description": "¿Cómo distinguimos cuándo conviene pelear contra un cambio y cuándo estamos peleando con un molino?",
+    "url": "https://ficha.github.io/ensayos/la-cabeza-en-las-manos.html",
+    "author": {
+      "@type": "Person",
+      "name": "Fidel Chaves",
+      "url": "https://ficha.github.io/"
+    },
+    "datePublished": "2026-11-29",
+    "dateModified": "2026-12-08",
+    "image": "https://ficha.github.io/assets/img/diario/la-cabeza-en-las-manos/og.jpg",
+    "mainEntityOfPage": "https://ficha.github.io/ensayos/la-cabeza-en-las-manos.html",
+    "inLanguage": "es-AR",
+    "wordCount": 2100,
+    "keywords": "Máquinas e IA, Filosofía, Escritura",
+    "articleSection": "Máquinas e IA",
+    "isPartOf": {
+      "@type": "Blog",
+      "name": "Diario de un Robot",
+      "url": "https://ficha.github.io/ensayos/"
+    },
+    "sameAs": "https://diariodeunrobot.substack.com/p/la-cabeza-en-las-manos"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Blog",
+        "item": "https://ficha.github.io/blog.html"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Diario de un Robot",
+        "item": "https://ficha.github.io/ensayos/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "La cabeza en las manos: contra quién pelea el Quijote",
+        "item": "https://ficha.github.io/ensayos/la-cabeza-en-las-manos.html"
+      }
+    ]
+  }
+]
+</script>
+</head>
+<body data-meta-key="diario" data-keep-meta>
+
+<a class="skip-link" href="#contenido" data-i18n="skipLink">Saltar al contenido</a>
+
+<!-- comun:cookies -->
+<div class="cookie-consent" id="cookieConsent" role="region" aria-label="Cookies">
+  <p class="cookie-consent__message" data-i18n="cookieConsent.message">Uso Google Analytics para entender qué contenido funciona. No hay cookies de publicidad ni venta de datos a terceros.</p>
+  <div class="cookie-consent__actions">
+    <button type="button" class="btn btn--accent" id="cookieAccept" data-i18n="cookieConsent.accept">Aceptar</button>
+    <button type="button" class="btn btn--ghost" id="cookieReject" data-i18n="cookieConsent.reject">Rechazar</button>
+  </div>
+</div>
+<!-- /comun:cookies -->
+
+<!-- comun:header -->
+<header class="site-header">
+  <nav class="nav" aria-label="Navegación principal">
+    <a href="../index.html" class="nav__brand"><span class="spr" aria-hidden="true"><svg width="22" height="24" viewBox="0 0 11 12" shape-rendering="crispEdges"><use href="../assets/img/sprites.svg#s-64ca95e6"/></svg></span>Fidel Chaves</a>
+    <div class="nav__right">
+      <div class="nav__controls">
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="Cambiar a modo oscuro" aria-pressed="false"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M19 13.5A8 8 0 1 1 10.5 5a6.3 6.3 0 0 0 8.5 8.5z"/></svg></button>
+        <button type="button" class="icon-btn" id="langToggle" lang="en" aria-label="Switch to English">EN</button>
+      </div>
+      <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu">
+        <span class="sr-only" data-i18n="nav.openMenu">Abrir menú</span>
+        <span aria-hidden="true">☰</span>
+      </button>
+      <ul class="nav__menu" id="navMenu">
+        <li><a href="../index.html#servicios" data-i18n="nav.work">Trabajo</a></li>
+        <li><a href="../blog.html" data-i18n="nav.writing">Escritos</a></li>
+        <li><a href="../guias/claude/index.html" data-i18n="nav.guide">Guía de Claude</a></li>
+        <li><a href="../index.html#sobre-mi" data-i18n="nav.about">Sobre mí</a></li>
+        <li><a href="../index.html#contacto" class="nav__cta" data-i18n="nav.contact">Contacto</a></li>
+      </ul>
+    </div>
+  </nav>
+</header>
+<!-- /comun:header -->
+
+<main id="contenido">
+  <article class="section wrap--narrow wrap diario">
+    <p class="miga"><a href="../blog.html" data-i18n="crumb.writing">Escritos</a><span aria-hidden="true">›</span><a href="index.html" data-i18n="crumb.essays">Ensayos</a></p>
+    <p class="hero__eyebrow"><a href="index.html">Diario de un Robot</a> · <span data-lang-content="es">29 de noviembre de 2026</span><span data-lang-content="en" lang="en">November 29, 2026</span></p>
+    <h1 class="diario__titulo">La cabeza en las manos: contra quién pelea el Quijote</h1>
+    <p class="section__lead">¿Cómo distinguimos cuándo conviene pelear contra un cambio y cuándo estamos peleando con un molino?</p>
+    <p class="diario__meta">9 <span data-i18n="diario.minutes">min de lectura</span> · <a class="tag" href="index.html#t-maquinas-e-ia">Máquinas e IA</a> <a class="tag" href="index.html#t-filosofia">Filosofía</a> <a class="tag" href="index.html#t-escritura">Escritura</a></p>
+
+    <p class="diario-aviso" data-lang-content="en" lang="en">This essay is only available in Spanish for now.</p>
+    <div class="prose prose--diario" lang="es"><figure class="diario-fig"><img loading="lazy" decoding="async" width="1100" height="1368" alt="Gustave Doré, L&#x27;ingénieux hidalgo Don Quichotte de la Manche (1863), grabado de H. Pisan. Imagen: Wikimedia Commons, dominio público." src="../assets/img/diario/la-cabeza-en-las-manos/01.webp"><figcaption>Gustave Doré, <em>L'ingénieux hidalgo Don Quichotte de la Manche</em> (1863), grabado de H. Pisan. Imagen: <a href="https://commons.wikimedia.org/wiki/File:Don_Quijote_Illustration_by_Gustave_Dore_VII.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>, dominio público.</figcaption></figure>
+<p class="capitular">Mi hermana es docente y su queja no cambia: sus alumnos no leen la cursiva, escriben cada vez peor y se expresan con menos vocabulario. ¿Se están volviendo más brutos? Dejo la pregunta abierta hasta el final, porque primero hay que ordenar otra que la contiene (como una mamushka de preguntas). La duda es: ¿cómo distinguimos cuándo conviene pelear contra un cambio y cuándo uno está peleando con un molino?</p>
+<p>Todo cambio tecnológico tiene sus Quijotes. El de Cervantes ve gigantes donde hay molinos de viento, embiste con la lanza y el aspa lo levanta por el aire (Rocinante queda bastante peor que él). Nos quedamos con la imagen del loco que pelea contra lo que no existe, pero el libro es una pregunta antes que una moraleja: ¿cuándo pelear contra el cambio es locura y cuándo es lo correcto? Molinos hay, por supuesto. Gigantes también. El problema es que desde lejos se confunden.</p>
+<p>La tensión es más vieja que la novela. ¿El mundo es algo fijo a defender o una sustancia cambiante? A Heráclito se le atribuye el <em>panta rhei</em>, todo fluye, y <a href="tu-perro-vive-en-otro-mundo.html">el río</a> donde nadie se baña dos veces. Nietzsche, con su <em>amor fati</em> (en <em>La gaya ciencia</em> y en <em>Ecce Homo</em>), convirtió el fluir en una disciplina: querer lo que pasa. Platón, en cambio, necesita que <a href="no-tengo-ideas-propias.html">las ideas queden quietas</a>, eternas, porque solo sobre algo fijo se puede definir. Diógenes Laercio cuenta en sus <em>Vidas de los filósofos ilustres</em> (libro VI, unos seis siglos después de los hechos, así que va como anécdota) que Platón definió al hombre como un animal bípedo sin plumas y que Diógenes entró a la Academia con un gallo desplumado: “He aquí el hombre de Platón”. Platón parchó la definición con un agregado, “de uñas anchas”.</p>
+<p>Así funcionan los modelos. Nunca aciertan del todo, solo se corrigen. Cada corrección tiene su gallo desplumado esperando del otro lado de la puerta. Hasta la palabra <em>evolución</em> lo dice: viene del latín <em>evolvere</em>, desenrollar un pergamino (queda para otro día un artículo sobre que la evolución no siempre es positiva). No promete mejora, pero tampoco es cambio a secas, es algo que se despliega. Con Tolkien ya me pregunté <a href="tolkien-y-la-nocion-de-progreso.html">si el cambio es lo mismo que el progreso</a> (spoiler: no), así que acá lo doy por sentado.</p>
+<p>Todavía te debo un criterio para separar los molinos de los gigantes. Va a llegar, pero todavía no.</p>
+<p>La queja es eterna y eso aplica para los dos lados. En el <em>Fedro</em>, Platón pone en boca de Sócrates el mito de Theuth, el dios que le ofrece la escritura al rey Thamus como remedio para la memoria. El rey la rechaza: dará a los hombres apariencia de saber (no saber) y debilitará la memoria. (En <a href="quien-le-tiene-miedo-al-golem.html">el Golem</a> conté de pasada a un faraón que quiso prohibir la escritura; creo que era este, mi cabeza es una ensalada de datos a veces.) Los rapsodas griegos sabían la <em>Ilíada</em> de memoria y nosotros ya no sabemos ni un teléfono. Circula además una cita con cara de Sócrates, la de que “los niños de hoy aman el lujo”, que no es suya: la escribió <a href="https://quoteinvestigator.com/2010/05/01/misbehave/" target="_blank" rel="noopener noreferrer">Kenneth John Freeman en 1907</a>, resumiendo quejas griegas. Con los años se le pegó el nombre de Sócrates. ¿No hay nada nuevo bajo el sol?</p>
+<p>Se puede escribir sin entender, el rey tiene razón. Pero la escritura también es el lugar donde el pensamiento se hace. Pozo, en <em>Psicología del aprendizaje de las ciencias</em>, cita a Olson para decir que la magia de la escritura no viene de ser un dispositivo mnemónico sino de su función epistemológica. Meinardi, en <em>Educar en ciencias</em>, recoge a Sanmartí y colaboradores: cada palabra escrita representa un encuentro y, al mismo tiempo, una lucha con los saberes previos. Yo lo había escrito <a href="mi-escritura-es-el-deficit-de-atencion.html">en 2021</a> con menos citas: se piensa a través de la escritura, idea que le robé a Montaigne, como confesé en <a href="anatomia-de-un-fracaso-creativo.html">el ensayo sobre los fracasos creativos</a>.</p>
+<p>Que los docentes se hayan quejado siempre no prueba que esta vez se equivoquen ni que tengan razón (Pedro, el lobo y ñañaña). Los datos de la escuela argentina sirven de vacuna contra la nostalgia: según los censos nacionales, el analfabetismo era del 77 % en 1869, del 35 % en 1914 y del 8,4 % en 1960. Parece que nada es nuevo pero después llegan los datos de PISA y la duda vuelve.</p>
+<p>En <a href="https://www.argentina.gob.ar/sites/default/files/argentina_en_pisa_digital_2022_vf.pdf" target="_blank" rel="noopener noreferrer">PISA 2022</a> Argentina sacó 401 puntos en lectura y 378 en matemática, puesto 66 de 81 en matemática. Esa medición es anterior a ChatGPT, que salió a fines de noviembre de ese año. En <a href="https://chequeado.com/el-explicador/pruebas-pisa-2025-8-de-cada-10-estudiantes-argentinos-no-alcanza-el-nivel-minimo-en-matematica-y-el-59-tampoco-en-lectura/" target="_blank" rel="noopener noreferrer">PISA 2025</a>, la primera con la IA ya en el bolsillo de los chicos, la lectura bajó de 401 a 389 (el promedio de la OCDE es 461). Atención, son tres años con una pandemia y pantallas de todo tipo mezcladas, así que no lo uso como prueba de que la IA bajó los resultados. Correlación no es causalidad. Pero no podemos nunca dejar de lado los números.</p>
+<figure class="diario-fig"><img loading="lazy" decoding="async" width="900" height="1136" alt="Gustave Doré, L&#x27;ingénieux hidalgo Don Quichotte de la Manche (1863), grabado de H. Pisan. Imagen: Wikimedia Commons, dominio público." src="../assets/img/diario/la-cabeza-en-las-manos/02.webp"><figcaption>Gustave Doré, <em>L'ingénieux hidalgo Don Quichotte de la Manche</em> (1863), grabado de H. Pisan. Imagen: <a href="https://commons.wikimedia.org/wiki/File:Don_Quixote_1.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>, dominio público.</figcaption></figure>
+<p>Montaigne prefería una cabeza bien hecha a una bien llena. La frase se usa de bandera en cualquier discusión sobre educación (yo mismo la usé en el Golem). Lo que se olvida es que sin contenido no hay con qué pensar. Meinardi, en <em>Educar en ciencias</em>, dice con Arca, Guidoni y Mazzoli que conocimiento, experiencia y lenguaje forman un círculo que no se puede desmontar: lo que sabemos, lo que sabemos hacer y lo que podemos decir se sostienen entre sí. Una cabeza bien hecha está hecha de algo. Nadie compone como Stravinsky sin haber escuchado atentamente a Stravinsky y a todo lo que escuchó Stravinsky. El primer consejo que me dieron para escribir fue: "leé".</p>
+<p>Michel Serres lleva la discusión hasta el límite. Recuerda que Montaigne escribió su frase cuando la imprenta ya había mudado el saber a los estantes de las bibliotecas. En <em>Pulgarcita</em> dice que a los chicos de hoy les pasa algo parecido, pero más: el saber está afuera, en la computadora, delante de ellos, como si fueran san Dionisio, el obispo de París que según la leyenda caminó con la cabeza bajo el brazo. Es la imagen que me quedó de toda la discusión (después la conecto con el Caballero Verde). La cabeza llena ya está afuera, la tenemos en las manos, y <a href="un-libro-que-devora-a-todos-los-libros.html">el libro que devora a todos los libros</a> de Borges, el saber total que se escribe solo, es una cabeza digital que podemos llevar a todos lados, ahora incluso nos habla con otra voz. Lo que queda adentro nuestro es lo que no se puede mirar en una pantalla: el criterio para decidir qué mirar.</p>
+<figure class="diario-fig"><img loading="lazy" decoding="async" width="900" height="1350" alt="" src="../assets/img/diario/la-cabeza-en-las-manos/03.webp"></figure>
+<p><em>San Dionisio con la cabeza en las manos</em>, escultura atribuida al círculo de Antoine Le Moiturier (identificación del fotógrafo), Bode Museum, Berlín. Foto: <a href="https://commons.wikimedia.org/wiki/User:Dosseman" target="_blank" rel="noopener noreferrer">Dosseman</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>, vía <a href="https://commons.wikimedia.org/wiki/File:Bode_Museum_Cephalophore_Probably_St._Denis_1553.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>.</p>
+<p>Vi caer molinos con mis propias manos. Hago páginas web, redacción y motion design, y en los tres lo que antes podía llevar semanas de oficio hoy se resuelve en una sola tarde si uno sabe qué pedir. El costo del código está cerca de cero. Hasta Adobe, que vivió de vender las herramientas del oficio, tuvo que incorporarles IA. Dario Amodei, el director de Anthropic, <a href="https://www.axios.com/2025/05/28/ai-jobs-white-collar-unemployment-anthropic" target="_blank" rel="noopener noreferrer">advirtió en mayo de 2025</a> que la IA podría eliminar la mitad de los trabajos administrativos de entrada y llevar el desempleo a entre 10 y 20 % (cuidado igual con escuchar al que vende el problema y su solución, como dirían los gringos: <em>he's got a horse in that race</em>).</p>
+<p>Cuando el hacer se abarata, sube de precio lo que va antes del hacer: saber qué pedir, cómo describirlo y reconocer cuándo salió mal. Articular ideas pasa a ser la habilidad que se paga. Swartz y sus colaboradores, en <em>El aprendizaje basado en el pensamiento</em>, le dan un nombre técnico: metacognición y un aprendizaje paso a paso en escalerita: darse cuenta de qué tipo de pensamiento se hizo, describir la estrategia, evaluarla y planificar la próxima. Piden además enseñar a poner por escrito los pensamientos, no solo la información que se recaba.</p>
+<p>Al presupuestar habrá que descontar una parte. Lo digo como alguien que vive de escribir y a quien escribe le conviene que la palabra valga más.</p>
+<p>Los gigantes nuevos tienen forma de dependencia. Sigue ahí y cada vez está más concentrada: hoy pasa por cuatro empresas de modelos. El <em>open source</em> ayuda, pero con matices, porque casi siempre lo que se abre son los pesos del modelo y no los datos ni el entrenamiento. Los chips para correrlos están en muy pocas manos. Después viene la IA soberana, que suena a consuelo hasta que uno recuerda que un modelo propio de cada Estado también es un modelo de cada Estado, con todo lo que cada Estado quiera saber de su gente. Al final de ese camino está el Leviatán de la vigilancia total, llamemé paranoico, pero la transparencia total puede tener sus peligros.</p>
+<p>Acá se cierra lo que dejé abierto en la segunda parte. El criterio que te debía es este: se pelea contra lo que la herramienta nos hace. La caligrafía puede ser un molino, una representación de algo que ya no tiene tanto valor, pero que esconde algo que sí detrás. La vigilancia total y la cabeza vacía no lo son, son verdaderos gigantes.</p>
+<p>González Galli y colaboradores escriben sobre los obstáculos epistemológicos indicando que nunca desaparecen y que superarlos consiste en regularlos. Lo llaman vigilancia metacognitiva: saber en qué consiste el obstáculo, reconocerlo en producciones propias y ajenas y regular su uso según el contexto. Con las herramientas pasa algo parecido: se regulan y lo primero que se regula es el uso propio. Mi texto igual corre un riesgo. El río de Heráclito invita a la teleología, que según los mismos autores es suponer que todas las entidades existen y son como son para alcanzar fines predeterminados. Yo no sé adonde va el cambio, la geografía por la que se desarrollará el río me es desconocida.</p>
+<p>Mi criterio, además, se tambalea. Si no hay una esencia humana, tampoco hay una lista fija de lo que necesitamos para pensar. Isaiah Berlin llamó <a href="que-es-esa-extrana-forma-de-amar.html">pluralismo</a> a la idea de que existen valores verdaderos que chocan entre sí sin una medida común: no hay una respuesta única sobre qué es molino y qué es gigante, se elige caso por caso. Tampoco hay una respuesta única sobre qué necesitamos los humanos: lo necesario para un cazador fue distinto a lo necesario para un agricultor medieval y es distinto a lo necesario para un urbanita de una metrópolis moderna.</p>
+<p>En <a href="quien-le-tiene-miedo-al-golem.html">el Golem</a> defendí la calculadora como una prótesis que la escuela había rechazado sin justificación y sigo pensando que tenía algo de razón (pero no tanta). Pero la calculadora reemplaza la cuenta. La IA puede reemplazar el razonamiento que queríamos entrenar. Meinardi, en <em>Educar en ciencias</em>, separa los ejercicios, donde quien los hace domina todos los conceptos y procedimientos necesarios, de los problemas, que exigen construir estrategias de resolución. Fabre y Orange van más lejos: una cosa es resolver el problema que el docente ya formuló y otra es problematizar, construir el problema uno mismo. Una calculadora resuelve ejercicios. Una IA puede resolver problemas ya formulados y, de yapa, saltearse la parte de formularlos. Ahí sí hay un gigante, parecido al de siempre: la cabeza vacía y encima deshecha.</p>
+<p>Todo esto lo dice alguien con dos privilegios. Me formé sin IA: el secundario, la facultad y el profesorado los hice con derivadas e integrales a mano porque la calculadora gráfica estaba prohibida. Y <a href="tu-hobby-te-da-plata-y-ahora.html">vivo de escribir</a>, así que cualquier elogio de la palabra me conviene. Hoy estudio Edición en Filo y la IA cambió cómo estudio. Creo que la herramienta le rinde a quien ya tiene la cabeza bien hecha y puede impedirles a los chicos que lleguen a hacérsela, pero, como siempre, no hay que creer en los profetas. Seguro me sorprenderán decenas de cosas que hoy no logro ni imaginar.</p>
+<p>Sanmartí lo dice mejor en <em>Evaluar y aprender, un único proceso</em>: si un aprendiz hace bien una actividad a la primera, es porque ya lo sabía (o porque copió) y el error es el punto de partida que nos permite aprender. Una herramienta que elimina el error elimina también ese punto de partida.</p>
+<p>Hay un poema inglés de fines del siglo XIV, <em>Sir Gawain and the Green Knight</em>, que para mí entiende esto mejor que yo. Un caballero verde entra a la corte del rey Arturo y propone un juego: que alguien le corte la cabeza, con la condición de devolverle el golpe un año después. Gawain acepta y hace el corte. El Caballero levanta la cabeza del suelo, se va con ella en la mano y le recuerda la cita. Un año y un día más tarde Gawain llega a la Capilla Verde y pone el cuello a disposición. El hacha baja tres veces. En la primera Gawain se encoge y el Caballero se lo reprocha. En la segunda se queda firme y el hacha frena en el aire. La tercera le corta apenas la piel. Nadie puede entregar el cuello por Gawain. Nadie puede quitarle la experiencia de la entrega a una fuerza mayor a él que no entiende.</p>
+<figure class="diario-fig"><img loading="lazy" decoding="async" width="900" height="1141" alt="" src="../assets/img/diario/la-cabeza-en-las-manos/04.webp"></figure>
+<p>El Caballero Verde con su cabeza en la mano, ilustración del manuscrito de <em>Sir Gawain and the Green Knight</em> (Cotton Nero A.x, British Library, fines del siglo XIV). Imagen: <a href="https://commons.wikimedia.org/wiki/File:Gawain_and_the_Green_Knight.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>, dominio público.</p>
+<p>Tres cabezas, entonces: la bien hecha de Montaigne, la que Serres lleva en las manos y la que Gawain pone bajo el hacha.</p>
+<p>Vuelvo a los alumnos de mi hermana. No sé si son más brutos. Sé que la cabeza se hace despacio, con errores y con textos largos. Ellos tienen a disposición una herramienta que llega antes que el error. Puede que en algún momento los alumnos no puedan ni leer en cursiva, seguramente los docentes seguirán quejándose de cómo estamos peor que antes, lo que no sabemos todavía es si esta vez es verdad.</p>
+<p>Rindo 3 exámenes esta semana y doy una capacitación sobre IA. Este artículo nace de procrastinar (palabra del mal) todas esas cosas. Después toca volver al trabajo unos días y finalmente unas vacaciones (donde espero seguir con la escritura). Espero que tu diciembre sea ameno, en mi mente es un mes enquilombado, caluroso y lleno de intensidad social. Veremos.</p>
+<p><strong>Escribí leyendo</strong></p>
+<ul>
+<li>Platón, <em>Fedro</em>. Diógenes Laercio, <em>Vidas de los filósofos ilustres</em>, libro VI. Nietzsche, <em>La gaya ciencia</em> y <em>Ecce Homo</em>. Cervantes, <em>Don Quijote de la Mancha</em>. Montaigne, <em>Ensayos</em>. Michel Serres, <em>Pulgarcita</em> (<em>Petite Poucette</em>, 2012). <em>Sir Gawain and the Green Knight</em>, poema en inglés medio de fines del siglo XIV.</li>
+<li>Kenneth John Freeman, <em>Schools of Hellas</em> (1907). El origen de la cita falsa de Sócrates está rastreado en <a href="https://quoteinvestigator.com/2010/05/01/misbehave/" target="_blank" rel="noopener noreferrer">Quote Investigator</a>.</li>
+<li>Meinardi y otros, <em>Educar en ciencias</em> (2010). Pozo, <em>Psicología del aprendizaje de las ciencias</em> (2014). Swartz y otros, <em>El aprendizaje basado en el pensamiento</em>. Sanmartí, <em>Evaluar y aprender, un único proceso</em> (2019). González Galli y otros, <em>Concepciones y obstáculos epistemológicos</em> (<em>Ciência &amp; Educação</em>, 2022). Fabre y Orange, <em>Construcción de problemas y superación de obstáculos</em> (2001).</li>
+<li>Dario Amodei en Axios, <a href="https://www.axios.com/2025/05/28/ai-jobs-white-collar-unemployment-anthropic" target="_blank" rel="noopener noreferrer">“Behind the Curtain: A white-collar bloodbath”</a> (28/5/2025).</li>
+<li>PISA 2022: <a href="https://www.argentina.gob.ar/sites/default/files/argentina_en_pisa_digital_2022_vf.pdf" target="_blank" rel="noopener noreferrer">Argentina en PISA 2022</a>. PISA 2025: <a href="https://chequeado.com/el-explicador/pruebas-pisa-2025-8-de-cada-10-estudiantes-argentinos-no-alcanza-el-nivel-minimo-en-matematica-y-el-59-tampoco-en-lectura/" target="_blank" rel="noopener noreferrer">Chequeado</a>. Analfabetismo: censos nacionales de 1869, 1914 y 1960.</li>
+</ul>
+<p>Nos leemos la próxima,
+Fidel</p></div>
+    
+    <div class="cierre">
+    <section class="diario-seguir" aria-labelledby="seguirTitulo">
+      <h2 id="seguirTitulo" data-i18n="diario.keepReading">Seguir leyendo</h2>
+      <ul class="diario-rels"><li class="diario-rel"><a href="tu-hobby-te-da-plata-y-ahora.html"><span class="diario-rel__tema"><span data-lang-content="es">Mismo tema: Filosofía</span><span data-lang-content="en" lang="en">Same topic: Filosofía</span></span><span class="diario-rel__t">Tu hobby te da plata, ¿y ahora?</span><span class="diario-rel__m">18 de marzo de 2025 · 6 min</span></a></li><li class="diario-rel"><a href="no-tengo-ideas-propias.html"><span class="diario-rel__tema"><span data-lang-content="es">Mismo tema: Filosofía</span><span data-lang-content="en" lang="en">Same topic: Filosofía</span></span><span class="diario-rel__t">No tengo ideas propias</span><span class="diario-rel__m">13 de abril de 2026 · 15 min</span></a></li><li class="diario-rel"><a href="tolkien-y-la-nocion-de-progreso.html"><span class="diario-rel__tema"><span data-lang-content="es">Mismo tema: Filosofía</span><span data-lang-content="en" lang="en">Same topic: Filosofía</span></span><span class="diario-rel__t">J.R.R. Tolkien y la noción de progreso</span><span class="diario-rel__m">10 de junio de 2020 · 12 min</span></a></li></ul>
+      <nav class="diario-nav" aria-label="Ensayo anterior y siguiente"><a class="diario-nav__prev" href="no-hay-ciencia-sin-metaforas.html"><span data-i18n="diario.prev">← Anterior</span><b>No hay ciencia sin metáforas: el caso del código genético</b></a><a class="diario-nav__next" href="los-siete-pecados-capitales-de-la-ciencia.html"><span data-i18n="diario.next">Siguiente →</span><b>Los siete pecados capitales de la ciencia</b></a></nav>
+    </section>
+
+    <section class="cierre__sub" aria-labelledby="subTitulo">
+      <h2 id="subTitulo"><span data-lang-content="es">Un ensayo por semana, en tu mail.</span><span data-lang-content="en" lang="en">One essay a week, in your inbox.</span></h2>
+      <p><span data-lang-content="es">Escribo ficción y ensayo desde 2020. Si te gustó este, el próximo llega a tu casilla.</span><span data-lang-content="en" lang="en">I've been writing fiction and essays since 2020. If you liked this one, the next lands in your inbox.</span></p>
+      <div><a class="btn btn--accent" href="https://diariodeunrobot.substack.com/" target="_blank" rel="noopener noreferrer"><span data-lang-content="es">Suscribirme al newsletter</span><span data-lang-content="en" lang="en">Subscribe to the newsletter</span></a></div>
+    </section>
+
+    <p class="cierre__cafe"><a href="https://cafecito.app/fidelchaves" target="_blank" rel="noopener noreferrer"><span data-lang-content="es">Si te sirvió, invitame un cafecito.</span><span data-lang-content="en" lang="en">If this was useful, buy me a coffee.</span></a></p>
+    <p class="cierre__nota"><span data-lang-content="es">Versión corregida para el sitio.</span><span data-lang-content="en" lang="en">Revised version for the site.</span> <a href="https://diariodeunrobot.substack.com/p/la-cabeza-en-las-manos" target="_blank" rel="noopener noreferrer"><span data-lang-content="es">Original en Substack</span><span data-lang-content="en" lang="en">Original on Substack</span></a>, <span data-lang-content="es">29 de noviembre de 2026</span><span data-lang-content="en" lang="en">November 29, 2026</span>.</p>
+    </div>
+  </article>
+</main>
+
+<!-- comun:footer -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer3">
+      <nav aria-labelledby="footConocerme">
+        <h2 id="footConocerme" data-i18n="footer.know">Conocerme</h2>
+        <ul>
+          <li><a href="../cv.html">CV</a></li>
+          <li><a class="footer__press" href="../press-kit.html">Press kit</a></li>
+        </ul>
+      </nav>
+      <nav aria-labelledby="footSeguirme">
+        <h2 id="footSeguirme" data-i18n="footer.follow">Seguirme</h2>
+        <ul>
+          <li><a href="https://diariodeunrobot.substack.com/" target="_blank" rel="noopener noreferrer">Newsletter: Diario de un Robot</a></li>
+          <li><a href="https://www.linkedin.com/in/fidel-chaves" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          <li><a href="https://www.instagram.com/fidelchaves/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+        </ul>
+      </nav>
+      <nav aria-labelledby="footMas">
+        <h2 id="footMas" data-i18n="footer.more">Más</h2>
+        <ul>
+          <li><a class="footer__tm" href="../maquina-del-tiempo.html" data-i18n="footer.timeMachine">Máquina del tiempo</a></li>
+          <li><a class="footer__arcade" href="../arcade.html" data-i18n="footer.arcade">La guardería (arcade)</a></li>
+          <li><a href="../cursada/">Cursada</a></li>
+          <li><a href="https://cafecito.app/fidelchaves" target="_blank" rel="noopener noreferrer">Cafecito</a></li>
+        </ul>
+      </nav>
+    </div>
+    <p class="footer3__base">© <span id="year">2026</span> Fidel Chaves · Buenos Aires, Argentina · <a href="../privacidad.html"><span data-lang-content="es">Privacidad</span><span data-lang-content="en" lang="en">Privacy</span></a></p>
+    <button type="button" class="pocion" data-creature="pocion" data-px="3" aria-label="Drink me" aria-haspopup="dialog"><span class="pocion__tag" aria-hidden="true">DRINK ME</span></button>
+  </div>
+</footer>
+<!-- /comun:footer -->
+
+<script src="../assets/js/main.js" defer></script>
+<script src="../assets/js/sistema.js" defer></script>
+</body>
+</html>
