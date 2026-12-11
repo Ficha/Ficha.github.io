@@ -6,9 +6,11 @@
 > Autor semanal del newsletter "Diario de un Robot" (ensayo y ficción sobre
 > ciencia y tecnología) desde 2020.
 
-Fidel Chaves es un redactor y editor de Buenos Aires, Argentina. Este sitio es
-su hub personal: perfil profesional, servicios freelance, portfolio en redes
-y CV.
+Fidel Chaves es redactor científico y editor, de Buenos Aires, Argentina. Este
+sitio reúne su perfil profesional, sus servicios freelance con precios de
+referencia, su portfolio y su CV. Lo personal (escritos, juegos, el álbum de
+criaturitas) está en una página aparte. El inicio y el portfolio tienen versión
+en inglés en [ficha.github.io/en/](https://ficha.github.io/en/).
 
 ## Servicios freelance
 
@@ -18,6 +20,18 @@ y CV.
   para redes.
 - Ghostwriting y gestión de LinkedIn: estrategia de contenido, posts y
   newsletters con cadencia semanal sostenida.
+
+Precios de referencia, en dólares: una pieza desde USD 250, un proyecto desde
+USD 1.200 y el acompañamiento mensual desde USD 900 por mes. Cada trabajo se
+cotiza con un presupuesto cerrado antes de arrancar.
+
+## Portfolio
+
+[ficha.github.io/portfolio.html](https://ficha.github.io/portfolio.html)
+([en inglés](https://ficha.github.io/en/portfolio.html)): trabajo en Stämm
+(sitio, lanzamiento del High-Throughput Bioprocessor, LinkedIn de la empresa,
+reels), en Awkbit (sitio y guía de gestión de desarrollo de software), trabajo
+freelance, docencia, investigación y escritura propia.
 
 ## Blog
 
@@ -62,7 +76,8 @@ publicadas en [ficha.github.io](https://ficha.github.io/#testimonios).
 - [LinkedIn](https://www.linkedin.com/in/fidel-chaves): actividad profesional.
 - [Instagram](https://www.instagram.com/fidelchaves/): @fidelchaves.
 - [Diario de un Robot (Substack)](https://diariodeunrobot.substack.com/): newsletter semanal, ensayo y ficción.
-- [Blog](https://ficha.github.io/blog.html): ficción y ensayos migrados al sitio propio.
+- [Escritos](https://ficha.github.io/blog.html): ficción y ensayos migrados al sitio propio.
+- [Por mi cuenta](https://ficha.github.io/por-mi-cuenta.html): todo lo personal junto: escritos, guía de Claude, arcade, máquina del tiempo y álbum de criaturitas.
 - [Diario de un Robot, archivo](https://ficha.github.io/ensayos/): los 40 ensayos del newsletter, corregidos, con buscador y filtros por tema.
 - [CV](https://ficha.github.io/cv.html): trayectoria completa en la web, con PDF en español, inglés y francés como opción secundaria.
 - [Press kit](https://ficha.github.io/press-kit.html): bios, foto, logos, paleta y tipografías para prensa, con descarga en ZIP.

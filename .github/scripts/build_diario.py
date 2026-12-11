@@ -244,7 +244,7 @@ def pagina(molde, e, todos, i):
            "keywords": ", ".join(e["etiquetas"]), "articleSection": e["etiquetas"][0] if e["etiquetas"] else "Ensayo",
            "isPartOf": {"@type": "Blog", "name": "Diario de un Robot", "url": f"{SITIO}/ensayos/"}, "sameAs": e["url"]},
           {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
-              {"@type": "ListItem", "position": 1, "name": "Blog", "item": f"{SITIO}/blog.html"},
+              {"@type": "ListItem", "position": 1, "name": "Escritos", "item": f"{SITIO}/blog.html"},
               {"@type": "ListItem", "position": 2, "name": "Diario de un Robot", "item": f"{SITIO}/ensayos/"},
               {"@type": "ListItem", "position": 3, "name": e["titulo"], "item": url}]}]
     extra = (f'<meta property="og:image" content="{imagen}">\n'

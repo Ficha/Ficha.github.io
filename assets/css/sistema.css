@@ -194,7 +194,7 @@ button.btn { font-family: var(--font-mono); }
 .panel--ink { background: var(--ink); color: var(--paper); }
 .panel--ink .tex { background-image: radial-gradient(circle, var(--paper) 1.3px, transparent 1.9px); background-size: 7px 7px; opacity: .22; }
 .p-main { grid-column: span 4; grid-row: span 2; padding: clamp(18px, 3vw, 34px); justify-content: flex-end; min-height: 440px; }
-.p-photo { grid-column: span 2; padding: 0; justify-content: flex-start; gap: 0; }
+.p-photo { grid-column: span 2; grid-row: span 2; padding: 0; justify-content: flex-start; gap: 0; }
 .p-crea { grid-column: span 2; flex-direction: row; flex-wrap: wrap; justify-content: center; align-items: center; gap: 6px; padding: 12px; min-height: 150px; }
 .p-crea .spr { background: var(--paper); border: var(--border-w) solid var(--ink); padding: 6px; }
 .hero__figure { margin: 0; display: flex; flex-direction: column; width: 100%; flex: 1; min-height: 0; }
@@ -219,8 +219,9 @@ button.btn { font-family: var(--font-mono); }
 @media (max-width: 759px) {
   .sheet { grid-template-columns: 1fr 1fr; }
   .p-main { grid-column: span 2; grid-row: auto; min-height: 0; }
-  .p-photo, .p-crea { grid-column: span 2; }
-  .flip { min-height: 340px; }
+  .p-photo, .p-crea { grid-column: span 2; grid-row: auto; }
+  /* En el teléfono el robot acompaña, no tapa: el texto va primero y el robot ocupa menos alto */
+  .flip { min-height: 220px; }
 }
 
 /* secciones */
@@ -886,6 +887,25 @@ main > .section:first-child { border-top: 0; margin-top: 0; padding-top: 44px; }
 .lab { display: inline-block; font: 700 .6875rem/1.3 var(--font-mono); letter-spacing: .12em; text-transform: uppercase; padding: 2px 8px; border: 2px solid var(--ink); }
 .lab--cliente { background: var(--ink); color: var(--paper); }
 .lab--propio { background: var(--accent); color: var(--on-accent, #0b0b0c); }
+
+/* precios de referencia (inicio) */
+.precios { display: grid; gap: 16px; grid-template-columns: 1fr; }
+@media (min-width: 760px) { .precios { grid-template-columns: repeat(3, 1fr); } }
+.precio { border: var(--border-w) solid var(--ink); padding: 18px; background: var(--paper); box-shadow: var(--shadow-hard); }
+.precio h4 { font: 700 .8rem/1.3 var(--font-mono); letter-spacing: .12em; text-transform: uppercase; margin: 0 0 8px; }
+.precio__monto { font: 400 1.6rem/1.1 var(--font-display); text-transform: uppercase; margin: 0 0 10px; }
+.precio p:last-child { margin-bottom: 0; }
+.precios__nota { color: var(--ink-soft); margin-top: 14px; }
+
+/* páginas de listado: portfolio y por mi cuenta */
+.lista-trabajo { display: grid; gap: 16px; grid-template-columns: 1fr; margin: 0 0 8px; padding: 0; list-style: none; }
+@media (min-width: 760px) { .lista-trabajo { grid-template-columns: repeat(2, 1fr); } }
+.lista-trabajo > li { border: var(--border-w) solid var(--ink); padding: 16px 18px; background: var(--paper); }
+.lista-trabajo h3 { font-size: 1.15rem; margin: 0 0 6px; }
+.lista-trabajo p { margin: 0 0 8px; }
+.lista-trabajo .card__links { margin-top: 6px; }
+.etapa { color: var(--ink-soft); font: 700 .72rem/1.4 var(--font-mono); letter-spacing: .1em; text-transform: uppercase; margin: -6px 0 16px; }
+.p-crea--sola { min-height: 0; }
 .card__tags { margin: 18px 0 0; align-self: flex-start; display: flex; flex-wrap: wrap; gap: 6px; }
 .card__tags .tag { margin: 0; }
 .puertas { display: grid; gap: 12px; margin-top: 24px; }

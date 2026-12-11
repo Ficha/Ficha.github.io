@@ -12,7 +12,7 @@ Uso:
   python build_comun.py           # reescribe
   python build_comun.py --check   # no escribe; sale con 1 si algo está desactualizado
 
-No toca diario/, quests/, cursada/, arboretum/, voz-*/ ni _anterior/ (apps y respaldo con su propio proyecto y su propia CSP).
+No toca en/ (lo regenera build_en.py, que se corre al final), diario/, quests/, cursada/, arboretum/, voz-*/ ni _anterior/ (apps y respaldo con su propio proyecto y su propia CSP).
 Los generadores (build_diario, build_guia_claude, build_faeton) lo llaman al terminar.
 """
 import re
@@ -22,7 +22,7 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parents[2]
 COMUN = Path(__file__).resolve().parent / "comun"
 REDIRECCIONES = {"guias/claude/v1.html"}  # páginas de solo redirección: sin header ni footer
-EXCLUIDAS = {"diario", "quests", "cursada", "arboretum", "voz-18b1dedc", "voz-754ae88a", "_anterior", ".github", ".scratch", ".git", "node_modules"}
+EXCLUIDAS = {"en", "diario", "quests", "cursada", "arboretum", "voz-18b1dedc", "voz-754ae88a", "_anterior", ".github", ".scratch", ".git", "node_modules"}
 ABSOLUTAS = {"404.html"}  # GitHub Pages la sirve desde cualquier ruta
 
 # nombre -> (patrón del bloque viejo, sin marcas)
@@ -96,10 +96,15 @@ def main():
             viejos.append(rel.as_posix())
             if not solo_check:
                 p.write_text(n, encoding="utf-8", newline="\n")
+    # en/ sale de las páginas en castellano ya armadas: se regenera (o se chequea) después
+    import subprocess
+    en = subprocess.run([sys.executable, str(Path(__file__).with_name("build_en.py"))] + (["--check"] if solo_check else []))
     if solo_check:
         if viejos:
             print(f"{len(viejos)} páginas desactualizadas (corré build_comun.py):")
             print("\n".join("  " + v for v in viejos[:20]))
+            sys.exit(1)
+        if en.returncode:
             sys.exit(1)
         print("build_comun: todo al día")
     else:

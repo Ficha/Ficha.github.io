@@ -6,10 +6,15 @@ Pensado para GitHub Pages.
 ## Estructura
 
 ```
-index.html
+index.html                          ← inicio: servicios, precios de referencia, portfolio corto, contacto
+portfolio.html                      ← portfolio completo (clientes, docencia, investigación, escritura propia)
+por-mi-cuenta.html                  ← todo lo personal junto; acá vive el álbum de criaturitas (<div id="album">)
+en/                                 ← inicio y portfolio en inglés. NO se editan: los genera
+                                      .github/scripts/build_en.py con el diccionario `en` de main.js
+                                      (build_comun.py lo corre al final)
 404.html                            ← página de error personalizada (GitHub Pages la sirve sola)
 cv.html                             ← CV completo en HTML, bilingüe, sin descargar nada
-blog.html                           ← índice del blog (ficción + ensayos)
+blog.html                           ← Escritos: índice de ficción, ensayos y guías
 ficcion/la-chispa.html              ← adelanto de ficción, linkeado desde #portfolio y desde blog.html
 ficcion/_template.html              ← plantilla para nuevos posts de ficción (copiar, no editar el original)
 ensayos/no-tengo-ideas-propias.html ← primer ensayo migrado desde Substack

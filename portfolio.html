@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="es-AR" data-lang-page="es">
+<head>
+<meta charset="UTF-8">
+<!-- comun:head-seguridad -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com https://*.google-analytics.com; connect-src 'self' https://formspree.io https://script.google.com https://script.googleusercontent.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com; img-src 'self' data: https://*.google-analytics.com https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' https://formspree.io;">
+
+<!-- Arranque: consentimiento de analytics (Consent Mode v2), gtag diferido y modo sober up. Es un archivo y no un script en línea para que script-src no necesite 'unsafe-inline' -->
+<script src="assets/js/inicio.js"></script>
+<link rel="stylesheet" href="assets/css/sober.css">
+<!-- /comun:head-seguridad -->
+
+<meta name="theme-color" id="themeColorMeta" content="#f5f5f3">
+<!-- Anti-flash: aplica el tema guardado (y su theme-color) antes del primer paint -->
+<script src="assets/js/tema-inicial.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio | Fidel Chaves</title>
+<meta name="description" content="Portfolio completo de Fidel Chaves: comunicación científica en Stämm, UX writing y ghostwriting en Awkbit, trabajo freelance, docencia, investigación y escritura propia.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://ficha.github.io/portfolio.html">
+<link rel="alternate" hreflang="es" href="https://ficha.github.io/portfolio.html">
+<link rel="alternate" hreflang="en" href="https://ficha.github.io/en/portfolio.html">
+<link rel="alternate" hreflang="x-default" href="https://ficha.github.io/portfolio.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Portfolio | Fidel Chaves">
+<meta property="og:description" content="Portfolio completo de Fidel Chaves: comunicación científica en Stämm, UX writing y ghostwriting en Awkbit, trabajo freelance, docencia, investigación y escritura propia.">
+<meta property="og:url" content="https://ficha.github.io/portfolio.html">
+<meta property="og:image" content="https://ficha.github.io/assets/img/og-cover.png">
+<meta property="og:image:alt" content="Fidel Chaves | Redactor científico">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="es_AR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://ficha.github.io/assets/img/og-cover.png">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/img/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="assets/img/favicon-16.png" type="image/png" sizes="16x16">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png" sizes="180x180">
+<link rel="preload" href="assets/fonts/anton-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/newsreader-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/sistema.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "name": "Portfolio | Fidel Chaves",
+  "description": "Portfolio completo de Fidel Chaves: comunicación científica en Stämm, UX writing y ghostwriting en Awkbit, trabajo freelance, docencia, investigación y escritura propia.",
+  "url": "https://ficha.github.io/portfolio.html",
+  "inLanguage": "es-AR",
+  "isPartOf": { "@type": "WebSite", "name": "Fidel Chaves", "url": "https://ficha.github.io/" },
+  "mainEntity": { "@type": "Person", "name": "Fidel Chaves", "url": "https://ficha.github.io/", "jobTitle": "Redactor científico" }
+}
+</script>
+</head>
+<body data-meta-key="portfolioPage">
+
+<a class="skip-link" href="#contenido" data-i18n="skipLink">Saltar al contenido</a>
+
+<!-- comun:cookies -->
+<div class="cookie-consent" id="cookieConsent" role="region" aria-label="Cookies">
+  <p class="cookie-consent__message" data-i18n="cookieConsent.message">Uso Google Analytics para entender qué contenido funciona. No hay cookies de publicidad ni venta de datos a terceros.</p>
+  <div class="cookie-consent__actions">
+    <button type="button" class="btn btn--accent" id="cookieAccept" data-i18n="cookieConsent.accept">Aceptar</button>
+    <button type="button" class="btn btn--ghost" id="cookieReject" data-i18n="cookieConsent.reject">Rechazar</button>
+  </div>
+</div>
+<!-- /comun:cookies -->
+
+<!-- comun:header -->
+<header class="site-header">
+  <nav class="nav" aria-label="Navegación principal">
+    <a href="index.html" class="nav__brand"><span class="spr" aria-hidden="true"><svg width="22" height="24" viewBox="0 0 11 12" shape-rendering="crispEdges"><use href="assets/img/sprites.svg#s-64ca95e6"/></svg></span>Fidel Chaves</a>
+    <div class="nav__right">
+      <div class="nav__controls">
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="Cambiar a modo oscuro" aria-pressed="false"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M19 13.5A8 8 0 1 1 10.5 5a6.3 6.3 0 0 0 8.5 8.5z"/></svg></button>
+        <button type="button" class="icon-btn" id="langToggle" lang="en" aria-label="Switch to English">EN</button>
+      </div>
+      <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu">
+        <span class="sr-only" data-i18n="nav.openMenu">Abrir menú</span>
+        <span aria-hidden="true">☰</span>
+      </button>
+      <ul class="nav__menu" id="navMenu">
+        <li><a href="portfolio.html" data-i18n="nav.work">Trabajo</a></li>
+        <li><a href="index.html#servicios" data-i18n="nav.services">Servicios</a></li>
+        <li><a href="index.html#sobre-mi" data-i18n="nav.about">Sobre mí</a></li>
+        <li><a href="index.html#contacto" class="nav__cta" data-i18n="nav.contact">Contacto</a></li>
+      </ul>
+    </div>
+  </nav>
+</header>
+<!-- /comun:header -->
+
+<main id="contenido">
+  <section class="section section--first">
+    <div class="wrap">
+      <p class="miga"><a href="index.html"><span data-lang-content="es">Inicio</span><span data-lang-content="en" lang="en">Home</span></a><span aria-hidden="true">›</span><span aria-current="page"><span data-lang-content="es">Portfolio</span><span data-lang-content="en" lang="en">Portfolio</span></span></p>
+      <h1><span data-lang-content="es">Portfolio</span><span data-lang-content="en" lang="en">Portfolio</span></h1>
+      <p class="section__lead"><span data-lang-content="es">Todo lo que hice para clientes, con links a lo publicado. Los números son los que medí en cada trabajo.</span><span data-lang-content="en" lang="en">Everything I’ve done for clients, with links to what was published. The figures are the ones I measured on each job.</span></p>
+    </div>
+  </section>
+    <section class="section" id="stamm" aria-labelledby="stamm-t">
+      <div class="wrap">
+      <h2 id="stamm-t"><span data-lang-content="es">Stämm Biotech</span><span data-lang-content="en" lang="en">Stämm Biotech</span></h2>
+      <p class="etapa"><span data-lang-content="es">Especialista en comunicación científica · desde octubre de 2023</span><span data-lang-content="en" lang="en">Science communication specialist · since October 2023</span></p>
+      <ul class="lista-trabajo">
+        <li>
+          <h3><span data-lang-content="es">Sitio web</span><span data-lang-content="en" lang="en">Website</span></h3>
+          <p><span data-lang-content="es">Lideré la arquitectura de contenidos y la redacción (UX writing) del rediseño integral del sitio, junto con diseño y desarrollo.</span><span data-lang-content="en" lang="en">I led the content architecture and the writing (UX writing) for the full website redesign, working with design and development.</span></p>
+          <div class="card__links"><a href="https://www.stamm.bio" target="_blank" rel="noopener noreferrer" class="card__link"><span data-lang-content="es">Ver sitio</span><span data-lang-content="en" lang="en">See the site</span> <span aria-hidden="true">❧</span></a></div>
+        </li>
+        <li>
+          <h3><span data-lang-content="es">Lanzamiento del HTB</span><span data-lang-content="en" lang="en">HTB launch</span></h3>
+          <p><span data-lang-content="es">Comunicado de prensa y guion del video del High-Throughput Bioprocessor (HTB), un biorreactor sin burbujas para cultivar células, presentado en marzo de 2026.</span><span data-lang-content="en" lang="en">Press release and launch video script for the High-Throughput Bioprocessor (HTB), a bubble-free bioreactor for growing cells, launched in March 2026.</span></p>
+          <div class="card__links"><a href="https://www.stamm.bio/stamm-redefines-biomanufacturing-with-a-bubble-free-high-throughput-bioprocessor-built-for-decentralized-production/" target="_blank" rel="noopener noreferrer" class="card__link"><span data-lang-content="es">Leer el comunicado</span><span data-lang-content="en" lang="en">Read the press release</span> <span aria-hidden="true">❧</span></a><a href="https://www.youtube.com/watch?v=QuVRVQ3TBi4" target="_blank" rel="noopener noreferrer" class="card__link"><span data-lang-content="es">Ver el video</span><span data-lang-content="en" lang="en">Watch the video</span> <span aria-hidden="true">❧</span></a></div>
+        </li>
+        <li>
+          <h3><span data-lang-content="es">LinkedIn de la empresa</span><span data-lang-content="en" lang="en">Company LinkedIn</span></h3>
+          <p><span data-lang-content="es">Ghostwriting corporativo con estrategia y posteos semanales, incluida la cobertura del congreso BIO 2026. La comunidad pasó de 9.500 a 16.471 seguidores (+73 %) entre octubre de 2023 y agosto de 2026.</span><span data-lang-content="en" lang="en">Corporate ghostwriting with strategy and weekly posts, including coverage of the BIO 2026 convention. The community grew from 9,500 to 16,471 followers (+73%) between October 2023 and August 2026.</span></p>
+          <div class="card__links"><a href="https://www.linkedin.com/company/stammbio/" target="_blank" rel="noopener noreferrer" class="card__link"><span data-lang-content="es">Ver la página</span><span data-lang-content="en" lang="en">See the page</span> <span aria-hidden="true">❧</span></a></div>
+        </li>
+        <li>
+          <h3><span data-lang-content="es">Reel explicativo</span><span data-lang-content="en" lang="en">Explainer reel</span></h3>
+          <p><span data-lang-content="es">Lo escribí, lo produje y lo protagonicé. Pasó los 4.000 likes y los 80 comentarios.</span><span data-lang-content="en" lang="en">I wrote, produced and presented it. It passed 4,000 likes and 80 comments.</span></p>
+          <div class="card__links"><a href="https://www.instagram.com/p/DWpIb1ukQZX/" target="_blank" rel="noopener noreferrer" class="card__link"><span data-lang-content="es">Ver el reel</span><span data-lang-content="en" lang="en">Watch the reel</span> <span aria-hidden="true">❧</span></a></div>
+        </li>
+        <li>
+          <h3><span data-lang-content="es">Reel de entrevista</span><span data-lang-content="en" lang="en">Interview reel</span></h3>
+          <p><span data-lang-content="es">Conducción y edición de una entrevista en formato reel para Instagram.</span><span data-lang-content="en" lang="en">I hosted and edited an interview in reel format for Instagram.</span></p>
+          <div class="card__links"><a href="https://www.instagram.com/p/DXxMZVJJm4G/" target="_blank" rel="noopener noreferrer" class="card__link"><span data-lang-content="es">Ver el reel</span><span data-lang-content="en" lang="en">Watch the reel</span> <span aria-hidden="true">❧</span></a></div>
+        </li>
+        <li>
+          <h3><span data-lang-content="es">Cinco canales, una estrategia</span><span data-lang-content="en" lang="en">Five channels, one strategy</span></h3>
+          <p><span data-lang-content="es">Más de 400 posteos originales en LinkedIn, X e Instagram, más de 30 entrevistas mensuales en Medium, videos largos para YouTube y un reporte mensual de resultados para la dirección.</span><span data-lang-content="en" lang="en">Over 400 original posts on LinkedIn, X and Instagram, more than 30 monthly interviews on Medium, long-form YouTube videos and a monthly results report for leadership.</span></p>
+        </li>
+        <li>
+          <h3><span data-lang-content="es">Whitepapers y material comercial</span><span data-lang-content="en" lang="en">Whitepapers and sales material</span></h3>
+          <p><span data-lang-content="es">Whitepapers, artículos técnicos, presentaciones institucionales y guiones para reuniones comerciales, en castellano, inglés y francés. Son de uso interno y no están publicados.</span><span data-lang-content="en" lang="en">Whitepapers, technical articles, company presentations and scripts for sales meetings, in Spanish, English and French. They are for internal use and are not published.</span></p>
+        </li>
+      </ul>
+      </div>
+    </section>
+    <section class="section" id="awkbit" aria-labelledby="awkbit-t">
+      <div class="wrap">
+      <h2 id="awkbit-t"><span data-lang-content="es">Awkbit</span><span data-lang-content="en" lang="en">Awkbit</span></h2>
+      <p class="etapa"><span data-lang-content="es">UX, content y copywriter · abril de 2021 a marzo de 2022</span><span data-lang-content="en" lang="en">UX, content and copywriter · April 2021 to March 2022</span></p>
+      <ul class="lista-trabajo">
+        <li>
+          <h3><span data-lang-content="es">Sitio institucional</span><span data-lang-content="en" lang="en">Company website</span></h3>
+          <p><span data-lang-content="es">Reescribí por completo el sitio de esta software factory, para que lo entendieran tanto los perfiles técnicos como los que no lo son. El sitio cambió desde entonces.</span><span data-lang-content="en" lang="en">I rewrote this software factory’s whole website so that technical and non-technical readers alike could follow it. The site has changed since then.</span></p>
+          <div class="card__links"><a href="https://www.awkbit.com/en" target="_blank" rel="noopener noreferrer" class="card__link"><span data-lang-content="es">Ver el sitio actual</span><span data-lang-content="en" lang="en">See the current site</span> <span aria-hidden="true">❧</span></a></div>
+        </li>
+        <li>
+          <h3><span data-lang-content="es">Guía de gestión de desarrollo de software</span><span data-lang-content="en" lang="en">Software development management guide</span></h3>
+          <p><span data-lang-content="es">Artículo largo de thought leadership, con la firma de la empresa en Medium: roles, metodologías (Scrum, XP, DevOps) y armado de equipos.</span><span data-lang-content="en" lang="en">A long thought-leadership article under the company’s name on Medium: roles, methodologies (Scrum, XP, DevOps) and team building.</span></p>
+          <div class="card__links"><a href="https://awkbit.medium.com/the-ultimate-guide-to-software-development-management-2021-awkbit-adfd8891d00e" target="_blank" rel="noopener noreferrer" class="card__link"><span data-lang-content="es">Leer en Medium</span><span data-lang-content="en" lang="en">Read on Medium</span> <span aria-hidden="true">❧</span></a></div>
+        </li>
+        <li>
+          <h3><span data-lang-content="es">Blog y LinkedIn</span><span data-lang-content="en" lang="en">Blog and LinkedIn</span></h3>
+          <p><span data-lang-content="es">De uno a tres artículos por semana en el blog (Drupal) y los contenidos de LinkedIn de la empresa.</span><span data-lang-content="en" lang="en">One to three articles a week on the blog (Drupal) and the company’s LinkedIn content.</span></p>
+        </li>
+        <li>
+          <h3><span data-lang-content="es">Material de ventas</span><span data-lang-content="en" lang="en">Sales material</span></h3>
+          <p><span data-lang-content="es">Casos de uso, portfolios y contenido para redes para el equipo comercial.</span><span data-lang-content="en" lang="en">Use cases, portfolios and social content for the sales team.</span></p>
+        </li>
+      </ul>
+      </div>
+    </section>
+    <section class="section" id="freelance" aria-labelledby="freelance-t">
+      <div class="wrap">
+      <h2 id="freelance-t"><span data-lang-content="es">Freelance</span><span data-lang-content="en" lang="en">Freelance</span></h2>
+      <p class="etapa"><span data-lang-content="es">Desde abril de 2021</span><span data-lang-content="en" lang="en">Since April 2021</span></p>
+      <ul class="lista-trabajo">
+        <li>
+          <h3><span data-lang-content="es">Redacción para empresas</span><span data-lang-content="en" lang="en">Writing for companies</span></h3>
+          <p><span data-lang-content="es">Artículos de blog, redacción técnica y textos web para startups de software, software factories, servicios de salud y blogs personales.</span><span data-lang-content="en" lang="en">Blog posts, technical writing and web copy for software startups, software factories, health services and personal blogs.</span></p>
+        </li>
+        <li>
+          <h3><span data-lang-content="es">Ghostwriting en LinkedIn</span><span data-lang-content="en" lang="en">LinkedIn ghostwriting</span></h3>
+          <p><span data-lang-content="es">Estrategia de contenido, posteos y artículos en la voz de cada profesional o empresa. Casi todo sale con la firma del cliente, por eso no lo enlazo acá.</span><span data-lang-content="en" lang="en">Content strategy, posts and articles in each professional’s or company’s voice. Nearly all of it goes out under the client’s name, so I don’t link it here.</span></p>
+        </li>
+        <li>
+          <h3><span data-lang-content="es">UX writing, corrección y edición</span><span data-lang-content="en" lang="en">UX writing, copyediting and editing</span></h3>
+          <p><span data-lang-content="es">Copy de producto y de sitios, y corrección y edición de textos de clientes.</span><span data-lang-content="en" lang="en">Product and website copy, plus copyediting and editing of clients’ texts.</span></p>
+        </li>
+      </ul>
+      </div>
+    </section>
+    <section class="section" id="docencia" aria-labelledby="docencia-t">
+      <div class="wrap">
+      <h2 id="docencia-t"><span data-lang-content="es">Docencia y divulgación</span><span data-lang-content="en" lang="en">Teaching and outreach</span></h2>
+      <ul class="lista-trabajo">
+        <li>
+          <h3><span data-lang-content="es">Profesor de Ciencias Naturales</span><span data-lang-content="en" lang="en">Natural sciences teacher</span></h3>
+          <p><span data-lang-content="es">ORT Argentina y Colegio San Agustín, de 2022 a 2023: cursos de 1.º a 3.er año, clases bilingües y preparación para olimpíadas.</span><span data-lang-content="en" lang="en">ORT Argentina and Colegio San Agustín, 2022 to 2023: secondary school courses, bilingual classes and olympiad training.</span></p>
+        </li>
+        <li>
+          <h3><span data-lang-content="es">Guía educativo en Tecnópolis</span><span data-lang-content="en" lang="en">Science guide at Tecnópolis</span></h3>
+          <p><span data-lang-content="es">En 2017 guié visitas y expliqué contenidos científicos a públicos de todas las edades.</span><span data-lang-content="en" lang="en">In 2017 I led visits and explained science to audiences of all ages.</span></p>
+        </li>
+        <li>
+          <h3><span data-lang-content="es">Charlas de divulgación</span><span data-lang-content="en" lang="en">Science talks</span></h3>
+          <p><span data-lang-content="es">De 2015 a 2019, en la Noche de los Museos, la Feria del Libro de Buenos Aires, la Academia Nacional de Medicina y la Semana de la Biología (FCEyN, UBA).</span><span data-lang-content="en" lang="en">From 2015 to 2019, at Museum Night, the Buenos Aires Book Fair, the National Academy of Medicine and Biology Week (FCEyN, UBA).</span></p>
+        </li>
+        <li>
+          <h3><span data-lang-content="es">Talleres de escritura</span><span data-lang-content="en" lang="en">Writing workshops</span></h3>
+          <p><span data-lang-content="es">Coordino talleres de escritura creativa para adolescentes y adultos desde 2021.</span><span data-lang-content="en" lang="en">I have run creative writing workshops for teenagers and adults since 2021.</span></p>
+        </li>
+      </ul>
+      </div>
+    </section>
+    <section class="section" id="investigacion" aria-labelledby="investigacion-t">
+      <div class="wrap">
+      <h2 id="investigacion-t"><span data-lang-content="es">Investigación</span><span data-lang-content="en" lang="en">Research</span></h2>
+      <ul class="lista-trabajo">
+        <li>
+          <h3><span data-lang-content="es">El sueño de las abejas y el glifosato</span><span data-lang-content="en" lang="en">Honey bee sleep and glyphosate</span></h3>
+          <p><span data-lang-content="es">Coautor de «Sleep in honey bees is affected by the herbicide glyphosate», publicado en Scientific Reports en 2020.</span><span data-lang-content="en" lang="en">Co-author of “Sleep in honey bees is affected by the herbicide glyphosate”, published in Scientific Reports in 2020.</span></p>
+          <div class="card__links"><a href="https://www.nature.com/articles/s41598-020-67477-6" target="_blank" rel="noopener noreferrer" class="card__link"><span data-lang-content="es">Leer el paper</span><span data-lang-content="en" lang="en">Read the paper</span> <span aria-hidden="true">❧</span></a></div>
+        </li>
+        <li>
+          <h3><span data-lang-content="es">Tesis de licenciatura</span><span data-lang-content="en" lang="en">Undergraduate thesis</span></h3>
+          <p><span data-lang-content="es">Biología, UBA, 2021: cómo explican la domesticación animal la antropología, la arqueología, la genética y la biología evolutiva.</span><span data-lang-content="en" lang="en">Biology, UBA, 2021: how anthropology, archaeology, genetics and evolutionary biology explain animal domestication (in Spanish).</span></p>
+          <div class="card__links"><a href="tesis/" class="card__link"><span data-lang-content="es">Leer la tesis</span><span data-lang-content="en" lang="en">Read the thesis</span> <span aria-hidden="true">❧</span></a></div>
+        </li>
+      </ul>
+      </div>
+    </section>
+    <section class="section" id="propio" aria-labelledby="propio-t">
+      <div class="wrap">
+      <h2 id="propio-t"><span data-lang-content="es">Escritura propia</span><span data-lang-content="en" lang="en">My own writing</span></h2>
+      <p><span data-lang-content="es">El resto de lo que hago por mi cuenta está en una página aparte.</span><span data-lang-content="en" lang="en">Everything else I do on my own has its own page.</span></p>
+      <ul class="lista-trabajo">
+        <li>
+          <h3><span data-lang-content="es">Diario de un Robot</span><span data-lang-content="en" lang="en">Diario de un Robot</span></h3>
+          <p><span data-lang-content="es">Newsletter semanal desde 2020. Los 40 ensayos están corregidos y enlazados en este sitio.</span><span data-lang-content="en" lang="en">Weekly newsletter since 2020. All 40 essays are edited and linked on this site (in Spanish).</span></p>
+          <div class="card__links"><a href="ensayos/" class="card__link"><span data-lang-content="es">Leer los ensayos</span><span data-lang-content="en" lang="en">Read the essays</span> <span aria-hidden="true">❧</span></a><a href="https://diariodeunrobot.substack.com/" target="_blank" rel="noopener noreferrer" class="card__link"><span data-lang-content="es">Suscribirme</span><span data-lang-content="en" lang="en">Subscribe</span> <span aria-hidden="true">❧</span></a></div>
+        </li>
+        <li>
+          <h3><span data-lang-content="es">A quien corresponda</span><span data-lang-content="en" lang="en">A quien corresponda</span></h3>
+          <p><span data-lang-content="es">Mi otro newsletter, desde 2022.</span><span data-lang-content="en" lang="en">My other newsletter, since 2022 (in Spanish).</span></p>
+          <div class="card__links"><a href="https://aquiencorresponda.substack.com/" target="_blank" rel="noopener noreferrer" class="card__link"><span data-lang-content="es">Ver en Substack</span><span data-lang-content="en" lang="en">See it on Substack</span> <span aria-hidden="true">❧</span></a></div>
+        </li>
+        <li>
+          <h3><span data-lang-content="es">La chispa</span><span data-lang-content="en" lang="en">La chispa</span></h3>
+          <p><span data-lang-content="es">Libro de cuentos encadenados, en edición. Ya se puede leer el prólogo.</span><span data-lang-content="en" lang="en">A book of linked short stories, now being edited. The prologue is out (in Spanish).</span></p>
+          <div class="card__links"><a href="ficcion/la-chispa.html" class="card__link"><span data-lang-content="es">Leer el prólogo</span><span data-lang-content="en" lang="en">Read the prologue</span> <span aria-hidden="true">❧</span></a></div>
+        </li>
+        <li>
+          <h3><span data-lang-content="es">Cinco fragmentaciones del alma</span><span data-lang-content="en" lang="en">Cinco fragmentaciones del alma</span></h3>
+          <p><span data-lang-content="es">Mi primer libro de cuentos (Editorial El Buscador, 2018).</span><span data-lang-content="en" lang="en">My first short story collection (Editorial El Buscador, 2018).</span></p>
+        </li>
+        <li>
+          <h3><span data-lang-content="es">Guía de Claude</span><span data-lang-content="en" lang="en">Claude guide</span></h3>
+          <p><span data-lang-content="es">Cómo uso Claude todo el día: qué gasta, qué ordenar y qué automatizar.</span><span data-lang-content="en" lang="en">How I use Claude all day: what burns quota, what to organize and what to automate.</span></p>
+          <div class="card__links"><a href="guias/claude/" class="card__link"><span data-lang-content="es">Leer la guía</span><span data-lang-content="en" lang="en">Read the guide</span> <span aria-hidden="true">❧</span></a></div>
+        </li>
+      </ul>
+      </div>
+    </section>
+    <section class="section">
+      <div class="wrap">
+      <div class="como__cta"><a href="por-mi-cuenta.html" class="btn btn--ghost"><span data-lang-content="es">Lo que hago por mi cuenta</span><span data-lang-content="en" lang="en">What I do on my own</span> <span aria-hidden="true">❧</span></a><a href="index.html#contacto" class="btn btn--accent"><span data-lang-content="es">Contame tu proyecto</span><span data-lang-content="en" lang="en">Tell me about your project</span> <span aria-hidden="true">❧</span></a></div>
+      </div>
+    </section>
+
+</main>
+
+<!-- comun:footer -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer3">
+      <nav aria-labelledby="footConocerme">
+        <h2 id="footConocerme" data-i18n="footer.know">Conocerme</h2>
+        <ul>
+          <li><a href="portfolio.html" data-i18n="footer.portfolio">Portfolio</a></li>
+          <li><a href="cv.html">CV</a></li>
+          <li><a class="footer__press" href="press-kit.html">Press kit</a></li>
+        </ul>
+      </nav>
+      <nav aria-labelledby="footSeguirme">
+        <h2 id="footSeguirme" data-i18n="footer.follow">Seguirme</h2>
+        <ul>
+          <li><a href="https://diariodeunrobot.substack.com/" target="_blank" rel="noopener noreferrer">Newsletter: Diario de un Robot</a></li>
+          <li><a href="https://www.linkedin.com/in/fidel-chaves" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          <li><a href="https://www.instagram.com/fidelchaves/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+        </ul>
+      </nav>
+      <nav aria-labelledby="footMas">
+        <h2 id="footMas" data-i18n="footer.mine">Por mi cuenta</h2>
+        <ul>
+          <li><a href="por-mi-cuenta.html" data-i18n="footer.everything">Todo lo personal</a></li>
+          <li><a href="blog.html" data-i18n="nav.writing">Escritos</a></li>
+          <li><a href="guias/claude/" data-i18n="nav.guide">Guía de Claude</a></li>
+          <li><a href="por-mi-cuenta.html#album" data-i18n="footer.album">Álbum de criaturitas</a></li>
+          <li><a class="footer__tm" href="maquina-del-tiempo.html" data-i18n="footer.timeMachine">Máquina del tiempo</a></li>
+          <li><a class="footer__arcade" href="arcade.html" data-i18n="footer.arcade">La guardería (arcade)</a></li>
+          <li><a href="https://galera.com.ar/" target="_blank" rel="noopener noreferrer">Galera</a></li>
+          <li><a href="https://cafecito.app/fidelchaves" target="_blank" rel="noopener noreferrer">Cafecito</a></li>
+        </ul>
+      </nav>
+    </div>
+    <p class="footer3__base">© <span id="year">2026</span> Fidel Chaves · Buenos Aires, Argentina · <a href="privacidad.html"><span data-lang-content="es">Privacidad</span><span data-lang-content="en" lang="en">Privacy</span></a></p>
+    <button type="button" class="pocion" data-creature="pocion" data-px="3" aria-label="Drink me" aria-haspopup="dialog"><span class="pocion__tag" aria-hidden="true">DRINK ME</span></button>
+  </div>
+</footer>
+<!-- /comun:footer -->
+
+<script src="assets/js/main.js" defer></script>
+<script src="assets/js/sistema.js" defer></script>
+</body>
+</html>
