@@ -2,7 +2,7 @@
 titulo: "La cabeza en las manos: contra quién pelea el Quijote"
 subtitulo: "¿Cómo distinguimos cuándo conviene pelear contra un cambio y cuándo estamos peleando con un molino?"
 fecha: 2026-11-29
-url: https://diariodeunrobot.substack.com/p/la-cabeza-en-las-manos
+url: https://diariodeunrobot.substack.com/p/la-cabeza-en-las-manos-contra-quien
 slug: la-cabeza-en-las-manos
 palabras: 2100
 etiquetas: Máquinas e IA | Filosofía | Escritura
