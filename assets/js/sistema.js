@@ -100,6 +100,20 @@ var DOBLON_CECA = [".....######.....", "...##aaaaaa##...", "..#aaaaaaaaaa#..", "
   function build() {
     var foot = document.querySelector('.site-footer');
     if (!foot) return;
+    /* El álbum se muestra solo en la página que lo hospeda (por-mi-cuenta.html, <div id="album">).
+       En el resto del sitio las criaturitas se siguen juntando igual: avisa el cartelito. */
+    var host = document.getElementById('album');
+    var tira = document.createElement('div'); tira.className = 'wrap';
+    tira.innerHTML = '<div class="tira" aria-hidden="true"><i></i><i></i><i></i><i></i><span>0° · 15° · 45° · 75°</span></div>';
+    foot.appendChild(tira);
+    var press0 = foot.querySelector('.footer__press');
+    if (press0 && !foot.querySelector('.footer__tm')) {
+      var tm0 = document.createElement('a'); tm0.className = 'footer__press footer__tm';
+      tm0.href = press0.getAttribute('href').replace('press-kit.html', 'maquina-del-tiempo.html');
+      tm0.innerHTML = '<span data-lang-content="es">Máquina del tiempo</span><span data-lang-content="en">Time machine</span>';
+      press0.parentNode.insertBefore(tm0, press0.nextSibling);
+    }
+    if (!host) return;
     root = document.createElement('div');
     root.className = 'wrap album-wrap';
     root.innerHTML = '<section class="album" aria-labelledby="albumTitle">' +
@@ -107,18 +121,7 @@ var DOBLON_CECA = [".....######.....", "...##aaaaaa##...", "..#aaaaaaaaaa#..", "
       '<p class="album__hint"></p><ul class="album__grid"></ul>' +
       '<div class="album__foot"><span class="album__badge" hidden></span><a class="album__arcade" hidden></a><button type="button" class="album__reset"></button></div>' +
       '<p class="sr-only" role="status" aria-live="polite"></p></section>';
-    foot.appendChild(root);
-    /* Tira de control de color, como la de los pliegos impresos: una tinta por ángulo. */
-    var tira = document.createElement('div'); tira.className = 'wrap';
-    tira.innerHTML = '<div class="tira" aria-hidden="true"><i></i><i></i><i></i><i></i><span>0° · 15° · 45° · 75°</span></div>';
-    foot.insertBefore(tira, root);
-    var press = foot.querySelector('.footer__press');
-    if (press && !foot.querySelector('.footer__tm')) {
-      var tm = document.createElement('a'); tm.className = 'footer__press footer__tm';
-      tm.href = press.getAttribute('href').replace('press-kit.html', 'maquina-del-tiempo.html');
-      tm.innerHTML = '<span data-lang-content="es">Máquina del tiempo</span><span data-lang-content="en">Time machine</span>';
-      press.parentNode.insertBefore(tm, press.nextSibling);
-    }
+    host.appendChild(root);
     grid = root.querySelector('.album__grid'); countEl = root.querySelector('.album__count');
     badge = root.querySelector('.album__badge'); resetBtn = root.querySelector('.album__reset'); live = root.querySelector('[role=status]');
     resetBtn.addEventListener('click', function () {

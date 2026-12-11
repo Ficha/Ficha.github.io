@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="UTF-8">
+<!-- comun:head-seguridad -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com https://*.google-analytics.com; connect-src 'self' https://formspree.io https://script.google.com https://script.googleusercontent.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com; img-src 'self' data: https://*.google-analytics.com https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' https://formspree.io;">
+
+<!-- Arranque: consentimiento de analytics (Consent Mode v2), gtag diferido y modo sober up. Es un archivo y no un script en línea para que script-src no necesite 'unsafe-inline' -->
+<script src="assets/js/inicio.js"></script>
+<link rel="stylesheet" href="assets/css/sober.css">
+<!-- /comun:head-seguridad -->
+
+<meta name="theme-color" id="themeColorMeta" content="#f5f5f3">
+<!-- Anti-flash: aplica el tema guardado (y su theme-color) antes del primer paint -->
+<script src="assets/js/tema-inicial.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Por mi cuenta | Fidel Chaves</title>
+<meta name="description" content="Lo que Fidel Chaves hace por su cuenta: ensayos, ficción, la guía de Claude, el arcade, la máquina del tiempo y el álbum de criaturitas.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://ficha.github.io/por-mi-cuenta.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Por mi cuenta | Fidel Chaves">
+<meta property="og:description" content="Lo que Fidel Chaves hace por su cuenta: ensayos, ficción, la guía de Claude, el arcade, la máquina del tiempo y el álbum de criaturitas.">
+<meta property="og:url" content="https://ficha.github.io/por-mi-cuenta.html">
+<meta property="og:image" content="https://ficha.github.io/assets/img/og-cover.png">
+<meta property="og:image:alt" content="Fidel Chaves | Redactor científico">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="es_AR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://ficha.github.io/assets/img/og-cover.png">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/img/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="assets/img/favicon-16.png" type="image/png" sizes="16x16">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png" sizes="180x180">
+<link rel="preload" href="assets/fonts/anton-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/newsreader-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/sistema.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Por mi cuenta | Fidel Chaves",
+  "description": "Lo que Fidel Chaves hace por su cuenta: ensayos, ficción, la guía de Claude, el arcade, la máquina del tiempo y el álbum de criaturitas.",
+  "url": "https://ficha.github.io/por-mi-cuenta.html",
+  "inLanguage": "es-AR",
+  "isPartOf": { "@type": "WebSite", "name": "Fidel Chaves", "url": "https://ficha.github.io/" },
+  "author": { "@type": "Person", "name": "Fidel Chaves", "url": "https://ficha.github.io/", "jobTitle": "Redactor científico" }
+}
+</script>
+</head>
+<body data-meta-key="porMiCuenta">
+
+<a class="skip-link" href="#contenido" data-i18n="skipLink">Saltar al contenido</a>
+
+<!-- comun:cookies -->
+<div class="cookie-consent" id="cookieConsent" role="region" aria-label="Cookies">
+  <p class="cookie-consent__message" data-i18n="cookieConsent.message">Uso Google Analytics para entender qué contenido funciona. No hay cookies de publicidad ni venta de datos a terceros.</p>
+  <div class="cookie-consent__actions">
+    <button type="button" class="btn btn--accent" id="cookieAccept" data-i18n="cookieConsent.accept">Aceptar</button>
+    <button type="button" class="btn btn--ghost" id="cookieReject" data-i18n="cookieConsent.reject">Rechazar</button>
+  </div>
+</div>
+<!-- /comun:cookies -->
+
+<!-- comun:header -->
+<header class="site-header">
+  <nav class="nav" aria-label="Navegación principal">
+    <a href="index.html" class="nav__brand"><span class="spr" aria-hidden="true"><svg width="22" height="24" viewBox="0 0 11 12" shape-rendering="crispEdges"><use href="assets/img/sprites.svg#s-64ca95e6"/></svg></span>Fidel Chaves</a>
+    <div class="nav__right">
+      <div class="nav__controls">
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="Cambiar a modo oscuro" aria-pressed="false"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M19 13.5A8 8 0 1 1 10.5 5a6.3 6.3 0 0 0 8.5 8.5z"/></svg></button>
+        <button type="button" class="icon-btn" id="langToggle" lang="en" aria-label="Switch to English">EN</button>
+      </div>
+      <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu">
+        <span class="sr-only" data-i18n="nav.openMenu">Abrir menú</span>
+        <span aria-hidden="true">☰</span>
+      </button>
+      <ul class="nav__menu" id="navMenu">
+        <li><a href="portfolio.html" data-i18n="nav.work">Trabajo</a></li>
+        <li><a href="index.html#servicios" data-i18n="nav.services">Servicios</a></li>
+        <li><a href="index.html#sobre-mi" data-i18n="nav.about">Sobre mí</a></li>
+        <li><a href="index.html#contacto" class="nav__cta" data-i18n="nav.contact">Contacto</a></li>
+      </ul>
+    </div>
+  </nav>
+</header>
+<!-- /comun:header -->
+
+<main id="contenido">
+  <section class="section section--first">
+    <div class="wrap">
+      <p class="miga"><a href="index.html"><span data-lang-content="es">Inicio</span><span data-lang-content="en" lang="en">Home</span></a><span aria-hidden="true">›</span><span aria-current="page"><span data-lang-content="es">Por mi cuenta</span><span data-lang-content="en" lang="en">On my own</span></span></p>
+      <h1><span data-lang-content="es">Por mi cuenta</span><span data-lang-content="en" lang="en">On my own</span></h1>
+      <p class="section__lead"><span data-lang-content="es">Lo que hago cuando no escribo para clientes: ensayos, cuentos, juegos y criaturitas escondidas por el sitio.</span><span data-lang-content="en" lang="en">What I do when I’m not writing for clients: essays, stories, games and little creatures hidden around the site.</span></p>
+    </div>
+  </section>
+    <section class="section" id="leer" aria-labelledby="leer-t">
+      <div class="wrap">
+      <h2 id="leer-t"><span data-lang-content="es">Para leer</span><span data-lang-content="en" lang="en">To read</span></h2>
+      <ul class="lista-trabajo">
+        <li>
+          <h3><span data-lang-content="es">Escritos</span><span data-lang-content="en" lang="en">Writing</span></h3>
+          <p><span data-lang-content="es">Cuentos, ensayos y guías, todo junto.</span><span data-lang-content="en" lang="en">Stories, essays and guides, all in one place.</span></p>
+          <div class="card__links"><a href="blog.html" class="card__link"><span data-lang-content="es">Entrar</span><span data-lang-content="en" lang="en">Go</span> <span aria-hidden="true">❧</span></a></div>
+        </li>
+        <li>
+          <h3><span data-lang-content="es">Diario de un Robot</span><span data-lang-content="en" lang="en">Diario de un Robot</span></h3>
+          <p><span data-lang-content="es">Los 40 ensayos del newsletter, de 2020 a hoy, con buscador y filtros por tema.</span><span data-lang-content="en" lang="en">All 40 essays from the newsletter, 2020 to today, with search and topic filters (in Spanish).</span></p>
+          <div class="card__links"><a href="ensayos/" class="card__link"><span data-lang-content="es">Explorar el archivo</span><span data-lang-content="en" lang="en">Browse the archive</span> <span aria-hidden="true">❧</span></a></div>
+        </li>
+        <li>
+          <h3><span data-lang-content="es">La chispa</span><span data-lang-content="en" lang="en">La chispa</span></h3>
+          <p><span data-lang-content="es">Libro de cuentos encadenados en edición. Por ahora, el prólogo.</span><span data-lang-content="en" lang="en">A book of linked stories being edited. For now, the prologue (in Spanish).</span></p>
+          <div class="card__links"><a href="ficcion/la-chispa.html" class="card__link"><span data-lang-content="es">Leer el prólogo</span><span data-lang-content="en" lang="en">Read the prologue</span> <span aria-hidden="true">❧</span></a></div>
+        </li>
+        <li>
+          <h3><span data-lang-content="es">Guía de Claude</span><span data-lang-content="en" lang="en">Claude guide</span></h3>
+          <p><span data-lang-content="es">Cómo uso Claude todo el día sin quedarme sin cuota.</span><span data-lang-content="en" lang="en">How I use Claude all day without running out of quota.</span></p>
+          <div class="card__links"><a href="guias/claude/" class="card__link"><span data-lang-content="es">Leer la guía</span><span data-lang-content="en" lang="en">Read the guide</span> <span aria-hidden="true">❧</span></a></div>
+        </li>
+        <li>
+          <h3><span data-lang-content="es">Tesis</span><span data-lang-content="en" lang="en">Thesis</span></h3>
+          <p><span data-lang-content="es">Mi tesis de licenciatura en Biología (UBA, 2021), sobre la domesticación animal.</span><span data-lang-content="en" lang="en">My biology thesis (UBA, 2021), on animal domestication (in Spanish).</span></p>
+          <div class="card__links"><a href="tesis/" class="card__link"><span data-lang-content="es">Leer la tesis</span><span data-lang-content="en" lang="en">Read the thesis</span> <span aria-hidden="true">❧</span></a></div>
+        </li>
+        <li>
+          <h3><span data-lang-content="es">Newsletters</span><span data-lang-content="en" lang="en">Newsletters</span></h3>
+          <p><span data-lang-content="es">Diario de un Robot y A quien corresponda, en Substack.</span><span data-lang-content="en" lang="en">Diario de un Robot and A quien corresponda, on Substack (in Spanish).</span></p>
+          <div class="card__links"><a href="https://diariodeunrobot.substack.com/" target="_blank" rel="noopener noreferrer" class="card__link"><span data-lang-content="es">Diario de un Robot</span><span data-lang-content="en" lang="en">Diario de un Robot</span> <span aria-hidden="true">❧</span></a><a href="https://aquiencorresponda.substack.com/" target="_blank" rel="noopener noreferrer" class="card__link"><span data-lang-content="es">A quien corresponda</span><span data-lang-content="en" lang="en">A quien corresponda</span> <span aria-hidden="true">❧</span></a></div>
+        </li>
+      </ul>
+      </div>
+    </section>
+    <section class="section" id="jugar" aria-labelledby="jugar-t">
+      <div class="wrap">
+      <h2 id="jugar-t"><span data-lang-content="es">Para jugar</span><span data-lang-content="en" lang="en">To play</span></h2>
+      <ul class="lista-trabajo">
+        <li>
+          <h3><span data-lang-content="es">Arcade</span><span data-lang-content="en" lang="en">Arcade</span></h3>
+          <p><span data-lang-content="es">La guardería de las criaturitas del álbum.</span><span data-lang-content="en" lang="en">The nursery for the album’s little creatures.</span></p>
+          <div class="card__links"><a href="arcade.html" class="card__link"><span data-lang-content="es">Entrar al arcade</span><span data-lang-content="en" lang="en">Enter the arcade</span> <span aria-hidden="true">❧</span></a></div>
+        </li>
+        <li>
+          <h3><span data-lang-content="es">Máquina del tiempo</span><span data-lang-content="en" lang="en">Time machine</span></h3>
+          <p><span data-lang-content="es">Todas las versiones anteriores de este sitio, con Cronos de guía.</span><span data-lang-content="en" lang="en">Every earlier version of this site, with Cronos as your guide.</span></p>
+          <div class="card__links"><a href="maquina-del-tiempo.html" class="card__link"><span data-lang-content="es">Viajar</span><span data-lang-content="en" lang="en">Travel</span> <span aria-hidden="true">❧</span></a></div>
+        </li>
+        <li>
+          <h3><span data-lang-content="es">Galera</span><span data-lang-content="en" lang="en">Galera</span></h3>
+          <p><span data-lang-content="es">El gestor gratuito para estudiantes de Edición de la UBA. Antes se llamaba Cursada.</span><span data-lang-content="en" lang="en">A free planner for Publishing students at UBA. It used to be called Cursada.</span></p>
+          <div class="card__links"><a href="https://galera.com.ar/" target="_blank" rel="noopener noreferrer" class="card__link"><span data-lang-content="es">Ir a Galera</span><span data-lang-content="en" lang="en">Go to Galera</span> <span aria-hidden="true">❧</span></a></div>
+        </li>
+      </ul>
+      </div>
+    </section>
+    <section class="section" id="criaturitas" aria-labelledby="criaturitas-t">
+      <div class="wrap">
+      <h2 id="criaturitas-t"><span data-lang-content="es">Las criaturitas</span><span data-lang-content="en" lang="en">The little creatures</span></h2>
+      <p><span data-lang-content="es">Hay criaturitas escondidas por todo el sitio. Tocalas y se guardan en el álbum. Estas seis vivían en la portada.</span><span data-lang-content="en" lang="en">Little creatures are hidden all over the site. Tap them and they are saved in the album. These six used to live on the home page.</span></p>
+      <div class="panel p-crea p-crea--sola"><div class="tex t-dots"></div><span class="spr" data-creature="flask"><svg width="48" height="48" viewBox="0 0 16 16" shape-rendering="crispEdges"><use href="assets/img/sprites.svg#s-7db91e27"/></svg></span><span class="spr spr--dia" data-creature="rufo"><svg width="48" height="48" viewBox="0 0 16 16" shape-rendering="crispEdges"><use href="assets/img/sprites.svg#s-c261560d"/></svg></span><span class="spr spr--noche" data-creature="owl"><svg width="48" height="48" viewBox="0 0 16 16" shape-rendering="crispEdges"><use href="assets/img/sprites.svg#s-0feb23ea"/></svg></span><span class="spr spr--dia" data-creature="arch"><svg width="48" height="48" viewBox="0 0 16 16" shape-rendering="crispEdges"><use href="assets/img/sprites.svg#s-b38a1fa0"/></svg></span><span class="spr spr--noche" data-creature="pad"><svg width="48" height="48" viewBox="0 0 16 16" shape-rendering="crispEdges"><use href="assets/img/sprites.svg#s-6bdedec9"/></svg></span><span class="spr" data-creature="sprout"><svg width="48" height="48" viewBox="0 0 16 16" shape-rendering="crispEdges"><use href="assets/img/sprites.svg#s-02c2cfd0"/></svg></span></div>
+      </div>
+      <div id="album"></div>
+    </section>
+    <section class="section">
+      <div class="wrap">
+      <h2><span data-lang-content="es">Si querés apoyar</span><span data-lang-content="en" lang="en">If you want to support me</span></h2>
+      <p><span data-lang-content="es">Todo esto es gratis. Si algo te sirvió, podés invitarme un cafecito.</span><span data-lang-content="en" lang="en">All of this is free. If something helped you, you can buy me a coffee.</span></p>
+      <div class="como__cta"><a href="https://cafecito.app/fidelchaves" target="_blank" rel="noopener noreferrer" class="btn btn--accent"><span data-lang-content="es">Invitarme un cafecito</span><span data-lang-content="en" lang="en">Buy me a coffee</span> <span aria-hidden="true">❧</span></a></div>
+      </div>
+    </section>
+
+</main>
+
+<!-- comun:footer -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer3">
+      <nav aria-labelledby="footConocerme">
+        <h2 id="footConocerme" data-i18n="footer.know">Conocerme</h2>
+        <ul>
+          <li><a href="portfolio.html" data-i18n="footer.portfolio">Portfolio</a></li>
+          <li><a href="cv.html">CV</a></li>
+          <li><a class="footer__press" href="press-kit.html">Press kit</a></li>
+        </ul>
+      </nav>
+      <nav aria-labelledby="footSeguirme">
+        <h2 id="footSeguirme" data-i18n="footer.follow">Seguirme</h2>
+        <ul>
+          <li><a href="https://diariodeunrobot.substack.com/" target="_blank" rel="noopener noreferrer">Newsletter: Diario de un Robot</a></li>
+          <li><a href="https://www.linkedin.com/in/fidel-chaves" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          <li><a href="https://www.instagram.com/fidelchaves/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+        </ul>
+      </nav>
+      <nav aria-labelledby="footMas">
+        <h2 id="footMas" data-i18n="footer.mine">Por mi cuenta</h2>
+        <ul>
+          <li><a href="por-mi-cuenta.html" data-i18n="footer.everything">Todo lo personal</a></li>
+          <li><a href="blog.html" data-i18n="nav.writing">Escritos</a></li>
+          <li><a href="guias/claude/" data-i18n="nav.guide">Guía de Claude</a></li>
+          <li><a href="por-mi-cuenta.html#album" data-i18n="footer.album">Álbum de criaturitas</a></li>
+          <li><a class="footer__tm" href="maquina-del-tiempo.html" data-i18n="footer.timeMachine">Máquina del tiempo</a></li>
+          <li><a class="footer__arcade" href="arcade.html" data-i18n="footer.arcade">La guardería (arcade)</a></li>
+          <li><a href="https://galera.com.ar/" target="_blank" rel="noopener noreferrer">Galera</a></li>
+          <li><a href="https://cafecito.app/fidelchaves" target="_blank" rel="noopener noreferrer">Cafecito</a></li>
+        </ul>
+      </nav>
+    </div>
+    <p class="footer3__base">© <span id="year">2026</span> Fidel Chaves · Buenos Aires, Argentina · <a href="privacidad.html"><span data-lang-content="es">Privacidad</span><span data-lang-content="en" lang="en">Privacy</span></a></p>
+    <button type="button" class="pocion" data-creature="pocion" data-px="3" aria-label="Drink me" aria-haspopup="dialog"><span class="pocion__tag" aria-hidden="true">DRINK ME</span></button>
+  </div>
+</footer>
+<!-- /comun:footer -->
+
+<script src="assets/js/main.js" defer></script>
+<script src="assets/js/sistema.js" defer></script>
+</body>
+</html>

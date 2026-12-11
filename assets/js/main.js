@@ -172,6 +172,10 @@
         follow: "Seguirme",
         more: "Más",
         about: "Sobre mí",
+        mine: "Por mi cuenta",
+        portfolio: "Portfolio",
+        album: "Álbum de criaturitas",
+        everything: "Todo lo personal",
         timeMachine: "Máquina del tiempo",
         arcade: "La guardería (arcade)",
       },
@@ -186,12 +190,12 @@
       theme: { toDark: "Cambiar a modo oscuro", toLight: "Cambiar a modo claro" },
       lang: { toEn: "Switch to English", toEs: "Cambiar a español" },
       hero: {
-        eyebrow: "FIDEL CHAVES | COPYWRITER & UX WRITER CIENTÍFICO",
+        eyebrow: "FIDEL CHAVES | REDACTOR CIENTÍFICO",
         title: "Convierto ideas complejas en mensajes claros.",
         pitch: "Ayudo a startups de biotecnología y software a explicar lo que hacen y lanzar productos sin perder rigor científico.",
-        credential: 'Biólogo (UBA) <span class="hedera">❧</span> 3 años en Stämm Biotech <span class="hedera">❧</span> + de 400 piezas hechas',
-        ctaPrimary: "Contame tu proyecto ❧",
-        ctaSecondary: "Ver portfolio ❧",
+        credential: 'Biólogo (UBA) <span class="hedera" aria-hidden="true">❧</span> 3 años en Stämm Biotech <span class="hedera" aria-hidden="true">❧</span> más de 400 posteos publicados',
+        ctaPrimary: 'Contame tu proyecto <span aria-hidden="true">❧</span>',
+        ctaSecondary: 'Ver portfolio <span aria-hidden="true">❧</span>',
       },
       about: {
         heading: "Sobre mí",
@@ -201,12 +205,12 @@
         heading: "Servicios",
         lead: "Tres cosas que hago bien y puedo hacer para vos.",
         card1: {
-          title: "Redacción Técnica & Whitepapers",
+          title: "Redacción técnica y whitepapers",
           copy: "Redacto whitepapers, artículos técnicos y guiones explicativos que llevan tu tecnología a inversores y clientes sin perder precisión.",
           cta: "Pedir redacción técnica ❧",
         },
         card2: {
-          title: "UX Writing & Copywriting Web",
+          title: "UX writing y copy web",
           copy: "Rediseño el copy de pantallas, landing pages y flujos de usuario en SaaS y sitios B2B, para que se entienda a la primera y se use más.",
           cta: "Pedir auditoría de mi web ❧",
         },
@@ -218,57 +222,14 @@
       },
       portfolio: {
         heading: "Portfolio",
-        lead: "Lo que hice para clientes y lo que escribo por mi cuenta.",
-        item1: {
-          tag: "UX Writing & Copywriting Web",
-          title: "Rediseño del sitio de Stämm",
-          copy: "UX writing completo para el lanzamiento del nuevo producto de Stämm, explicando una tecnología compleja sin descuidar contratación ni prensa.",
-          link1: "Ver sitio ❧",
-        },
-        item2: {
-          tag: "Redacción Técnica & Whitepapers",
-          title: "Lanzamiento del HTB (Stämm)",
-          copy: "Redacción del comunicado de prensa del Bubble-Free Bioprocessor y guión del video de lanzamiento: precisión técnica sobre biomanufactura para audiencia especializada.",
-          link1: "Ver comunicado ❧",
-          link2: "Ver video ❧",
-        },
-        item4: {
-          tag: "Redes sociales",
-          title: "Reel explicativo (Stämm)",
-          copy: "Guión y exposición a cámara para explicar un tema científico en formato reel.",
-          link1: "Ver reel ❧",
-        },
-        item6: {
-          tag: "Divulgación científica",
-          title: "La timidez de las copas",
-          copy: "Ensayo de divulgación botánica: por qué los árboles evitan tocar sus copas entre sí, con bibliografía científica citada y trabajo de campo propio.",
-          link1: "Leer en Substack ❧",
-        },
-        item8: {
-          tag: "Ensayo",
-          title: "No tengo ideas propias",
-          copy: "Ensayo sobre el origen de las ideas y si existe, en rigor, algo así como una idea completamente nueva.",
-          link1: "Leer en Substack ❧",
-        },
-        item11: {
-          tag: "Ficción",
-          title: "La chispa (adelanto)",
-          copy: "Prólogo de un libro de cuentos actualmente en edición.",
-          link1: "Leer el adelanto ❧",
-        },
-        item12: {
-          tag: "Próximo caso",
-          title: "Tu proyecto",
-          copy: "Esta tarjeta todavía no existe. La próxima pieza que sume a este portfolio puede ser un proyecto tuyo, si me contás de qué se trata.",
-          link1: "Escribime ❧",
-        },
+        lead: "Algunos trabajos para clientes, con links a lo publicado.",
       },
       testimonials: {
         heading: "Lo que dicen de mí",
         t1: {
           quote: "Cada texto tenía intención: sabía exactamente a quién le hablaba, qué quería lograr, y cómo hacerlo sin resignar creatividad.",
           name: "Florencia Tracchia",
-          role: "Ex supervisora en Awkbit",
+          role: "Fue mi supervisora en Awkbit",
         },
         t2: {
           quote: "Excelente profesional, con un amplio conocimiento del campo científico y una gran capacidad para comunicarlo de manera clara, atractiva y atrapante.",
@@ -316,12 +277,12 @@
         heading: "Enlaces",
       },
       cv: {
-        heading: "Curriculum",
+        heading: "Currículum",
       },
       blog: {
-        metaTitle: "Blog | Fidel Chaves",
+        metaTitle: "Escritos | Fidel Chaves",
         metaDescription: "Ficción y ensayos de Fidel Chaves: relatos, divulgación científica y reflexiones sobre ciencia y tecnología.",
-        heading: "Blog",
+        heading: "Escritos",
         lead: "Cuentos, ensayos y guías. Acá está La chispa y todo Diario de un Robot.",
         tagFiction: "Ficción",
         tagEssay: "Ensayo",
@@ -396,7 +357,7 @@
         lead: "Lo que más me preguntan antes de arrancar un proyecto.",
         q1: {
           q: "¿Cómo cotizás un proyecto?",
-          a: "Depende del trabajo: los proyectos puntuales (un whitepaper, una landing page) se cotizan por alcance, extensión y plazo. La colaboración continua va por retainer mensual. Contame qué necesitás y te paso un número concreto.",
+          a: "Por alcance, extensión y plazo, con un presupuesto cerrado antes de arrancar. Como referencia, una pieza arranca en USD 250, un proyecto en USD 1.200 y el acompañamiento mensual en USD 900 por mes. Contame qué necesitás y te paso un número concreto.",
         },
         q2: {
           q: "¿Cuánto tarda un proyecto típico en entregarse?",
@@ -408,7 +369,7 @@
         },
         q4: {
           q: "¿Cuántas rondas de revisión incluye cada proyecto?",
-          a: "1 o 2 rondas de ajustes sobre el primer borrador. Cambios más grandes, como un replanteo completo del enfoque, se cotizan aparte.",
+          a: "Una o dos rondas de ajustes sobre el primer borrador. Cambios más grandes, como un replanteo completo del enfoque, se cotizan aparte.",
         },
         q5: {
           q: "¿Qué necesitás de mí para arrancar un proyecto?",
@@ -419,8 +380,8 @@
           a: "Sí, sin problema. Si tu empresa maneja información sensible (por ejemplo, propiedad intelectual en biotecnología), firmo el NDA que tengas o puedo proponer uno propio.",
         },
         q7: {
-          q: "¿Qué medios de pago aceptás y cómo facturás?",
-          a: "Transferencia bancaria, PayPal y también criptomonedas.",
+          q: "¿Cómo se paga?",
+          a: "Por transferencia bancaria o PayPal. Las condiciones van en el presupuesto, antes de arrancar.",
         },
         q8: {
           q: "¿Trabajás por proyecto puntual o solo con retainers mensuales?",
@@ -454,8 +415,16 @@
         messagePlaceholder: "Contame en pocas líneas de qué se trata tu proyecto: objetivo, timeline y presupuesto aproximado.",
       },
       meta: {
-        title: "Fidel Chaves | Copywriter y UX Writer científico",
-        description: "Fidel Chaves ayuda a startups de biotecnología y software a explicar lo que hacen con textos claros: redacción técnica, UX writing y ghostwriting.",
+        title: "Fidel Chaves | Redactor científico",
+        description: "Fidel Chaves, biólogo y redactor científico, ayuda a startups de biotecnología y software a explicar lo que hacen: redacción técnica, UX writing y ghostwriting.",
+      },
+      portfolioPage: {
+        metaTitle: "Portfolio | Fidel Chaves",
+        metaDescription: "Portfolio completo de Fidel Chaves: comunicación científica en Stämm, UX writing y ghostwriting en Awkbit, trabajo freelance, docencia, investigación y escritura propia.",
+      },
+      porMiCuenta: {
+        metaTitle: "Por mi cuenta | Fidel Chaves",
+        metaDescription: "Lo que Fidel Chaves hace por su cuenta: ensayos, ficción, la guía de Claude, el arcade, la máquina del tiempo y el álbum de criaturitas.",
       },
       pressKit: {
         metaTitle: "Press kit | Fidel Chaves",
@@ -470,7 +439,7 @@
         metaDescription: "Máquina del tiempo del sitio de Fidel Chaves: todas las versiones anteriores, de la primera página a hoy, con Cronos de guía.",
       },
       cvPage: {
-        metaTitle: "Curriculum | Fidel Chaves",
+        metaTitle: "Currículum | Fidel Chaves",
         metaDescription: "CV completo de Fidel Chaves: experiencia, educación y habilidades, sin necesidad de descargar nada.",
       },
       laBruja: {
@@ -539,6 +508,10 @@
         follow: "Follow me",
         more: "More",
         about: "About me",
+        mine: "On my own",
+        portfolio: "Portfolio",
+        album: "Little creature album",
+        everything: "Everything personal",
         timeMachine: "Time machine",
         arcade: "The nursery (arcade)",
       },
@@ -553,12 +526,12 @@
       theme: { toDark: "Switch to dark mode", toLight: "Switch to light mode" },
       lang: { toEn: "Switch to English", toEs: "Cambiar a español" },
       hero: {
-        eyebrow: "FIDEL CHAVES | SCIENTIFIC COPYWRITER & UX WRITER",
+        eyebrow: "FIDEL CHAVES | SCIENCE WRITER",
         title: "I turn complex ideas into clear messages.",
         pitch: "I help biotech and software startups explain what they do and launch products without losing scientific rigor.",
-        credential: 'Biologist (UBA) <span class="hedera">❧</span> 3 years at Stämm Biotech <span class="hedera">❧</span> 400+ pieces made',
-        ctaPrimary: "Tell me about your project ❧",
-        ctaSecondary: "See portfolio ❧",
+        credential: 'Biologist (UBA) <span class="hedera" aria-hidden="true">❧</span> 3 years at Stämm Biotech <span class="hedera" aria-hidden="true">❧</span> 400+ posts published',
+        ctaPrimary: 'Tell me about your project <span aria-hidden="true">❧</span>',
+        ctaSecondary: 'See portfolio <span aria-hidden="true">❧</span>',
       },
       about: {
         heading: "About me",
@@ -568,74 +541,31 @@
         heading: "Services",
         lead: "Three things I do well and can do for you.",
         card1: {
-          title: "Technical Writing & Whitepapers",
+          title: "Technical writing and whitepapers",
           copy: "I write whitepapers, technical articles and explainer scripts that carry your technology to investors and customers without losing precision.",
           cta: "Ask for technical writing ❧",
         },
         card2: {
-          title: "UX Writing & Web Copywriting",
+          title: "UX writing and web copy",
           copy: "I redesign the copy on screens, landing pages and user flows for SaaS and B2B sites, so it's understood at first read and gets used more.",
           cta: "Request a website audit ❧",
         },
         card3: {
-          title: "Ghostwriting y contenido de autor",
+          title: "Ghostwriting and thought leadership",
           copy: "I write and publish on LinkedIn or Substack on behalf of founders and companies every week, in their voice.",
           cta: "Request ghostwriting ❧",
         },
       },
       portfolio: {
         heading: "Portfolio",
-        lead: "What I've done for clients and what I write on my own.",
-        item1: {
-          tag: "UX Writing & Web Copywriting",
-          title: "Stämm website redesign",
-          copy: "Full UX writing for the launch of Stämm's new product: explaining a complex technology without losing the hiring and press angles.",
-          link1: "See the site ❧",
-        },
-        item2: {
-          tag: "Technical Writing & Whitepapers",
-          title: "HTB launch (Stämm)",
-          copy: "Wrote the press release for the Bubble-Free Bioprocessor and the launch video script: technical precision on biomanufacturing for a specialized audience.",
-          link1: "Read the press release ❧",
-          link2: "Watch the video ❧",
-        },
-        item4: {
-          tag: "Social media",
-          title: "Explainer reel (Stämm)",
-          copy: "Script and on-camera delivery to explain a scientific topic in reel format.",
-          link1: "Watch the reel ❧",
-        },
-        item6: {
-          tag: "Science communication",
-          title: "The shyness of the treetops",
-          copy: "A science essay on why trees avoid touching each other's crowns, citing scientific literature and my own field observations.",
-          link1: "Read on Substack ❧",
-        },
-        item8: {
-          tag: "Essay",
-          title: "I don't have original ideas",
-          copy: "An essay on where ideas come from, and whether anything like a completely original idea actually exists.",
-          link1: "Read on Substack ❧",
-        },
-        item11: {
-          tag: "Fiction",
-          title: "La chispa (preview, in Spanish)",
-          copy: "Prologue of a short story collection currently being edited. Written in Spanish.",
-          link1: "Read the preview ❧",
-        },
-        item12: {
-          tag: "Next case study",
-          title: "Your project",
-          copy: "This card doesn't exist yet. The next piece to join this portfolio could be a project of yours, if you tell me what it's about.",
-          link1: "Write to me ❧",
-        },
+        lead: "Some client work, with links to what was published.",
       },
       testimonials: {
         heading: "What people say",
         t1: {
           quote: "Every piece had intention: he knew exactly who he was writing for, what he wanted to achieve, and how to do it without giving up creativity.",
           name: "Florencia Tracchia",
-          role: "Former manager at Awkbit",
+          role: "My supervisor at Awkbit",
         },
         t2: {
           quote: "An excellent professional, with deep scientific knowledge and a real talent for communicating it clearly and engagingly.",
@@ -686,9 +616,9 @@
         heading: "Resume",
       },
       blog: {
-        metaTitle: "Blog | Fidel Chaves",
+        metaTitle: "Writing | Fidel Chaves",
         metaDescription: "Fiction and essays by Fidel Chaves: short stories, science communication and reflections on science and technology.",
-        heading: "Blog",
+        heading: "Writing",
         lead: "Stories, essays and guides. Here is La chispa and all of Diario de un Robot.",
         tagFiction: "Fiction",
         tagEssay: "Essay",
@@ -763,7 +693,7 @@
         lead: "What people ask me most before starting a project.",
         q1: {
           q: "How do you price a project?",
-          a: "It depends on the work: one-off projects (a whitepaper, a landing page) are quoted by scope, length and timeline. Ongoing collaboration goes on a monthly retainer. Tell me what you need and I'll give you a concrete number.",
+          a: "By scope, length and timeline, with a fixed quote before we start. As a reference, a single piece starts at USD 250, a project at USD 1,200 and monthly support at USD 900 a month. Tell me what you need and I'll give you a concrete number.",
         },
         q2: {
           q: "How long does a typical project take?",
@@ -775,7 +705,7 @@
         },
         q4: {
           q: "How many revision rounds are included?",
-          a: "1 or 2 rounds of edits on the first draft. Bigger changes, such as a full rethink of the approach, are quoted separately.",
+          a: "One or two rounds of edits on the first draft. Bigger changes, such as a full rethink of the approach, are quoted separately.",
         },
         q5: {
           q: "What do you need from me to get started?",
@@ -786,8 +716,8 @@
           a: "Yes, no problem. If your company handles sensitive information, say, IP in biotech, I'll sign your NDA or propose one of my own.",
         },
         q7: {
-          q: "What payment methods do you accept and how do you invoice?",
-          a: "Bank transfer, PayPal and crypto too.",
+          q: "How do I pay?",
+          a: "By bank transfer or PayPal. The terms are set out in the quote, before we start.",
         },
         q8: {
           q: "Do you take one-off projects or only monthly retainers?",
@@ -819,6 +749,14 @@
         namePlaceholder: "E.g: Jane Doe",
         emailPlaceholder: "you@yourcompany.com",
         messagePlaceholder: "Tell me in a few lines what your project is about: goal, timeline and rough budget.",
+      },
+      portfolioPage: {
+        metaTitle: "Portfolio | Fidel Chaves",
+        metaDescription: "Fidel Chaves' full portfolio: science communication at Stämm, UX writing and ghostwriting at Awkbit, freelance work, teaching, research and his own writing.",
+      },
+      porMiCuenta: {
+        metaTitle: "On my own | Fidel Chaves",
+        metaDescription: "What Fidel Chaves does on his own: essays, fiction, the Claude guide, the arcade, the time machine and the little creature album.",
       },
       pressKit: {
         metaTitle: "Press kit | Fidel Chaves",
@@ -881,8 +819,8 @@
         metaDescription: "The page you're looking for doesn't exist or moved. Head back to Fidel Chaves' homepage.",
       },
       meta: {
-        title: "Fidel Chaves | Scientific Copywriter & UX Writer",
-        description: "Fidel Chaves helps biotech and software startups explain what they do with clear copy: technical writing, UX writing and ghostwriting.",
+        title: "Fidel Chaves | Science writer",
+        description: "Fidel Chaves, a biologist and science writer, helps biotech and software startups explain what they do: technical writing, UX writing and ghostwriting.",
       },
     },
   };
@@ -895,12 +833,34 @@
 
   var langToggle = document.getElementById("langToggle");
 
-  function getLang() {
-    var stored;
+  // Las páginas con versión propia en cada idioma (el inicio, el portfolio)
+  // fijan su idioma con data-lang-page y enlazan la otra con
+  // <link rel="alternate" hreflang>. Ahí el botón de idioma lleva a la otra
+  // página en vez de traducir en el lugar.
+  var pageLang = document.documentElement.getAttribute("data-lang-page");
+
+  function storedLang() {
+    var stored = null;
     try {
       stored = localStorage.getItem(LANG_KEY);
     } catch (e) {}
-    return stored === "en" ? "en" : "es";
+    return stored;
+  }
+
+  function getLang() {
+    if (pageLang === "en" || pageLang === "es") return pageLang;
+    return storedLang() === "en" ? "en" : "es";
+  }
+
+  function alternateHref(lang) {
+    var link = document.querySelector('link[rel="alternate"][hreflang="' + lang + '"]');
+    return link ? link.getAttribute("href") : null;
+  }
+
+  // Quien eligió el otro idioma con el botón va directo a esa versión.
+  if (pageLang && storedLang() && storedLang() !== pageLang) {
+    var otra = alternateHref(storedLang());
+    if (otra) location.replace(otra + location.hash);
   }
 
   function renderLangToggle(lang) {
@@ -948,6 +908,11 @@
       try {
         localStorage.setItem(LANG_KEY, next);
       } catch (e) {}
+      var destino = pageLang ? alternateHref(next) : null;
+      if (destino) {
+        location.href = destino + location.hash;
+        return;
+      }
       applyLang(next);
       anunciar(next === "en" ? "Language: English" : "Idioma: español");
     });
