@@ -991,3 +991,9 @@ html.tab-oculta *, [data-fuera] * { animation-play-state: paused !important; }
 .tesis-notas li p { font-size: 1rem; margin: 0 0 .6em; }
 .tesis-cuerpo .footnote-ref { font: 700 .7em var(--font-mono); text-decoration: none; }
 .tesis-cuerpo .tesis-fig-ref { border: var(--border-w) dashed var(--ink); padding: 14px 18px; font-size: 1rem; }
+
+/* Casos del portfolio: desafío, qué hice y resultado */
+.caso { margin: 4px 0 12px; }
+.caso dt { font: 700 .72rem/1.4 var(--font-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--ink-soft); margin: 10px 0 2px; }
+.caso dd { margin: 0; }
+.caso__res { font-weight: 700; }
