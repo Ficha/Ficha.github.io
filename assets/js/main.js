@@ -554,7 +554,7 @@
       },
       portfolio: {
         heading: "Portfolio",
-        lead: "Some client work, with links to what was published.",
+        lead: "Six cases, each with the challenge, what I did and the result.",
       },
       testimonials: {
         heading: "What people say",
