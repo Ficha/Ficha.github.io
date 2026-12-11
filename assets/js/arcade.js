@@ -50,7 +50,7 @@
   };
   /* Después de la última línea, algunas te llevan a una parte del sitio. */
   var LINKS = {
-    robot: { href: 'diario/', es: 'Te muestro dónde anoto mis minutos de escritura. Es una app. La hizo él.', en: 'Let me show you where I log my writing minutes. It is an app. He made it.' },
+    robot: { href: 'por-mi-cuenta.html', es: 'Te muestro todo lo que Fidel hace por su cuenta. Está en una sola página.', en: 'Let me show you everything Fidel makes on his own. It is all on one page.' },
     flask: { href: 'guias/claude/', es: 'Experimento recomendado: la guía de Claude. Resultados reproducibles.', en: 'Recommended experiment: the Claude guide. Reproducible results.' },
     owl: { href: 'ensayos/', es: 'Vení, te presto un ensayo. Me lo devolvés subrayado.', en: 'Come, I will lend you an essay. Give it back underlined.' },
     pad: { href: 'blog.html#ficcion', es: 'Buuu... ¿Querés leer algo que da miedito? Por acá.', en: 'Booo... Want to read something a little scary? This way.' },
@@ -65,13 +65,13 @@
     tecla: { href: 'blog.html', es: 'Tac, tac: el blog. Ahí está todo lo que tecleé.', en: 'Tap, tap: the blog. Everything I typed is there.' },
     raton: { guia: true, es: '¿Seguimos? Te toca la tarjeta “{siguiente}”. En orden, por favor.', en: 'Shall we go on? Next up is the card “{siguiente}”. In order, please.',
              fin: { es: 'Ya las leíste todas. Te dejo en la portada, por si querés repasar.', en: 'You read them all. I will leave you on the guide’s front page, in case you want a refresher.' } },
-    registro: { href: 'cursada/r/', es: 'Mis apuntes de la carrera salen de imprenta, es decir, de acá. Pasá a leerlos.', en: 'My degree notes come off the press, meaning from here. Come read them.' },
+    registro: { href: 'https://galera.com.ar/', es: 'Mis apuntes de la carrera se mudaron a Galera. Pasá a leerlos.', en: 'My degree notes moved to Galera. Come read them.' },
     pocion: { href: 'index.html#contacto', es: 'Cada vez más curioso... ¿Te animás a escribirle al conejo? Digo, a Fidel.', en: 'Curiouser and curiouser... Care to write to the rabbit? I mean, Fidel.' },
     doblon: { href: 'https://cafecito.app/fidelchaves', es: 'Todo tiene precio. Esto, por ejemplo, es un cafecito. ¡Clinc!', en: 'Everything has a price. This, for instance, is a coffee. Clink!' },
     cronos: { href: 'maquina-del-tiempo.html', es: 'Subí a la máquina del tiempo. Ajustate el cinturón.', en: 'Get in the time machine. Buckle up.' }
   };
   /* Páginas a las que puede mandarte Egg. */
-  var RANDOM = ['index.html', 'blog.html', 'cv.html', 'ensayos/', 'guias/claude/', 'press-kit.html', 'maquina-del-tiempo.html', 'diario/', '404.html'];
+  var RANDOM = ['index.html', 'blog.html', 'cv.html', 'ensayos/', 'guias/claude/', 'press-kit.html', 'maquina-del-tiempo.html', 'por-mi-cuenta.html', '404.html'];
   var REST = ['.#...', '..#..', '..##.', '.##..', '##...', '.##..', '..#..', '.##..', '#....'];  /* silencio de negra: las fuentes del sitio no lo tienen */
   var T = {
     es: { yard: 'Guardería de criaturitas', tap: 'Tocá a una criaturita para charlar.', close: 'Cerrar', go: 'Ir', empty: 'Todavía no hay nadie. Las criaturitas se mudan acá cuando las encontrás en el sitio.', find: 'Salir a buscarlas',

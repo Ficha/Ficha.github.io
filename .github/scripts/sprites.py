@@ -18,7 +18,7 @@ from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parents[2]
 ARCHIVO = RAIZ / "assets" / "img" / "sprites.svg"
-EXCLUIDAS = {"cursada", "diario", "quests", "_anterior", ".git", ".github", ".scratch", "node_modules"}
+EXCLUIDAS = {"_anterior", ".git", ".github", ".scratch", "node_modules"}
 CLASE = {"#": "si", "o": "sp", "a": "sa"}
 
 ESTILO = ("<style>.si{fill:var(--s-i,var(--ink,#0b0b0c))}.sp{fill:var(--s-p,var(--paper,#f5f5f3))}"
