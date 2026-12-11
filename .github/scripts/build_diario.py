@@ -390,11 +390,27 @@ def blog_ultimos(todos, n=3):
     p.write_text(s, encoding="utf-8", newline="\n")
 
 
+def fecha_git(ruta, defecto):
+    """Fecha (AAAA-MM-DD) del último commit que tocó `ruta`; si no hay historial, `defecto`."""
+    import subprocess
+    try:
+        r = subprocess.run(["git", "-C", str(RAIZ), "log", "-1", "--format=%cs", "--", str(ruta)],
+                           capture_output=True, text=True, timeout=20).stdout.strip()
+        return r or defecto
+    except Exception:
+        return defecto
+
+
 def sitemap(todos):
+    """Bloque de ensayos del sitemap. lastmod sale del último commit de la fuente .md de cada ensayo
+    (o de su fecha de publicación), no del día en que corre el script: si todas las fechas se mueven
+    juntas, los buscadores dejan de creerles."""
     p = RAIZ / "sitemap.xml"
     s = p.read_text(encoding="utf-8")
-    ent = [f"  <url>\n    <loc>{SITIO}/ensayos/</loc>\n    <lastmod>{HOY}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>"]
-    ent += [f"  <url>\n    <loc>{SITIO}/ensayos/{e['slug']}.html</loc>\n    <lastmod>{HOY}</lastmod>\n    <changefreq>yearly</changefreq>\n    <priority>0.5</priority>\n  </url>" for e in todos]
+    fechas = {e["slug"]: fecha_git(FUENTES / f"{e['slug']}.md", str(e.get("fecha", HOY))[:10]) for e in todos}
+    ult = max(fechas.values()) if fechas else HOY
+    ent = [f"  <url>\n    <loc>{SITIO}/ensayos/</loc>\n    <lastmod>{ult}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>"]
+    ent += [f"  <url>\n    <loc>{SITIO}/ensayos/{e['slug']}.html</loc>\n    <lastmod>{fechas[e['slug']]}</lastmod>\n    <changefreq>yearly</changefreq>\n    <priority>0.5</priority>\n  </url>" for e in todos]
     bloque = "  <!-- diario:inicio -->\n" + "\n".join(ent) + "\n  <!-- diario:fin -->"
     if "<!-- diario:inicio -->" in s:
         s = re.sub(r"  <!-- diario:inicio -->.*?<!-- diario:fin -->", lambda m: bloque, s, flags=re.S)

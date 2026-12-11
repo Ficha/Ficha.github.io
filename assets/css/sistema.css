@@ -306,6 +306,7 @@ a.chip:hover { background: var(--accent); color: var(--on-accent); box-shadow: v
 .cookie-consent__message { margin: 0 0 14px; font: 600 1.05rem/1.45 var(--font-pixel); }
 .cookie-consent__actions { display: flex; flex-wrap: wrap; gap: 10px; }
 .cookie-consent__actions .btn { padding: 8px 14px; min-height: 44px; }
+@media (max-width: 600px) { .cookie-consent { left: 8px; right: 8px; bottom: 8px; padding: 12px 14px; } .cookie-consent__message { font-size: .9rem; line-height: 1.35; margin-bottom: 10px; } .cookie-consent__actions .btn { flex: 1; } }
 
 /* detalles propios de la vista previa */
 .nav__brand .spr { transform: translateY(-1px); }
