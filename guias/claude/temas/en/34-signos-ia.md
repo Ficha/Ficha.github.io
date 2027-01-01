@@ -1,7 +1,6 @@
 ---
 slug: signos-ia
 nivel: 6
-nuevo: si
 titulo: Signs of AI
 bajada: The tics Claude writes and designs with, how to find them and why the rewriting has to be yours.
 ---

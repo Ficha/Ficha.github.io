@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="UTF-8">
+<!-- comun:head-seguridad -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com https://*.google-analytics.com; connect-src 'self' https://formspree.io https://script.google.com https://script.googleusercontent.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com; img-src 'self' data: https://*.google-analytics.com https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' https://formspree.io;">
+
+<!-- Arranque: consentimiento de analytics (Consent Mode v2), gtag diferido y modo sober up. Es un archivo y no un script en línea para que script-src no necesite 'unsafe-inline' -->
+<script src="../../assets/js/inicio.js"></script>
+<link rel="stylesheet" href="../../assets/css/sober.css">
+<!-- /comun:head-seguridad -->
+
+<meta name="theme-color" id="themeColorMeta" content="#f5f5f3">
+<!-- Anti-flash: aplica el tema guardado (y su theme-color) antes del primer paint -->
+<script src="../../assets/js/tema-inicial.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pasar la posta | Fidel Chaves</title>
+<meta name="description" content="Seguir en otra sesión, en otra cuenta o desde el celular sin perder lo que se decidió en el camino.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://ficha.github.io/guias/claude/pasar-la-posta.html">
+
+<meta property="og:type" content="article">
+<meta property="og:title" content="Pasar la posta | Fidel Chaves">
+<meta property="og:description" content="Seguir en otra sesión, en otra cuenta o desde el celular sin perder lo que se decidió en el camino.">
+<meta property="og:url" content="https://ficha.github.io/guias/claude/pasar-la-posta.html">
+<meta property="og:image" content="https://ficha.github.io/assets/img/og-cover.png">
+<meta property="og:image:alt" content="Fidel Chaves | Redactor científico y editor">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:locale" content="es_AR">
+
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../assets/img/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="../../assets/img/favicon-16.png" type="image/png" sizes="16x16">
+<link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png" sizes="180x180">
+<link rel="preload" href="../../assets/fonts/anton-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/newsreader-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/sistema.css">
+
+<!-- JSON-LD: ensayo/artículo, para buscadores y LLMs -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "Pasar la posta",
+  "url": "https://ficha.github.io/guias/claude/pasar-la-posta.html",
+  "author": {
+    "@type": "Person",
+    "name": "Fidel Chaves",
+    "url": "https://ficha.github.io/"
+  },
+  "datePublished": "2026-10-01",
+  "dateModified": "2027-01-01",
+  "image": "https://ficha.github.io/assets/img/og-cover.png",
+  "mainEntityOfPage": "https://ficha.github.io/guias/claude/pasar-la-posta.html",
+  "inLanguage": "es-AR"
+}
+</script>
+<style>
+  .prose h2 { margin: 2.5rem 0 1rem; }
+  .prose h3 { margin: 1.75rem 0 .75rem; }
+  .prose ul, .prose ol { margin: 0 0 1.25em 1.25em; }
+  .prose li { margin-bottom: .5em; }
+  .prose code { font-size: .9em; }
+  .prompt { position: relative; margin: 0 0 1.5em; padding: 1rem; border: 1px solid var(--border); white-space: pre-wrap; word-break: break-word; font-size: .9rem; line-height: 1.5; }
+  .prompt code { font-size: inherit; }
+  .prompt__copy { float: right; margin: -.25rem -.25rem .5rem .75rem; padding: .25em .7em; font: inherit; font-size: .8rem; background: transparent; color: var(--fg); border: 1px solid var(--border); cursor: pointer; }
+  .prompt__copy:hover { background: var(--fg); color: var(--bg); }
+  .prompt-titulo { margin: 2.5rem 0 .75rem; font: 700 .75rem/1.3 var(--font-mono); letter-spacing: .12em; text-transform: uppercase; }
+  .guia-nivel { margin: 2.75rem 0 0; }
+  .guia-cards { margin-top: 14px; }
+  @media (min-width: 720px) { .guia-cards { grid-template-columns: repeat(2, 1fr); } }
+  .guia-cards .card > h3 { font-size: 1.25rem; }
+  .prose .guia-cards .card > * { margin-left: 18px; margin-right: 18px; }
+  .prose .guia-cards .card > p:not(.tag) { margin-bottom: 14px; }
+  .prose .guia-cards .card > :last-child { margin-bottom: 18px; }
+  .sig-card { display: block; border: var(--border-w, 3px) solid var(--ink); padding: 18px 20px; text-decoration: none; margin-top: 3rem; box-shadow: var(--shadow-hard); color: var(--ink); }
+  .sig-card small { display: block; font: 700 .75rem var(--font-mono); letter-spacing: .12em; text-transform: uppercase; color: var(--ink-soft); }
+  .sig-card b { display: block; font: 400 1.6rem/1.05 var(--font-display); text-transform: uppercase; margin-top: 6px; }
+  .prose .guia-pasos .sig-idx { font-size: .75rem; line-height: 1.8; margin: 10px 0 0; font: 700 .75rem var(--font-mono); letter-spacing: .08em; text-transform: uppercase; }
+  .quien { border: var(--border-w, 3px) solid var(--ink); box-shadow: var(--shadow-hard); padding: 24px; margin-top: 2.5rem; display: grid; gap: 14px; }
+  .quien h2 { font-size: 1.6rem; margin: 0; }
+  .prose .quien p { margin: 0; }
+  .guia-empezar { margin: 1.2rem 0 0; }
+  .guia-historial { margin-top: 3rem; padding-top: 1.2rem; border-top: 1px solid var(--border); font-size: .9rem; color: var(--ink-soft); }
+  .guia-folio { margin-top: 2rem; }
+  .guia-folio .tomatina { margin-top: 0; }
+  .guia-nivel-folio { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; margin: 10px 0 0; padding: 14px 18px; border: var(--border-w, 3px) solid var(--ink); box-shadow: var(--shadow-hard); }
+  .prose .guia-nivel__txt { margin: 0; font: 700 .85rem/1.5 var(--font-mono); }
+  .guia-nivel__txt b { display: block; font-size: 1rem; }
+  .guia-nivel__bar { display: flex; flex-wrap: wrap; gap: 3px; margin: 6px 0; }
+  .guia-nivel__bar i { width: 12px; height: 12px; border: 2px solid var(--ink); }
+  .guia-nivel__bar i.on { background: var(--accent); }
+  .guia-cards .card.is-leida .tag::after { content: " ✓"; }
+</style>
+</head>
+<body data-meta-key="guiaClaude">
+
+<a class="skip-link" href="#contenido" data-i18n="skipLink">Saltar al contenido</a>
+
+<!-- comun:cookies -->
+<div class="cookie-consent" id="cookieConsent" role="region" aria-label="Cookies">
+  <p class="cookie-consent__message" data-i18n="cookieConsent.message">Uso Google Analytics para entender qué contenido funciona. No hay cookies de publicidad ni venta de datos a terceros.</p>
+  <div class="cookie-consent__actions">
+    <button type="button" class="btn btn--accent" id="cookieAccept" data-i18n="cookieConsent.accept">Aceptar</button>
+    <button type="button" class="btn btn--ghost" id="cookieReject" data-i18n="cookieConsent.reject">Rechazar</button>
+  </div>
+</div>
+<!-- /comun:cookies -->
+
+<!-- comun:header -->
+<header class="site-header">
+  <nav class="nav" aria-label="Navegación principal">
+    <a href="../../index.html" class="nav__brand"><span class="spr" aria-hidden="true"><svg width="22" height="24" viewBox="0 0 11 12" shape-rendering="crispEdges"><use href="../../assets/img/sprites.svg#s-64ca95e6"/></svg></span>Fidel Chaves</a>
+    <div class="nav__right">
+      <div class="nav__controls">
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="Cambiar a modo oscuro" aria-pressed="false"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M19 13.5A8 8 0 1 1 10.5 5a6.3 6.3 0 0 0 8.5 8.5z"/></svg></button>
+        <button type="button" class="icon-btn" id="langToggle" lang="en" aria-label="Switch to English">EN</button>
+      </div>
+      <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu">
+        <span class="sr-only" data-i18n="nav.openMenu">Abrir menú</span>
+        <span aria-hidden="true">☰</span>
+      </button>
+      <ul class="nav__menu" id="navMenu">
+        <li><a href="../../portfolio.html" data-i18n="nav.work">Trabajo</a></li>
+        <li><a href="../../index.html#servicios" data-i18n="nav.services">Servicios</a></li>
+        <li><a href="../../index.html#sobre-mi" data-i18n="nav.about">Sobre mí</a></li>
+        <li><a href="../../index.html#contacto" class="nav__cta" data-i18n="nav.contact">Contacto</a></li>
+      </ul>
+    </div>
+  </nav>
+</header>
+<!-- /comun:header -->
+
+<main id="contenido">
+  <article class="section wrap--narrow wrap">
+    <p class="miga"><a href="./" data-i18n="crumb.guide">Guía de Claude</a><span aria-hidden="true">›</span><span data-lang-content="es">Nivel 3 · Automatizar</span><span data-lang-content="en" lang="en">Level 3 · Automating</span></p>
+    <h1 style="font-size:clamp(1.8rem,6vw,2.6rem);"><span data-lang-content="es">Pasar la posta</span><span data-lang-content="en" lang="en">Passing the baton</span></h1>
+    <p class="section__lead"><span data-lang-content="es">Seguir en otra sesión, en otra cuenta o desde el celular sin perder lo que se decidió en el camino.</span><span data-lang-content="en" lang="en">Carrying on in another session, another account or from your phone without losing what was decided along the way.</span></p>
+
+    <div data-lang-content="es">
+      <div class="prose">
+        <p>El 18 de diciembre tuve una sesión larga con Claude Code sobre un videojuego que estoy haciendo. Me quedé sin tokens y seguí en el chat de claude.ai, con otro Claude. Los dos trabajaron bien. El problema es que nadie les avisó que eran dos.</p>
+<p>Al día siguiente hubo que juntar todo. Encontramos siete choques entre lo que había decidido uno y lo que había escrito el otro, cinco ramas con trabajo sin publicar y dos versiones distintas con el mismo número. El último cambio de una de esas ramas estaba solo en mi computadora.</p>
+<h2>Lo que no está en el repositorio no pasó</h2>
+<p>Cada sesión arranca sin saber nada de las demás. Lo único que comparten es lo que quedó escrito en un lugar que las dos leen. Para mis proyectos ese lugar es el repositorio. Al empezar, <code>git pull</code>. Al terminar, <em>commit</em> y <code>git push</code>. Si algo se decidió charlando, se anota antes de cerrar.</p>
+<p>Con las sesiones en la nube se vuelve obligatorio. Son las que uso desde el celular: Claude clona el repositorio en una máquina prestada, trabaja y sube una rama. Un archivo que quedó en mi computadora, para esa sesión, no existe.</p>
+<h2>El traspaso</h2>
+<p>Para pasar un trabajo de una sesión a otra armé dos skills: <code>/pasar</code> escribe un traspaso y <code>/recibir</code> lo lee y sigue. Tiene la misma forma que el <a href="estado-liviano.html">Estado de cada proyecto</a>: meta, próximo paso, decidido, hecho, preguntame antes y abierto. En “decidido” va también lo que se descartó y por qué, para que la sesión nueva no lo proponga de nuevo con entusiasmo.</p>
+<p>Al final lleva siempre un bloque que le habla a quien recibe:</p>
+<ol>
+<li>Abrí los archivos que importan antes de actuar.</li>
+<li>Seguí el próximo paso y, después, lo abierto que no me espere a mí.</li>
+<li>No reabras lo decidido. Si algo lo contradice, decilo.</li>
+<li>Pará solo por lo que está en “preguntame antes”.</li>
+<li>Terminá con qué hiciste y qué sigue.</li>
+</ol>
+<p>Dos cuidados. Sin claves ni contraseñas, nunca. Y si la otra cuenta es de una organización, Claude revisa antes que no se vaya nada personal.</p>
+<h2>Cuando ya se armó el lío</h2>
+<p>Lo que nos sirvió fue pedirle a la primera sesión que volcara en un archivo todo lo hablado, en tres partes: lo que yo había decidido, lo que era una idea suelta y los choques con lo que ya estaba escrito. Los choques no los resolvía ningún Claude. Los marcaban y decidía yo.</p>
+<p class="prompt-titulo">El prompt</p>
+
+<pre class="prompt"><button type="button" class="prompt__copy" data-copiado="¡Copiado!">Copiar</button><code>Voy a seguir este trabajo en otra sesión que no sabe nada de esta. Escribí un traspaso en un archivo del repositorio con estas secciones: meta y cómo se sabe que está cumplida; próximo paso, uno solo; decidido, con lo que se descartó y por qué; hecho, con las rutas de los archivos; preguntame antes; abierto. Cerrá con instrucciones para quien recibe: que abra los archivos antes de actuar, que no reabra lo decidido y que pare solo por lo que está en “preguntame antes”. Si algo de lo que hablamos contradice lo que ya está escrito en el proyecto, no lo corrijas: anotalo aparte, en “choques”. Sin contraseñas ni datos personales. Decime también qué quedó sin subir. Mostrámelo antes de hacer el commit.
+</code></pre>
+<nav class="guia-pasos" aria-label="Todas las tarjetas" data-tema-fin="pasar-la-posta"><a class="sig-card" href="otra-ia.html"><small>Siguiente tarjeta</small><b>Prestarle trabajo a otra IA</b></a><p class="sig-idx"><a href="./">Índice de la guía</a> · <a href="como-se-gasta.html">Ir a la primera entrega</a> · <a href="lapiz-rojo.html">← El lápiz rojo</a></p></nav>
+      </div>
+    </div>
+
+    <div data-lang-content="en" lang="en">
+      <div class="prose">
+        <p>On December 18 I had a long session with Claude Code about a video game I'm making. I ran out of tokens and carried on in the claude.ai chat, with another Claude. Both did good work. The problem is that nobody told them there were two of them.</p>
+<p>The next day we had to put it all together. We found seven clashes between what one had decided and what the other had written, five branches with unpublished work and two different versions with the same number. The latest change on one of those branches was only on my computer.</p>
+<h2>If it isn't in the repository, it didn't happen</h2>
+<p>Every session starts out knowing nothing about the others. All they share is what got written down somewhere both of them read, and for my projects that place is the repository. When starting, <code>git pull</code>. When finishing, commit and <code>git push</code>. If something was decided in conversation, it gets written down before closing.</p>
+<p>With cloud sessions this becomes mandatory. They're the ones I use from my phone: Claude clones the repository on a borrowed machine, works and pushes a branch. A file left on my computer doesn't exist for that session.</p>
+<h2>The handoff</h2>
+<p>To move a job from one session to another I built two skills: <code>/pasar</code> writes a handoff and <code>/recibir</code> reads it and carries on. It has the same shape as <a href="estado-liviano.html">each project's Status</a>: goal, next step, decided, done, ask me first and open. “Decided” also includes what was ruled out and why, so the new session doesn't enthusiastically propose it again.</p>
+<p>At the end there's always a block addressed to whoever receives it:</p>
+<ol>
+<li>Open the files that matter before acting.</li>
+<li>Take the next step and then whatever is open and isn't waiting on me.</li>
+<li>Don't reopen what's decided. If something contradicts it, say so.</li>
+<li>Stop only for what's under “ask me first”.</li>
+<li>Finish with what you did and what's next.</li>
+</ol>
+<p>Two precautions. No keys or passwords, ever. And if the other account belongs to an organization, Claude first checks that nothing personal goes along.</p>
+<h2>When the mess is already made</h2>
+<p>What worked for us was asking the first session to dump everything we'd discussed into a file, in three parts: what I had decided, what was a loose idea, and the clashes with what was already written. No Claude resolved the clashes. They flagged them and I decided.</p>
+<p class="prompt-titulo">The prompt</p>
+
+<pre class="prompt"><button type="button" class="prompt__copy" data-copiado="Copied!">Copy</button><code>I'm going to continue this work in another session that knows nothing about this one. Write a handoff in a file in the repository with these sections: goal and how we'll know it's been met; next step, just one; decided, including what was ruled out and why; done, with the file paths; ask me first; open. Close with instructions for whoever receives it: open the files before acting, don't reopen what's decided and stop only for what's under “ask me first”. If something we discussed contradicts what's already written in the project, don't fix it: list it separately under “clashes”. No passwords or personal data. Also tell me what hasn't been pushed. Show it to me before committing.
+</code></pre>
+<nav class="guia-pasos" aria-label="All cards" data-tema-fin="pasar-la-posta"><a class="sig-card" href="otra-ia.html"><small>Next card</small><b>Lending work to another AI</b></a><p class="sig-idx"><a href="./">Guide index</a> · <a href="como-se-gasta.html">Go to the first card</a> · <a href="lapiz-rojo.html">← The red pencil</a></p></nav>
+      </div>
+    </div>
+
+    <aside class="quien" aria-labelledby="quienTitulo"><h2 id="quienTitulo"><span data-lang-content="es">Quién escribe esto</span><span data-lang-content="en" lang="en">Who writes this</span></h2><p><span data-lang-content="es">Soy Fidel Chaves, biólogo (UBA) y especialista en comunicación científica en una biotech. Escribo esta guía con lo que aprendí usando Claude en mi trabajo y en mis proyectos.</span><span data-lang-content="en" lang="en">I'm Fidel Chaves, a biologist (UBA) working in science communication at a biotech. I write this guide with what I've learned using Claude in my work and projects.</span></p><div class="diario-pie__acciones"><a class="btn btn--accent" href="https://diariodeunrobot.substack.com/" target="_blank" rel="noopener noreferrer"><span data-lang-content="es">Recibí lo próximo en el newsletter</span><span data-lang-content="en" lang="en">Get the next one in the newsletter</span></a><a class="btn btn--ghost" href="../../index.html#contacto"><span data-lang-content="es">Contame tu proyecto</span><span data-lang-content="en" lang="en">Tell me about your project</span></a></div></aside>
+  </article>
+</main>
+
+<!-- comun:footer -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer3">
+      <nav aria-labelledby="footConocerme">
+        <h2 id="footConocerme" data-i18n="footer.know">Conocerme</h2>
+        <ul>
+          <li><a href="../../portfolio.html" data-i18n="footer.portfolio">Portfolio</a></li>
+          <li><a href="../../cv.html">CV</a></li>
+          <li><a class="footer__press" href="../../press-kit.html">Press kit</a></li>
+        </ul>
+      </nav>
+      <nav aria-labelledby="footSeguirme">
+        <h2 id="footSeguirme" data-i18n="footer.follow">Seguirme</h2>
+        <ul>
+          <li><a href="https://diariodeunrobot.substack.com/" target="_blank" rel="noopener noreferrer">Newsletter: Diario de un Robot</a></li>
+          <li><a href="https://www.linkedin.com/in/fidel-chaves" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          <li><a href="https://www.instagram.com/fidelchaves/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+        </ul>
+      </nav>
+      <nav aria-labelledby="footMas">
+        <h2 id="footMas" data-i18n="footer.mine">Por mi cuenta</h2>
+        <ul>
+          <li><a href="../../por-mi-cuenta.html" data-i18n="footer.everything">Todo lo personal</a></li>
+          <li><a href="../../blog.html" data-i18n="nav.writing">Escritos</a></li>
+          <li><a href="../../guias/claude/" data-i18n="nav.guide">Guía de Claude</a></li>
+          <li><a href="../../por-mi-cuenta.html#album" data-i18n="footer.album">Álbum de criaturitas</a></li>
+          <li><a class="footer__tm" href="../../maquina-del-tiempo.html" data-i18n="footer.timeMachine">Máquina del tiempo</a></li>
+          <li><a class="footer__arcade" href="../../arcade.html" data-i18n="footer.arcade">La guardería (arcade)</a></li>
+          <li><a href="https://galera.com.ar/" target="_blank" rel="noopener noreferrer">Galera</a></li>
+          <li><a href="https://cafecito.app/fidelchaves" target="_blank" rel="noopener noreferrer">Cafecito</a></li>
+        </ul>
+      </nav>
+    </div>
+    <p class="footer3__base">© <span id="year">2026</span> Fidel Chaves · Buenos Aires, Argentina · <a href="../../privacidad.html"><span data-lang-content="es">Privacidad</span><span data-lang-content="en" lang="en">Privacy</span></a></p>
+    <button type="button" class="pocion" data-creature="pocion" data-px="3" aria-label="Drink me" aria-haspopup="dialog"><span class="pocion__tag" aria-hidden="true">DRINK ME</span></button>
+  </div>
+</footer>
+<!-- /comun:footer -->
+
+<script src="../../assets/js/main.js" defer></script>
+<script src="../../assets/js/sistema.js" defer></script>
+<script src="../../assets/js/copiar-prompts.js" defer></script>
+</body>
+</html>

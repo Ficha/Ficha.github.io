@@ -2,7 +2,8 @@
 slug: calidad
 nivel: 3
 titulo: Calidad sin burocracia
-bajada: Qué significa “terminado”, un registro de errores y una revisión semanal que corre sola.
+actualizado: 2027-01-01
+bajada: Qué significa “terminado”, un registro de errores y qué controles sobrevivieron.
 ---
 
 Con 16 proyectos y Claude haciendo buena parte del trabajo, empezaron a escaparse errores: un apunte publicado con un dato viejo, rutas rotas después de una migración, un Estado que decía algo que no era cierto. Ninguno grave. Todos, sin embargo, del mismo tipo, porque nadie había definido cuándo algo estaba terminado ni qué hacer cuando no.
@@ -32,15 +33,17 @@ La regla está en mi [archivo general](contexto-general.html), así que Claude l
 
 Una página con lo que puede salir mal y qué hago si pasa: un borrado que se propaga entre computadoras, la PC servidor que se rompe, las tareas que necesitan la app abierta, el cupo de cada conector, la cuota semanal.
 
-## La revisión que ya corre
+## Lo que quedó de la revisión automática
 
-La parte automática ya anda. Un script que no gasta tokens revisa todos los días que las rutas existan y que ningún archivo de proyecto pase de 6 KB. El [newsletter](newsletter.html) de cada semana cuenta las no conformidades por proyecto, y así vi algo que no veía: en un mes, mi app de la carrera sumó 12 de los 25 errores registrados.
+Durante unas semanas, un script que no gasta tokens revisó todos los días que las rutas existieran y que ningún archivo de proyecto pasara de 6 KB. El [newsletter](newsletter.html) contaba las no conformidades por proyecto. Así vi algo que no veía: en un mes, mi app de la carrera sumó 12 de los 25 errores registrados.
+
+A fines de noviembre archivé las dos cosas. Cumplí la regla del comienzo: pieza que no se usa en un mes, se saca. Los controles que sobreviven están pegados a algo que pasa igual, como las pruebas que corren antes de publicar. El que dependía de que yo abriera un informe no duró.
 
 ## Revisar con evidencia
 
-Le di a Claude un carácter para todas las sesiones, al que llamé Makoto: nada se da por terminado sin evidencia. Si dice que algo anda, tiene que haberlo probado; si no lo probó, lo dice. Makoto también anota ideas de mejora en una lista aparte, una o dos por sesión como máximo, para no llenarme de propuestas. Las que elijo pasan a mis pendientes; las demás se borran.
+Nada se da por terminado sin evidencia. Si Claude dice que algo anda, tiene que haberlo probado; si no lo probó, lo dice. Durante un tiempo esa regla tuvo nombre y personalidad (Makoto) y se cargaba en todas las sesiones. Lo apagué en noviembre. La regla entraba en una línea.
 
-Y una lección de este mes: lo que dice un subagente tampoco es evidencia. Está en [su propia tarjeta](subagentes.html).
+Y una lección de noviembre: lo que dice un subagente tampoco es evidencia. Está en [su propia tarjeta](subagentes.html).
 
 ```text
 Armá un sistema de calidad mínimo para mis proyectos con las plantillas CRITERIOS.md y NO-CONFORMIDADES.md que te adjunto. Primero proponé los criterios de “terminado” para cada tipo de entregable que tengo. Después revisá mis archivos de contexto y skills: cuáles pasan los 3 KB, qué Estados tienen más de dos semanas, qué rutas no existen y qué instrucciones se repiten. Anotá como no conformidad cada error que encuentres, con su causa y una prevención. Proponé todo como diff y no guardes nada sin que lo apruebe.

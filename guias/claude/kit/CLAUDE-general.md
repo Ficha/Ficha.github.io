@@ -34,7 +34,7 @@ Principio: el contexto es una mesa de trabajo, no un archivo. Sobre la mesa, sol
 **Sesiones**
 - Un tema por sesión. Si la sesión se alarga mucho o cambia de tema, proponé cerrar con traspaso y abrir otra.
 - Ante un entregable grande con brief ambiguo: primero las 3–5 preguntas que más cambiarían el resultado.
-- Traspaso al cerrar sesiones con avances: actualizá **Estado** del `CLAUDE.md` del proyecto (fecha absoluta, decisiones, qué se hizo, qué sigue). Mantené los `CLAUDE.md` cortos y curados: se cargan siempre.
+- Traspaso al cerrar sesiones con avances: reescribí entero el `ESTADO.md` del proyecto (fecha absoluta, meta, próximo paso, decidido, hecho, preguntame antes, abierto). Mantené los `CLAUDE.md` cortos y curados: se cargan siempre.
 - Procesos repetidos → skills (se cargan solo cuando hacen falta), no instrucciones largas en `CLAUDE.md`.
 - Tareas programadas: producen borradores; nunca envían ni publican nada irreversible.
 

@@ -1,8 +1,8 @@
 ---
 slug: auditar-web
 nivel: 6
-nuevo: si
 titulo: Auditar una web
+actualizado: 2027-01-01
 bajada: Medir antes de tocar, Search Console, el SEO que no se ve y un chequeo que corre antes de publicar.
 ---
 
@@ -32,6 +32,10 @@ Lo que más importaba en el sitio de mi amigo no era técnico: no había forma d
 ## El chequeo antes de publicar
 
 En mi sitio, nada se mergea sin que pase un script, `verificar_seo.py`, con cero fallas. Revisa lo del punto 3 en las páginas que cambiaron. No usa IA: cada página nueva pasa por los mismos controles, me acuerde o no. Lo de la accesibilidad (botones de 44 px, contraste) está en [Accesible desde el principio](accesibilidad.html).
+
+## Lo que marca una herramienta no siempre es un problema
+
+Cualquier auditor automático devuelve una lista larga. Antes de arreglar, hacé verificar cada punto contra el código. En mis sitios, una revisión marcó 149 cosas y 86 eran falsas alarmas. Está contado en [La bandeja de links](bandeja-links.html).
 
 ```text
 Auditá el sitio de esta carpeta. Primero te pego el informe de PageSpeed Insights en móvil: ordená los problemas por impacto y decime qué archivo cambia cada uno. Después revisá cada página: título, descripción, canónica, og:* con imagen de 1200×630 y texto alternativo, twitter:card, JSON-LD, presencia en el sitemap con fecha, feed RSS y llms.txt. Revisá también si hay una forma de suscribirse. Armá un script sin IA que falle si a una página le falta algo de esa lista. Mostrame el plan antes de cambiar nada.

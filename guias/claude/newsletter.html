@@ -50,7 +50,7 @@
     "url": "https://ficha.github.io/"
   },
   "datePublished": "2026-10-01",
-  "dateModified": "2026-10-15",
+  "dateModified": "2027-01-01",
   "image": "https://ficha.github.io/assets/img/og-cover.png",
   "mainEntityOfPage": "https://ficha.github.io/guias/claude/newsletter.html",
   "inLanguage": "es-AR"
@@ -88,7 +88,7 @@
   .guia-nivel-folio { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; margin: 10px 0 0; padding: 14px 18px; border: var(--border-w, 3px) solid var(--ink); box-shadow: var(--shadow-hard); }
   .prose .guia-nivel__txt { margin: 0; font: 700 .85rem/1.5 var(--font-mono); }
   .guia-nivel__txt b { display: block; font-size: 1rem; }
-  .guia-nivel__bar { display: flex; gap: 3px; margin: 6px 0; }
+  .guia-nivel__bar { display: flex; flex-wrap: wrap; gap: 3px; margin: 6px 0; }
   .guia-nivel__bar i { width: 12px; height: 12px; border: 2px solid var(--ink); }
   .guia-nivel__bar i.on { background: var(--accent); }
   .guia-cards .card.is-leida .tag::after { content: " ✓"; }
@@ -140,7 +140,7 @@
 
     <div data-lang-content="es">
       <div class="prose">
-        <p>Escribo un newsletter hace cinco años, así que era cuestión de tiempo que me armara uno para mí (de mí, para mí, sobre mí: el formato ideal). Cada semana, una <a href="tareas.html">tarea programada</a> junta lo que pasó en mis proyectos, lo cruza con las novedades de IA y me manda un mail que se lee en cinco minutos.</p>
+        <p>Escribo un newsletter desde hace más de seis años, así que era cuestión de tiempo que me armara uno para mí (de mí, para mí, sobre mí: el formato ideal). Cada semana, una <a href="tareas.html">tarea programada</a> junta lo que pasó en mis proyectos, lo cruza con las novedades de IA y me manda un mail que se lee en cinco minutos.</p>
 <h2>Qué trae</h2>
 <ul>
 <li><strong>Para vos</strong>: una línea por proyecto con su estado y una sola acción concreta para esta semana (una sola, porque si me pone cinco no hago ninguna). La saca de las <a href="proyectos.html">secciones Estado</a>, sin abrir nada pesado.</li>
@@ -157,6 +157,10 @@
 <p>Para que no gaste de más, los datos los junta un script: los Estados de cada proyecto y cuánto pesan, los commits de la semana de cada repositorio y los PR abiertos o mergeados. La tarea recibe eso masticado y escribe.</p>
 <h2>Lo que aprendí armándolo</h2>
 <p>Los estados envejecen y el newsletter me recomendaba cosas ya hechas; ahora cruza cada Estado con el historial de los repositorios. Un proyecto sin estado anotado sale caro. Y la memoria de Claude Code vive en una carpeta por proyecto, pero la tarea miraba la de la raíz, que estaba vacía, y concluía con toda tranquilidad que no había nada que recordar.</p>
+<h2>Por qué lo apagué</h2>
+<p>Salieron ocho ediciones. La última es del 16 de noviembre y diez días después lo archivé. Me preguntó dos veces qué propuestas descartar y no le contesté ninguna. Había siete arrastradas, la más vieja desde hacía siete semanas.</p>
+<p>El newsletter hacía bien su trabajo, que era encontrarme tareas. Yo necesitaba lo contrario. En su lugar quedó <a href="decisiones.html">una página de decisiones</a>, que no propone nada nuevo y solo junta lo que ya me está esperando.</p>
+<p>¿Lo recomiendo igual? Si recién empezás, sí: con las primeras ediciones bajé Opus del 78 al 15 % del gasto. Ponele fecha de vencimiento. Cuando las propuestas se empiecen a repetir, ya te dijo lo que tenía para decirte.</p>
 <p class="prompt-titulo">El prompt</p>
 
 <pre class="prompt"><button type="button" class="prompt__copy" data-copiado="¡Copiado!">Copiar</button><code>Creá una tarea programada que corra [el día anterior a mi reinicio semanal] a las ocho con la plantilla newsletter-semanal.md que te adjunto. Adaptá las rutas y las fuentes a mis proyectos. Que lleve un registro _aprendizajes.md con lo que propone cada semana y el estado de lo anterior. La tarea lee, arma la edición y la guarda (o me la deja como borrador en mi mail); no le escribe a nadie más, no publica y no ejecuta sus propias propuestas. Antes de activarla, corré una edición de prueba y mostrámela.
@@ -167,7 +171,7 @@
 
     <div data-lang-content="en" lang="en">
       <div class="prose">
-        <p>I've been writing a newsletter for five years, so it was only a matter of time before I built one for myself (by me, for me, about me: the ideal format). Every week, a <a href="tareas.html">scheduled task</a> gathers what happened in my projects, crosses it with AI news and sends me an email that takes five minutes to read.</p>
+        <p>I've been writing a newsletter for over six years, so it was only a matter of time before I built one for myself (by me, for me, about me: the ideal format). Every week, a <a href="tareas.html">scheduled task</a> gathers what happened in my projects, crosses it with AI news and sends me an email that takes five minutes to read.</p>
 <h2>What it brings</h2>
 <ul>
 <li><strong>For you</strong>: one line per project with its status and a single concrete action for this week (just one, because if it gives me five I do none). It pulls it from the <a href="proyectos.html">Status sections</a>, without opening anything heavy.</li>
@@ -184,6 +188,10 @@
 <p>So that it doesn't spend more than it has to, a script gathers the data: each project's Status and how much it weighs, each repository's commits for the week and the open or merged PRs. The task receives that pre-chewed and writes.</p>
 <h2>What I learned building it</h2>
 <p>Statuses get old and the newsletter was recommending things already done; now it cross-checks each Status against the repositories' history. A project without a written status is expensive. And Claude Code's memory lives in one folder per project, but the task was looking at the root one, which was empty, and calmly concluded there was nothing to remember.</p>
+<h2>Why I switched it off</h2>
+<p>Eight editions came out. The last one is from November 16 and ten days later I archived it. It asked me twice which proposals to drop and I answered neither time. Seven had been carried over, the oldest for seven weeks.</p>
+<p>The newsletter did its job well, which was finding me things to do. I needed the opposite. In its place there's now <a href="decisiones.html">a decisions page</a>, which proposes nothing new and only gathers what's already waiting for me.</p>
+<p>Do I still recommend it? If you're just starting, yes: with the first editions I brought Opus down from 78 to 15% of the spend. Give it an expiry date. When the proposals start repeating, it has told you what it had to tell you.</p>
 <p class="prompt-titulo">The prompt</p>
 
 <pre class="prompt"><button type="button" class="prompt__copy" data-copiado="Copied!">Copy</button><code>Create a scheduled task that runs [the day before my weekly reset] at eight, with the weekly-newsletter.md template I'm attaching. Adapt the paths and sources to my projects. Have it keep an _aprendizajes.md log with what it proposes each week and the status of the previous ones. The task reads, builds the edition and saves it (or leaves it as a draft in my email); it doesn't write to anyone else, doesn't publish and doesn't carry out its own proposals. Before activating it, run a test edition and show it to me.

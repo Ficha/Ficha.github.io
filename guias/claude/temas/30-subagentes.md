@@ -1,7 +1,6 @@
 ---
 slug: subagentes
 nivel: 5
-nuevo: si
 titulo: Lo que dice un subagente no es un hecho
 bajada: Verificar en la fuente, lanzar de a uno y probar un lote con cinco antes de largar 30.
 ---

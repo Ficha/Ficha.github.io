@@ -50,7 +50,7 @@
     "url": "https://ficha.github.io/"
   },
   "datePublished": "2026-10-01",
-  "dateModified": "2026-10-15",
+  "dateModified": "2027-01-01",
   "image": "https://ficha.github.io/assets/img/og-cover.png",
   "mainEntityOfPage": "https://ficha.github.io/guias/claude/kit.html",
   "inLanguage": "es-AR"
@@ -88,7 +88,7 @@
   .guia-nivel-folio { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; margin: 10px 0 0; padding: 14px 18px; border: var(--border-w, 3px) solid var(--ink); box-shadow: var(--shadow-hard); }
   .prose .guia-nivel__txt { margin: 0; font: 700 .85rem/1.5 var(--font-mono); }
   .guia-nivel__txt b { display: block; font-size: 1rem; }
-  .guia-nivel__bar { display: flex; gap: 3px; margin: 6px 0; }
+  .guia-nivel__bar { display: flex; flex-wrap: wrap; gap: 3px; margin: 6px 0; }
   .guia-nivel__bar i { width: 12px; height: 12px; border: 2px solid var(--ink); }
   .guia-nivel__bar i.on { background: var(--accent); }
   .guia-cards .card.is-leida .tag::after { content: " ✓"; }
@@ -145,16 +145,17 @@
 <ul>
 <li><a href="kit/CLAUDE-general.md" download>CLAUDE-general.md</a>, el contexto general con las reglas de ahorro. Va con <a href="contexto-general.html">El archivo que dice quién sos</a>.</li>
 <li><a href="kit/economia-tokens.md" download>economia-tokens.md</a>, la guía completa de ahorro, para leer solo al planificar. Va con <a href="como-se-gasta.html">Cómo se gasta la cuota</a>.</li>
-<li><a href="kit/CLAUDE-proyecto.md" download>CLAUDE-proyecto.md</a>, la plantilla de cada proyecto, con su Estado. Va con <a href="proyectos.html">Un archivo por proyecto</a>.</li>
+<li><a href="kit/CLAUDE-proyecto.md" download>CLAUDE-proyecto.md</a>, las reglas de cada proyecto. Va con <a href="proyectos.html">Un archivo por proyecto</a>.</li>
+<li><a href="kit/ESTADO.md" download>ESTADO.md</a>, el estado de cada proyecto, que se reescribe entero en cada cierre y sirve también de traspaso. Va con <a href="estado-liviano.html">El Estado que no engorda</a> y <a href="pasar-la-posta.html">Pasar la posta</a>.</li>
 <li><a href="kit/CHANGELOG.md" download>CHANGELOG.md</a>, el registro de versiones.</li>
 <li><a href="kit/newsletter-semanal.md" download>newsletter-semanal.md</a>, las instrucciones de la tarea programada. Va con <a href="newsletter.html">El newsletter de mejora continua</a>.</li>
 <li><a href="kit/CRITERIOS.md" download>CRITERIOS.md</a> y <a href="kit/NO-CONFORMIDADES.md" download>NO-CONFORMIDADES.md</a>, el sistema de calidad mínimo. Van con <a href="calidad.html">Calidad sin burocracia</a>.</li>
 <li><a href="kit/gasto-tokens.csv">gasto-tokens.csv</a>, la planilla vacía para anotar el gasto de cada semana. Va con <a href="medir.html">Medir el gasto</a>.</li>
 </ul>
-<p>Si usás Claude Code, el archivo general va en <code>~/.claude/CLAUDE.md</code> y el de cada proyecto, como <code>CLAUDE.md</code> dentro de su carpeta. En claude.ai, el general se pega en las instrucciones personales y el de cada proyecto, en las instrucciones de su <em>Project</em>. Si usás claude.ai, donde los prompts dicen “archivo”, leé “instrucciones personales” o “instrucciones del <em>Project</em>”.</p>
+<p>Si usás Claude Code, el archivo general va en <code>~/.claude/CLAUDE.md</code> y el de cada proyecto, como <code>CLAUDE.md</code> dentro de su carpeta, con <code>ESTADO.md</code> al lado. En claude.ai, donde los prompts dicen “archivo”, leé “instrucciones personales” (para el general) o “instrucciones del <em>Project</em>” (para el de cada proyecto).</p>
 <p>La <a href="./">guía completa</a> tiene todas las tarjetas; la primera versión, en una sola página, sigue disponible en <a href="guia.md" download>Markdown</a>.</p>
-<p>Nada de esto salió bien de entrada. Lo fui armando de a una semana por vez, que es justamente lo que el newsletter está para recordarme.</p>
-<nav class="guia-pasos" aria-label="Todas las tarjetas" data-tema-fin="kit"><a class="sig-card" href="./"><small>Siguiente tarjeta</small><b>Todas las tarjetas</b></a><p class="sig-idx"><a href="./">Índice de la guía</a> · <a href="como-se-gasta.html">Ir a la primera entrega</a> · <a href="artefactos.html">← Páginas para compartir</a></p></nav>
+<p>Nada de esto salió bien de entrada. Lo fui armando de a una semana por vez, y una parte ya la desarmé.</p>
+<nav class="guia-pasos" aria-label="Todas las tarjetas" data-tema-fin="kit"><a class="sig-card" href="./"><small>Siguiente tarjeta</small><b>Todas las tarjetas</b></a><p class="sig-idx"><a href="./">Índice de la guía</a> · <a href="como-se-gasta.html">Ir a la primera entrega</a> · <a href="app-propia.html">← Una app para mí solo</a></p></nav>
       </div>
     </div>
 
@@ -165,16 +166,17 @@
 <ul>
 <li><a href="kit/en/CLAUDE-general.md" download>CLAUDE-general.md</a>, the general context with the saving rules. It goes with <a href="contexto-general.html">The file that says who you are</a>.</li>
 <li><a href="kit/en/token-economy.md" download>token-economy.md</a>, the full saving guide, to be read only when planning. It goes with <a href="como-se-gasta.html">How the quota gets spent</a>.</li>
-<li><a href="kit/en/CLAUDE-project.md" download>CLAUDE-project.md</a>, the template for each project, with its Status. It goes with <a href="proyectos.html">One file per project</a>.</li>
+<li><a href="kit/en/CLAUDE-project.md" download>CLAUDE-project.md</a>, each project's rules. It goes with <a href="proyectos.html">One file per project</a>.</li>
+<li><a href="kit/en/STATUS.md" download>STATUS.md</a>, each project's status, rewritten in full at every close and also useful as a handoff. It goes with <a href="estado-liviano.html">The Status that doesn't bloat</a> and <a href="pasar-la-posta.html">Passing the baton</a>.</li>
 <li><a href="kit/en/CHANGELOG.md" download>CHANGELOG.md</a>, the version log.</li>
 <li><a href="kit/en/weekly-newsletter.md" download>weekly-newsletter.md</a>, the scheduled task's instructions. It goes with <a href="newsletter.html">The continuous improvement newsletter</a>.</li>
 <li><a href="kit/en/CRITERIA.md" download>CRITERIA.md</a> and <a href="kit/en/NONCONFORMITIES.md" download>NONCONFORMITIES.md</a>, the minimal quality system. They go with <a href="calidad.html">Quality without bureaucracy</a>.</li>
 <li><a href="kit/gasto-tokens.csv">gasto-tokens.csv</a>, the empty spreadsheet for logging each week's spend. It goes with <a href="medir.html">Measuring spend</a>.</li>
 </ul>
-<p>If you use Claude Code, the general file goes in <code>~/.claude/CLAUDE.md</code> and each project's goes as <code>CLAUDE.md</code> inside its folder. On claude.ai, the general one gets pasted into the personal instructions and each project's into the instructions of its <em>Project</em>. If you use claude.ai, wherever the prompts say “file”, read “personal instructions” or “<em>Project</em> instructions”.</p>
+<p>If you use Claude Code, the general file goes in <code>~/.claude/CLAUDE.md</code> and each project's goes as <code>CLAUDE.md</code> inside its folder, with <code>STATUS.md</code> next to it. On claude.ai, wherever the prompts say “file”, read “personal instructions” (for the general one) or “<em>Project</em> instructions” (for each project's).</p>
 <p>The <a href="./">full guide</a> has all the cards; the first version, on a single page, is still available in <a href="guide.md" download>Markdown</a>.</p>
-<p>None of this came out right the first time. I built it a week at a time, which is exactly what the newsletter is there to remind me of.</p>
-<nav class="guia-pasos" aria-label="All cards" data-tema-fin="kit"><a class="sig-card" href="./"><small>Next card</small><b>All cards</b></a><p class="sig-idx"><a href="./">Guide index</a> · <a href="como-se-gasta.html">Go to the first card</a> · <a href="artefactos.html">← Pages to share</a></p></nav>
+<p>None of this came out right the first time. I built it a week at a time, and I've already taken part of it apart.</p>
+<nav class="guia-pasos" aria-label="All cards" data-tema-fin="kit"><a class="sig-card" href="./"><small>Next card</small><b>All cards</b></a><p class="sig-idx"><a href="./">Guide index</a> · <a href="como-se-gasta.html">Go to the first card</a> · <a href="app-propia.html">← An app just for me</a></p></nav>
       </div>
     </div>
 

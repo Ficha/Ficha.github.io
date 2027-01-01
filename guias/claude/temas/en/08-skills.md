@@ -12,9 +12,14 @@ My rule is simple: whatever I've done twice becomes a skill.
 ## The ones I use
 
 - **Proofread a text.** Typographic and style correction of my texts, with my style sheet and the [voice manual](briefs.html). It returns the changes as “original → corrected” and never rewrites in a voice that isn't mine.
-- **Prepare an exam.** From the folder with a course's readings, it organizes and renames the files, does the OCR on my computer (without spending quota), builds notes by topic with [subagents at low effort](modelos.html), a study plan, a mock exam and a printable booklet. I built it with the first course and I've already used it on three.
-- **The ones in my writing app**: logging new texts, tracking contests and building presentations. They live inside the app's project, because they're only useful there.
-- **The ones behind the [scheduled tasks](tareas.html)**: at heart, each task is a skill that runs at a fixed time.
+- **Prepare an exam.** From the folder with a course's readings, it organizes and renames the files, does the OCR on my computer (without spending quota), builds notes by topic with [subagents at low effort](modelos.html), a study plan, a mock exam and a printable booklet.
+- **Writing log.** It logs new texts, tracks contests and builds submissions. It used to be three skills and I merged them into one.
+- **Decisions.** It builds [the weekly page](decisiones.html) with whatever is waiting for an answer from me.
+- **Pass and receive.** Two tiny skills to [take a job from one session to another](pasar-la-posta.html).
+- **Gemini.** It [lends work to another AI](otra-ia.html) when that makes sense.
+- **Local library.** It searches my own books, on my computer, and only the passage that answers the question reaches Claude, with its citation.
+
+They all live in a repository, along with the [general file](contexto-general.html). If I switch computers they get installed from there, and every change is dated.
 
 ## How I build one
 

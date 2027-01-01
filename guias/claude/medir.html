@@ -50,7 +50,7 @@
     "url": "https://ficha.github.io/"
   },
   "datePublished": "2026-10-01",
-  "dateModified": "2026-10-15",
+  "dateModified": "2027-01-01",
   "image": "https://ficha.github.io/assets/img/og-cover.png",
   "mainEntityOfPage": "https://ficha.github.io/guias/claude/medir.html",
   "inLanguage": "es-AR"
@@ -88,7 +88,7 @@
   .guia-nivel-folio { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; margin: 10px 0 0; padding: 14px 18px; border: var(--border-w, 3px) solid var(--ink); box-shadow: var(--shadow-hard); }
   .prose .guia-nivel__txt { margin: 0; font: 700 .85rem/1.5 var(--font-mono); }
   .guia-nivel__txt b { display: block; font-size: 1rem; }
-  .guia-nivel__bar { display: flex; gap: 3px; margin: 6px 0; }
+  .guia-nivel__bar { display: flex; flex-wrap: wrap; gap: 3px; margin: 6px 0; }
   .guia-nivel__bar i { width: 12px; height: 12px; border: 2px solid var(--ink); }
   .guia-nivel__bar i.on { background: var(--accent); }
   .guia-cards .card.is-leida .tag::after { content: " ✓"; }
@@ -157,8 +157,8 @@
 </ul>
 <p>Son pocas a propósito. Con más columnas el archivo se vuelve un tablero, y los tableros se miran una vez y se abandonan. Con nueve alcanza para ver una semana de un vistazo.</p>
 <h2>La comparación</h2>
-<p>Mi <a href="newsletter.html">newsletter</a> de los miércoles corre el script, agrega la fila nueva al CSV y compara con la semana anterior. No necesito acordarme ni abrir nada: aparece en la misma edición que ya leo, como una <a href="tareas.html">tarea programada</a> más. Si algo se va de la meta, aparece ahí, sin que yo lo busque.</p>
-<p>Las metas son tres, escritas antes de mirar los datos para no acomodarlas después:</p>
+<p>Mi <a href="newsletter.html">newsletter</a> de los miércoles corría el script, agregaba la fila nueva al CSV y comparaba con la semana anterior. No necesitaba acordarme ni abrir nada: aparecía en la misma edición que ya leía, como una <a href="tareas.html">tarea programada</a> más. Si algo se iba de la meta, aparecía ahí, sin que yo lo buscara.</p>
+<p>Las metas eran tres, escritas antes de mirar los datos para no acomodarlas después:</p>
 <ul>
 <li>Opus por debajo del 40 %.</li>
 <li>Contexto promedio por debajo de 90 k.</li>
@@ -167,6 +167,9 @@
 <h2>Lo que dicen las filas</h2>
 <p>Cinco semanas medidas, y ninguna cumplió las tres metas. Opus fue el 20, el 15, el 23, el 57 y el 57 %: tres semanas bien y dos que no. El contexto promedio quedó entre 150 y 166 k todas las semanas, casi el doble de lo que me había propuesto. Releer la conversación se llevó, cada semana, entre el 47 y el 59 % del gasto.</p>
 <p>¿Sirvió, entonces? Sí, para lo que decía arriba: ahora sé cuánto, y no es una sensación. Las dos semanas de Opus alto fueron de sesiones larguísimas (una tanda de “me voy, avanzá” en una app y un plan de 487 turnos en otra), y en la última el 60 % del gasto cayó en el fin de semana. Con eso cambié una configuración (ver <a href="modelos.html">Qué modelo y cuánto esfuerzo</a>) en lugar de escribir otra regla.</p>
+<h2>Dejé de medir</h2>
+<p>La última fila es del 16 de noviembre. El script lo corría el <a href="newsletter.html">newsletter</a> y, cuando archivé el newsletter, se fue con él. Nadie lo decidió: era una pieza colgada de otra.</p>
+<p>Así que no puedo decir si en diciembre gasté más o menos. En un mes con seis sesiones a la vez, me gustaría saberlo. Si vas a medir, que el script corra solo, sin depender de nada que puedas apagar.</p>
 <h2>Lo que mide y lo que no</h2>
 <p>Mide cuánto gasté, no si lo gasté bien. Una semana cara puede ser una semana en la que terminé algo importante. Los números no entienden de eso, y por eso mi conclusión semanal la escribo yo y no el script.</p>
 <p>Tampoco es una cuenta exacta del plan: solo ve lo que corre en Claude Code en mi computadora, no la web ni el celular. Es una aproximación que alcanza para ver tendencias, que es lo que necesitaba.</p>
@@ -198,8 +201,8 @@
 </ul>
 <p>They're few on purpose. With more columns the file turns into a dashboard, and dashboards get looked at once and abandoned. Nine is enough to see a week at a glance.</p>
 <h2>The comparison</h2>
-<p>My Wednesday <a href="newsletter.html">newsletter</a> runs the script, adds the new row to the CSV and compares it with the previous week. I don't have to remember or open anything: it shows up in the same edition I already read, as one more <a href="tareas.html">scheduled task</a>. If something drifts past the target, it shows up there, without my going looking.</p>
-<p>There are three targets, written down before looking at the data so I couldn't fudge them afterward:</p>
+<p>My Wednesday <a href="newsletter.html">newsletter</a> ran the script, added the new row to the CSV and compared it with the previous week. I didn't have to remember or open anything: it showed up in the same edition I already read, as one more <a href="tareas.html">scheduled task</a>. If something drifted past the target, it showed up there, without my going looking.</p>
+<p>There were three targets, written down before looking at the data so I couldn't fudge them afterward:</p>
 <ul>
 <li>Opus under 40%.</li>
 <li>Average context under 90k.</li>
@@ -208,6 +211,9 @@
 <h2>What the rows say</h2>
 <p>Five weeks measured, and none met all three goals. Opus was 20, 15, 23, 57 and 57%: three good weeks and two that weren't. Average context stayed between 150k and 166k every week, almost double what I'd set. Rereading the conversation took between 47% and 59% of the spend each week.</p>
 <p>So, did it help? Yes, for what I said above: now I know how much, and it isn't a feeling. The two high-Opus weeks were of very long sessions (a batch of “I'm leaving, keep going” in one app and a 487-turn plan in another), and in the last one 60% of the spend fell on the weekend. With that I changed a setting (see <a href="modelos.html">Which model and how much effort</a>) instead of writing another rule.</p>
+<h2>I stopped measuring</h2>
+<p>The last row is from November 16. The <a href="newsletter.html">newsletter</a> ran the script and, when I archived the newsletter, it went along with it. Nobody decided that: it was one piece hanging from another.</p>
+<p>So I can't say whether I spent more or less in December, and in a month with six sessions at once I'd like to know. If you're going to measure, have the script run on its own, without depending on anything you might switch off.</p>
 <h2>What it measures and what it doesn't</h2>
 <p>It measures how much I spent, not whether I spent it well. An expensive week can be a week in which I finished something important. The numbers don't understand that, which is why I write the weekly conclusion myself and the script doesn't.</p>
 <p>Nor is it an exact account of the plan: it only sees what runs in Claude Code on my computer, not the web or the phone. It's an approximation that's good enough to see trends, which is what I needed.</p>

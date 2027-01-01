@@ -1,7 +1,6 @@
 ---
 slug: libro-a-skill
 nivel: 3
-nuevo: si
 titulo: From a book to a skill
 bajada: An author's method, turned into something Claude applies to real problems and uses to review what I make.
 ---

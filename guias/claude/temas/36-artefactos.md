@@ -1,8 +1,8 @@
 ---
 slug: artefactos
 nivel: 6
-nuevo: si
 titulo: Páginas para compartir
+actualizado: 2027-01-01
 bajada: Lo que Claude arma como página en claude.ai, privado hasta que lo compartís, y hasta editable desde la página misma.
 ---
 
@@ -21,6 +21,7 @@ La página la arma un script a partir de un `.md` que vive en mi carpeta. Eso ti
 ## Para qué más
 
 - **Un design system.** Los colores, las tipografías y las piezas de una app, en una página que Claude lee antes de diseñar algo nuevo. Las piezas de Galera viven en un solo lugar, no en veinte artefactos sueltos.
+- **Una app con datos**, para vos o para tu equipo. Un artefacto puede tener su propia base. El mío está en [Una app para mí solo](app-propia.html).
 - **Algo para mirar, no para editar**: un diagrama, una comparación, un tablero.
 - **Lo que no**: notas para mí, texto que va a terminar en otro lado y cualquier cosa con datos de otras personas que no pidieron estar ahí.
 

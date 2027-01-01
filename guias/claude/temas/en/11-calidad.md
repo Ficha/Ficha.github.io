@@ -2,7 +2,7 @@
 slug: calidad
 nivel: 3
 titulo: Quality without bureaucracy
-bajada: What “done” means, an error log and a weekly review that runs on its own.
+bajada: What “done” means, an error log and which checks survived.
 ---
 
 With 16 projects and Claude doing a good part of the work, errors started slipping through: a note published with outdated data, broken paths after a migration, a Status that said something untrue. None serious. All of the same kind, though, because nobody had defined when something was done or what to do when it wasn't.
@@ -32,15 +32,17 @@ The rule is in my [general file](contexto-general.html), so Claude follows it on
 
 One page with what can go wrong and what I do if it happens: a deletion that propagates between computers, the server PC breaking, tasks that need the app open, each connector's allowance, the weekly quota.
 
-## The review that already runs
+## What's left of the automatic review
 
-The automatic part works now. A script that spends no tokens checks every day that the paths exist and that no project file is over 6 KB. Each week's [newsletter](newsletter.html) counts the nonconformities per project, and that showed me something I wasn't seeing: in one month, my degree app accounted for 12 of the 25 logged errors.
+For a few weeks, a script that spends no tokens checked every day that the paths existed and that no project file went over 6 KB. The [newsletter](newsletter.html) counted the nonconformities per project, and that showed me something I wasn't seeing: in one month, my degree app accounted for 12 of the 25 logged errors.
+
+At the end of November I archived both. I followed the rule from the beginning: a piece that isn't used in a month goes. The checks that survive are attached to something that happens anyway, like the tests that run before publishing. The one that depended on me opening a report didn't last.
 
 ## Reviewing with evidence
 
-I gave Claude a character for every session, which I named Makoto: nothing counts as done without evidence. If it says something works, it has to have tested it; if it didn't, it says so. Makoto also writes improvement ideas on a separate list, one or two per session at most, so I don't get flooded with proposals. The ones I pick go to my to-do list; the rest get deleted.
+Nothing counts as done without evidence. If Claude says something works, it has to have tested it; if it didn't, it says so. For a while that rule had a name and a personality (Makoto) and loaded in every session. I switched it off in November. The rule fit in one line.
 
-And a lesson from this month: what a subagent says isn't evidence either. It has [its own card](subagentes.html).
+And a lesson from November: what a subagent says isn't evidence either. It has [its own card](subagentes.html).
 
 ```text
 Build a minimal quality system for my projects with the CRITERIA.md and NONCONFORMITIES.md templates I'm attaching. First propose the “done” criteria for each type of deliverable I have. Then review my context files and skills: which ones go over 3 KB, which Statuses are more than two weeks old, which paths don't exist and which instructions repeat. Log every error you find as a nonconformity, with its cause and a prevention. Propose everything as a diff and don't save anything until I approve it.

@@ -1,7 +1,6 @@
 ---
 slug: imagenes
 nivel: 6
-nuevo: si
 titulo: Commons images with your own treatment
 bajada: Millions of free images, what each license says and a script-made filter so they look like they belong to you.
 ---

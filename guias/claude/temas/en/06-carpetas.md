@@ -19,6 +19,8 @@ Inside each project, another convention:
 
 The number also goes in the title of each project's file (`# 202 · Diario`) and in the map in the [general file](contexto-general.html). Now I say “the 404” and Claude knows what I mean.
 
+In November I merged the projects that were parts of another one and archived the ones that weren't moving. There are 12 left on the map. Nobody inherited the numbers of the ones that left, so an old note that says “the 102” still makes sense.
+
 ## Why it pays to do it at the start
 
 Renaming later is expensive. The migration took me a whole afternoon, because changing the folder name isn't enough: you also have to update the paths in the context files, the skills, the scheduled tasks, the Python environments and the configs. And Claude Code's memory is tied to the folder's path, so you have to move it by hand.

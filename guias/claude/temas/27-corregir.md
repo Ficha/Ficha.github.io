@@ -1,7 +1,6 @@
 ---
 slug: corregir
 nivel: 3
-nuevo: si
 titulo: Corregir con una hoja de estilo
 bajada: Errores, sugerencias y dudas, cada uno con su regla, y una lista de lo que me sigue pasando.
 ---

@@ -7,12 +7,15 @@ bajada: Night work, drafts in the morning and permissions written in advance.
 
 A scheduled task is a request that Claude carries out on its own, at a fixed time, without me watching. I use them for what repeats and for heavy stuff that can wait until night, while I sleep.
 
-## The ones I have
+## The ones I had and the ones that stayed
 
-- **The [continuous improvement newsletter](newsletter.html)**, once a week, the day before the reset.
-- **Thursday's listings**: it updates the cultural agenda of an app we share at home (movies, premieres, watchlists and the forecast) from the usual sources.
-- **Conditional reminders**: a task that, the day the Figma connector's allowance renews, checks whether it's usable yet and tells me. It doesn't run anything: it only checks.
-- **Odd night jobs**: recurring research, long reviews, guide drafts. In the morning I read and decide.
+- **The [continuous improvement newsletter](newsletter.html)**, once a week, the day before the reset. It came out until mid-November.
+- **Thursday's listings**: it updated the cultural agenda of an app we shared at home. The app got archived and the task went with it.
+- **[The decisions page](decisiones.html)**, on Mondays. It gathers what only I can do.
+- **Conditional reminders**: a task that, on a given day, checks whether something can be done yet and tells me. It doesn't run anything: it only checks.
+- **One-off jobs with a date**: a request I leave written today to run in January, when I have the data.
+
+A scheduled task doesn't end on its own. Every so often it's worth looking at the list and switching off the ones nobody reads anymore.
 
 ## The golden rule
 
@@ -26,7 +29,7 @@ Two details I learned when the task got stuck: commands with absolute paths (the
 
 ## What they don't tell you
 
-Scheduled tasks in the desktop app run only with the app open and the computer on. The second edition of my newsletter reached me a day late, after the reset, with the quota I wanted to use already gone. Lovely. That's why the computer that acts as a server now stays always on and never suspends (more in [Claude on several computers](equipos.html)).
+Scheduled tasks in the desktop app run only with the app open and the computer on. The second edition of my newsletter reached me a day late, after the reset, with the quota I wanted to use already gone. Lovely. And if you move the script the task calls, it stops working without telling you: it happened to me with one that gathered metrics and we noticed almost two weeks later. The date of the latest result is the first thing to look at.
 
 And another: if a task builds its summary by reading everything, it spends like a long session. What can be counted with a script (the week's commits, file sizes, statuses) goes to a script that hands the data over pre-chewed.
 

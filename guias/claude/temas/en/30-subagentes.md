@@ -1,7 +1,6 @@
 ---
 slug: subagentes
 nivel: 5
-nuevo: si
 titulo: What a subagent says isn't a fact
 bajada: Check the source, launch them one at a time and try a batch with five before firing off 30.
 ---

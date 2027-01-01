@@ -1,7 +1,6 @@
 ---
 slug: libro-a-skill
 nivel: 3
-nuevo: si
 titulo: De un libro a una skill
 bajada: El método de un autor, convertido en algo que Claude aplica a problemas reales y con lo que revisa lo que hago.
 ---

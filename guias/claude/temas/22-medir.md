@@ -2,6 +2,7 @@
 slug: medir
 nivel: 5
 titulo: Medir el gasto
+actualizado: 2027-01-01
 bajada: Un script que lee mis transcripciones, escribe una fila por semana y me deja comparar sin acordarme de nada.
 ---
 
@@ -29,9 +30,9 @@ Son pocas a propósito. Con más columnas el archivo se vuelve un tablero, y los
 
 ## La comparación
 
-Mi [newsletter](newsletter.html) de los miércoles corre el script, agrega la fila nueva al CSV y compara con la semana anterior. No necesito acordarme ni abrir nada: aparece en la misma edición que ya leo, como una [tarea programada](tareas.html) más. Si algo se va de la meta, aparece ahí, sin que yo lo busque.
+Mi [newsletter](newsletter.html) de los miércoles corría el script, agregaba la fila nueva al CSV y comparaba con la semana anterior. No necesitaba acordarme ni abrir nada: aparecía en la misma edición que ya leía, como una [tarea programada](tareas.html) más. Si algo se iba de la meta, aparecía ahí, sin que yo lo buscara.
 
-Las metas son tres, escritas antes de mirar los datos para no acomodarlas después:
+Las metas eran tres, escritas antes de mirar los datos para no acomodarlas después:
 
 - Opus por debajo del 40 %.
 - Contexto promedio por debajo de 90 k.
@@ -42,6 +43,12 @@ Las metas son tres, escritas antes de mirar los datos para no acomodarlas despu�
 Cinco semanas medidas, y ninguna cumplió las tres metas. Opus fue el 20, el 15, el 23, el 57 y el 57 %: tres semanas bien y dos que no. El contexto promedio quedó entre 150 y 166 k todas las semanas, casi el doble de lo que me había propuesto. Releer la conversación se llevó, cada semana, entre el 47 y el 59 % del gasto.
 
 ¿Sirvió, entonces? Sí, para lo que decía arriba: ahora sé cuánto, y no es una sensación. Las dos semanas de Opus alto fueron de sesiones larguísimas (una tanda de “me voy, avanzá” en una app y un plan de 487 turnos en otra), y en la última el 60 % del gasto cayó en el fin de semana. Con eso cambié una configuración (ver [Qué modelo y cuánto esfuerzo](modelos.html)) en lugar de escribir otra regla.
+
+## Dejé de medir
+
+La última fila es del 16 de noviembre. El script lo corría el [newsletter](newsletter.html) y, cuando archivé el newsletter, se fue con él. Nadie lo decidió: era una pieza colgada de otra.
+
+Así que no puedo decir si en diciembre gasté más o menos. En un mes con seis sesiones a la vez, me gustaría saberlo. Si vas a medir, que el script corra solo, sin depender de nada que puedas apagar.
 
 ## Lo que mide y lo que no
 

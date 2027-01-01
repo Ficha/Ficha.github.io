@@ -34,7 +34,7 @@ Principle: context is a work desk, not an archive. On the desk, only what's bein
 **Sessions**
 - One topic per session. If a session runs long or changes topic, suggest closing with a handoff and opening a new one.
 - Before a big deliverable with an ambiguous brief: first the 3–5 questions that would most change the result.
-- Handoff when closing sessions with progress: update the **Status** of the project's `CLAUDE.md` (absolute date, decisions, what was done, what's next). Keep `CLAUDE.md` files short and curated: they always load.
+- Handoff when closing sessions with progress: rewrite the project's `STATUS.md` in full (absolute date, goal, next step, decided, done, ask me first, open). Keep `CLAUDE.md` files short and curated: they always load.
 - Repeated processes → skills (they load only when needed), not long instructions in `CLAUDE.md`.
 - Scheduled tasks: produce drafts; they never send or publish anything irreversible.
 

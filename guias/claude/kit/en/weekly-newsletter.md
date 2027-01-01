@@ -16,7 +16,7 @@ Build my personal weekly newsletter. Write in [language], with a close, concrete
 - **2 general AI tips** useful for [my work].
 
 ## 2. For you
-For each project in the map, read ONLY the "Status" section of its `CLAUDE.md` and check it against something real (change history, file dates, calendar, [other sources]). If Status says "pending" but it's already done, say so.
+For each project in the map, read ONLY its `STATUS.md` and check it against something real (change history, file dates, calendar, [other sources]). If Status says "pending" but it's already done, say so.
 - Per project: one status line and **one** concrete action for this week.
 - Dates in the next 14 days: [deliveries, deadlines, open calls].
 - Close with "Most important this week" (1 or 2 things).

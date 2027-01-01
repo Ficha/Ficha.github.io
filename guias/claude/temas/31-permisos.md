@@ -1,7 +1,6 @@
 ---
 slug: permisos
 nivel: 5
-nuevo: si
 titulo: Permisos que no abren la puerta
 bajada: Qué le dejo hacer a Claude sin preguntar, y por qué un comodín cómodo puede ser un agujero.
 ---

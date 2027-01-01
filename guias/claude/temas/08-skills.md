@@ -2,6 +2,7 @@
 slug: skills
 nivel: 2
 titulo: De proceso repetido a skill
+actualizado: 2027-01-01
 bajada: Instrucciones que Claude carga solo cuando las necesita.
 ---
 
@@ -12,9 +13,14 @@ Mi regla es simple: lo que hice dos veces se vuelve skill.
 ## Las que uso
 
 - **Corregir texto.** Corrección ortotipográfica y de estilo de mis textos, con mi hoja de estilo y el [manual de voz](briefs.html). Devuelve los cambios como “original → corregido” y nunca reescribe en una voz que no es la mía.
-- **Preparar un parcial.** A partir de la carpeta con la bibliografía de una materia, ordena y renombra los archivos, hace el OCR en mi compu (sin gastar cuota), arma apuntes por eje con [subagentes en esfuerzo bajo](modelos.html), un plan de estudio, un simulacro y un cuadernillo para imprimir. La armé con la primera materia y ya la usé en tres.
-- **Las de mi app de escritura**: fichar textos nuevos, seguir concursos y armar presentaciones. Viven dentro del proyecto de la app, porque solo sirven ahí.
-- **Las de las [tareas programadas](tareas.html)**: cada tarea es, en el fondo, una skill que corre a una hora fija.
+- **Preparar un parcial.** A partir de la carpeta con la bibliografía de una materia, ordena y renombra los archivos, hace el OCR en mi compu (sin gastar cuota), arma apuntes por eje con [subagentes en esfuerzo bajo](modelos.html), un plan de estudio, un simulacro y un cuadernillo para imprimir.
+- **Diario.** Ficha textos nuevos, sigue concursos y arma presentaciones. Eran tres skills y las junté en una.
+- **Decisiones.** Arma [la página semanal](decisiones.html) con lo que espera una respuesta mía.
+- **Pasar y recibir.** Dos skills cortitas para [llevar un trabajo de una sesión a otra](pasar-la-posta.html).
+- **Gemini.** Le [presta trabajo a otra IA](otra-ia.html) cuando conviene.
+- **Biblioteca local.** Busca en mis propios libros, sin salir de mi computadora. A Claude le llega solo el fragmento que responde la pregunta, con la cita.
+
+Viven todas en un repositorio, junto con el [archivo general](contexto-general.html). Si cambio de computadora, se instalan de ahí. Cada cambio queda con fecha.
 
 ## Cómo armo una
 

@@ -2,10 +2,11 @@
 slug: como-se-gasta
 nivel: 1
 titulo: Cómo se gasta la cuota
+actualizado: 2027-01-01
 bajada: Por qué el mensaje cincuenta sale más caro que el primero, y qué consume más.
 ---
 
-Lo primero que me costó entender es que Claude no tiene memoria entre mensaje y mensaje. Cada vez que le escribo, relee la conversación entera desde el principio, así que el décimo mensaje sale más caro que el primero y el quincuagésimo, bastante más. Pasadas unas horas de charla, además, empieza a mezclar lo que le pedí al principio con lo que le pido ahora. En inglés le dicen *context rot*, contexto podrido, buen nombre.
+Lo primero que me costó entender es que Claude no tiene memoria entre mensaje y mensaje. Cada vez que le escribo, relee la conversación entera desde el principio, así que el décimo mensaje sale más caro que el primero y el quincuagésimo, bastante más. Pasadas unas horas de charla, además, empieza a mezclar lo que le pedí al principio con lo que le pido ahora. En inglés le dicen *context rot*, ‘contexto podrido’, buen nombre.
 
 Lo segundo es que escribir le cuesta mucho más que leer: cuando le pido que me devuelva un texto entero corregido, pago cada palabra que ya estaba bien. Si le pido solo los cambios, pago los cambios. Nada más.
 

@@ -50,7 +50,7 @@
     "url": "https://ficha.github.io/"
   },
   "datePublished": "2026-10-01",
-  "dateModified": "2026-10-15",
+  "dateModified": "2027-01-01",
   "image": "https://ficha.github.io/assets/img/og-cover.png",
   "mainEntityOfPage": "https://ficha.github.io/guias/claude/auditar-web.html",
   "inLanguage": "es-AR"
@@ -88,7 +88,7 @@
   .guia-nivel-folio { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; margin: 10px 0 0; padding: 14px 18px; border: var(--border-w, 3px) solid var(--ink); box-shadow: var(--shadow-hard); }
   .prose .guia-nivel__txt { margin: 0; font: 700 .85rem/1.5 var(--font-mono); }
   .guia-nivel__txt b { display: block; font-size: 1rem; }
-  .guia-nivel__bar { display: flex; gap: 3px; margin: 6px 0; }
+  .guia-nivel__bar { display: flex; flex-wrap: wrap; gap: 3px; margin: 6px 0; }
   .guia-nivel__bar i { width: 12px; height: 12px; border: 2px solid var(--ink); }
   .guia-nivel__bar i.on { background: var(--accent); }
   .guia-cards .card.is-leida .tag::after { content: " ✓"; }
@@ -157,11 +157,13 @@
 <p>Lo que más importaba en el sitio de mi amigo no era técnico: no había forma de seguirlos. Ni newsletter ni RSS ni formulario. Quien leía una nota y le gustaba no tenía cómo volver.</p>
 <h2>El chequeo antes de publicar</h2>
 <p>En mi sitio, nada se mergea sin que pase un script, <code>verificar_seo.py</code>, con cero fallas. Revisa lo del punto 3 en las páginas que cambiaron. No usa IA: cada página nueva pasa por los mismos controles, me acuerde o no. Lo de la accesibilidad (botones de 44 px, contraste) está en <a href="accesibilidad.html">Accesible desde el principio</a>.</p>
+<h2>Lo que marca una herramienta no siempre es un problema</h2>
+<p>Cualquier auditor automático devuelve una lista larga. Antes de arreglar, hacé verificar cada punto contra el código. En mis sitios, una revisión marcó 149 cosas y 86 eran falsas alarmas. Está contado en <a href="bandeja-links.html">La bandeja de links</a>.</p>
 <p class="prompt-titulo">El prompt</p>
 
 <pre class="prompt"><button type="button" class="prompt__copy" data-copiado="¡Copiado!">Copiar</button><code>Auditá el sitio de esta carpeta. Primero te pego el informe de PageSpeed Insights en móvil: ordená los problemas por impacto y decime qué archivo cambia cada uno. Después revisá cada página: título, descripción, canónica, og:* con imagen de 1200×630 y texto alternativo, twitter:card, JSON-LD, presencia en el sitemap con fecha, feed RSS y llms.txt. Revisá también si hay una forma de suscribirse. Armá un script sin IA que falle si a una página le falta algo de esa lista. Mostrame el plan antes de cambiar nada.
 </code></pre>
-<nav class="guia-pasos" aria-label="Todas las tarjetas" data-tema-fin="auditar-web"><a class="sig-card" href="signos-ia.html"><small>Siguiente tarjeta</small><b>Signos de IA</b></a><p class="sig-idx"><a href="./">Índice de la guía</a> · <a href="como-se-gasta.html">Ir a la primera entrega</a> · <a href="seguridad.html">← Una revisión de seguridad</a></p></nav>
+<nav class="guia-pasos" aria-label="Todas las tarjetas" data-tema-fin="auditar-web"><a class="sig-card" href="signos-ia.html"><small>Siguiente tarjeta</small><b>Signos de IA</b></a><p class="sig-idx"><a href="./">Índice de la guía</a> · <a href="como-se-gasta.html">Ir a la primera entrega</a> · <a href="en-paralelo.html">← Seis sesiones a la vez</a></p></nav>
       </div>
     </div>
 
@@ -184,11 +186,13 @@
 <p>What mattered most on my friend's site wasn't technical: there was no way to follow them. No newsletter, no RSS, no form. Anyone who read a piece and liked it had no way back.</p>
 <h2>The check before publishing</h2>
 <p>On my site, nothing gets merged without passing a script, <code>verificar_seo.py</code>, with zero failures. It checks point 3 on the pages that changed. It uses no AI: every new page goes through the same checks, whether I remember or not. Accessibility (44 px buttons, contrast) is in <a href="accesibilidad.html">Accessible from the start</a>.</p>
+<h2>What a tool flags isn't always a problem</h2>
+<p>Any automatic auditor returns a long list. Before fixing, have each point checked against the code. On my sites, one review flagged 149 things and 86 were false alarms. The story is in <a href="bandeja-links.html">The link tray</a>.</p>
 <p class="prompt-titulo">The prompt</p>
 
 <pre class="prompt"><button type="button" class="prompt__copy" data-copiado="Copied!">Copy</button><code>Audit the site in this folder. First I'll paste the PageSpeed Insights mobile report: sort the problems by impact and tell me which file each one changes. Then check every page: title, description, canonical, og:* with a 1200×630 image and alt text, twitter:card, JSON-LD, presence in the sitemap with a date, RSS feed and llms.txt. Also check whether there's a way to subscribe. Build a script with no AI that fails if a page is missing anything on that list. Show me the plan before changing anything.
 </code></pre>
-<nav class="guia-pasos" aria-label="All cards" data-tema-fin="auditar-web"><a class="sig-card" href="signos-ia.html"><small>Next card</small><b>Signs of AI</b></a><p class="sig-idx"><a href="./">Guide index</a> · <a href="como-se-gasta.html">Go to the first card</a> · <a href="seguridad.html">← A security review</a></p></nav>
+<nav class="guia-pasos" aria-label="All cards" data-tema-fin="auditar-web"><a class="sig-card" href="signos-ia.html"><small>Next card</small><b>Signs of AI</b></a><p class="sig-idx"><a href="./">Guide index</a> · <a href="como-se-gasta.html">Go to the first card</a> · <a href="en-paralelo.html">← Six sessions at once</a></p></nav>
       </div>
     </div>
 

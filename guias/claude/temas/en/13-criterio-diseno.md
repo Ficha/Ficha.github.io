@@ -31,6 +31,12 @@ We saw all this in a browser with the width squeezed. I didn't test it on a phys
 
 It helps when something already exists and you want a critique with a source. It doesn't help to decide what to build; that comes earlier, in the [interview](entrevista.html). And it doesn't replace a person using the thing. If a friend takes ten seconds to find a button, that fact is worth more than any guideline citation.
 
+## The one I use now
+
+Later I switched skills. The one I now have installed for every project is [impeccable](https://github.com/pbakaus/impeccable), which critiques and fixes interfaces and includes a part that is code: a detector that flags the mechanical stuff (contrast, overflowing text, broken images) without spending judgment on it. The idea of the yardstick is the same.
+
+What I added is a reference of my own. My app has its design system on a single page, with colors, typefaces and pieces, and Claude reads it before drawing anything new. Apple's guidelines say what a good button is; that page says what one of my buttons looks like.
+
 ```text
 Review this app's design the way the apple-design skill would, looking at it at 375 pixels wide. Pick between 8 and 12 files that define the interface and tell me which ones you picked. For each problem, cite the guideline it comes from, the file and the line, and say what you'd change. Order them by how much they get in the user's way. Say what you couldn't verify without a real phone. Propose the changes as a diff and don't save anything until I approve it.
 ```

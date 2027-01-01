@@ -1,7 +1,6 @@
 ---
 slug: corregir
 nivel: 3
-nuevo: si
 titulo: Copyediting with a style sheet
 bajada: Errors, suggestions and questions, each with its rule, and a list of what I keep getting wrong.
 ---

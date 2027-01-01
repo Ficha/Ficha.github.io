@@ -50,7 +50,7 @@
     "url": "https://ficha.github.io/"
   },
   "datePublished": "2026-10-01",
-  "dateModified": "2026-10-15",
+  "dateModified": "2027-01-01",
   "image": "https://ficha.github.io/assets/img/og-cover.png",
   "mainEntityOfPage": "https://ficha.github.io/guias/claude/tareas.html",
   "inLanguage": "es-AR"
@@ -88,7 +88,7 @@
   .guia-nivel-folio { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; margin: 10px 0 0; padding: 14px 18px; border: var(--border-w, 3px) solid var(--ink); box-shadow: var(--shadow-hard); }
   .prose .guia-nivel__txt { margin: 0; font: 700 .85rem/1.5 var(--font-mono); }
   .guia-nivel__txt b { display: block; font-size: 1rem; }
-  .guia-nivel__bar { display: flex; gap: 3px; margin: 6px 0; }
+  .guia-nivel__bar { display: flex; flex-wrap: wrap; gap: 3px; margin: 6px 0; }
   .guia-nivel__bar i { width: 12px; height: 12px; border: 2px solid var(--ink); }
   .guia-nivel__bar i.on { background: var(--accent); }
   .guia-cards .card.is-leida .tag::after { content: " ✓"; }
@@ -141,20 +141,22 @@
     <div data-lang-content="es">
       <div class="prose">
         <p>Una tarea programada es un pedido que Claude ejecuta solo, a una hora fija, sin que yo esté mirando. Las uso para lo que se repite y para lo pesado que puede esperar a la noche, mientras duermo.</p>
-<h2>Las que tengo</h2>
+<h2>Las que tuve y las que quedaron</h2>
 <ul>
-<li><strong>El <a href="newsletter.html">newsletter de mejora continua</a></strong>, una vez por semana, el día antes del reinicio.</li>
-<li><strong>La cartelera de los jueves</strong>: actualiza la agenda cultural de una app que compartimos en casa (cine, estrenos, listas de películas pendientes y el pronóstico) desde las fuentes de siempre.</li>
-<li><strong>Recordatorios con condición</strong>: una tarea que, el día que se renueva el cupo del conector de Figma, se fija si ya se puede usar y me avisa. No corre nada: solo chequea.</li>
-<li><strong>Trabajos nocturnos sueltos</strong>: research que se repite, revisiones largas, borradores de guías. A la mañana leo y decido.</li>
+<li><strong>El <a href="newsletter.html">newsletter de mejora continua</a></strong>, una vez por semana, el día antes del reinicio. Salió hasta mediados de noviembre.</li>
+<li><strong>La cartelera de los jueves</strong>: actualizaba la agenda cultural de una app que compartíamos en casa. La app se archivó y la tarea, con ella.</li>
+<li><strong><a href="decisiones.html">La página de decisiones</a></strong>, los lunes. Junta lo que solo puedo hacer yo.</li>
+<li><strong>Recordatorios con condición</strong>: una tarea que, tal día, se fija si algo ya se puede hacer y me avisa. No corre nada: solo chequea.</li>
+<li><strong>Trabajos sueltos con fecha</strong>: un pedido que dejo escrito hoy para que corra en enero, cuando tenga los datos.</li>
 </ul>
+<p>Una tarea programada no se termina sola. Cada tanto conviene mirar la lista y apagar las que ya nadie lee.</p>
 <h2>La regla de oro</h2>
-<p>Ninguna tarea envía, publica, borra ni mergea nada. Producen borradores, y el único mail que pueden mandar es a mí. Eso lo dice cada tarea en sus instrucciones y también mi <a href="contexto-general.html">archivo general</a>. Si una tarea tiene que tocar algo afuera, como subir la cartelera a la app, lo dice explícito y se limita a eso.</p>
+<p>Ninguna tarea envía, publica, borra ni mergea nada. Todas producen borradores, y el único mail que pueden mandar es a mí. Eso lo dice cada tarea en sus instrucciones y también mi <a href="contexto-general.html">archivo general</a>. Si una tarea tiene que tocar algo afuera, como subir la cartelera a la app, lo dice explícitamente y se limita a eso.</p>
 <h2>Permisos escritos de antemano</h2>
 <p>Una tarea que corre de noche no puede preguntarme si la dejo leer un archivo. ¿Y si le falta un permiso? Se queda trabada hasta que la veo. Por eso los permisos que necesita van escritos en la configuración de Claude Code (<code>~/.claude/settings.json</code>): leer mis proyectos, editar solo la carpeta del newsletter, consultar el historial de los repositorios, correr dos o tres scripts concretos. Lo mínimo para que haga su trabajo y nada más.</p>
 <p>Dos detalles que aprendí cuando la tarea se trabó: los comandos, con rutas absolutas (la tarea corrió en una carpeta temporal y no encontraba nada), y los permisos, con la misma forma exacta del comando que va a correr.</p>
 <h2>Lo que no te dicen</h2>
-<p>Las tareas programadas en la app de escritorio corren solo con la app abierta y la computadora prendida. La segunda edición de mi newsletter me llegó un día tarde, después del reinicio, con la cuota que quería aprovechar ya perdida. Lindo. Por eso ahora la computadora que hace de servidor queda siempre prendida y sin suspensión (más en <a href="equipos.html">Claude en varias computadoras</a>).</p>
+<p>Las tareas programadas en la app de escritorio corren solo con la app abierta y la computadora prendida. La segunda edición de mi newsletter me llegó un día tarde, después del reinicio, con la cuota que quería aprovechar ya perdida. Lindo. Y si movés de lugar el script que la tarea llama, deja de andar sin avisarte: me pasó con una que juntaba métricas y nos dimos cuenta casi dos semanas después. La fecha del último resultado es lo primero que hay que mirar.</p>
 <p>Y otra: si una tarea arma su resumen leyendo todo, gasta como una sesión larga. Lo que se puede contar con un script (commits de la semana, tamaño de los archivos, estados) va a un script que le entrega los datos masticados.</p>
 <p class="prompt-titulo">El prompt</p>
 
@@ -167,20 +169,22 @@
     <div data-lang-content="en" lang="en">
       <div class="prose">
         <p>A scheduled task is a request that Claude carries out on its own, at a fixed time, without me watching. I use them for what repeats and for heavy stuff that can wait until night, while I sleep.</p>
-<h2>The ones I have</h2>
+<h2>The ones I had and the ones that stayed</h2>
 <ul>
-<li><strong>The <a href="newsletter.html">continuous improvement newsletter</a></strong>, once a week, the day before the reset.</li>
-<li><strong>Thursday's listings</strong>: it updates the cultural agenda of an app we share at home (movies, premieres, watchlists and the forecast) from the usual sources.</li>
-<li><strong>Conditional reminders</strong>: a task that, the day the Figma connector's allowance renews, checks whether it's usable yet and tells me. It doesn't run anything: it only checks.</li>
-<li><strong>Odd night jobs</strong>: recurring research, long reviews, guide drafts. In the morning I read and decide.</li>
+<li><strong>The <a href="newsletter.html">continuous improvement newsletter</a></strong>, once a week, the day before the reset. It came out until mid-November.</li>
+<li><strong>Thursday's listings</strong>: it updated the cultural agenda of an app we shared at home. The app got archived and the task went with it.</li>
+<li><strong><a href="decisiones.html">The decisions page</a></strong>, on Mondays. It gathers what only I can do.</li>
+<li><strong>Conditional reminders</strong>: a task that, on a given day, checks whether something can be done yet and tells me. It doesn't run anything: it only checks.</li>
+<li><strong>One-off jobs with a date</strong>: a request I leave written today to run in January, when I have the data.</li>
 </ul>
+<p>A scheduled task doesn't end on its own. Every so often it's worth looking at the list and switching off the ones nobody reads anymore.</p>
 <h2>The golden rule</h2>
 <p>No task sends, publishes, deletes or merges anything. They produce drafts, and the only email they can send is to me. Each task says so in its instructions and so does my <a href="contexto-general.html">general file</a>. If a task has to touch something outside, like uploading the listings to the app, it says so explicitly and limits itself to that.</p>
 <h2>Permissions written in advance</h2>
 <p>A task running at night can't ask me whether it can read a file. And if it's missing a permission? It stays stuck until I see it. That's why the permissions it needs are written into Claude Code's settings (<code>~/.claude/settings.json</code>): read my projects, edit only the newsletter folder, check the repositories' history, run two or three specific scripts. The minimum for it to do its job and nothing more.</p>
 <p>Two details I learned when the task got stuck: commands with absolute paths (the task ran in a temporary folder and couldn't find anything), and permissions in the exact same form as the command it's going to run.</p>
 <h2>What they don't tell you</h2>
-<p>Scheduled tasks in the desktop app run only with the app open and the computer on. The second edition of my newsletter reached me a day late, after the reset, with the quota I wanted to use already gone. Lovely. That's why the computer that acts as a server now stays always on and never suspends (more in <a href="equipos.html">Claude on several computers</a>).</p>
+<p>Scheduled tasks in the desktop app run only with the app open and the computer on. The second edition of my newsletter reached me a day late, after the reset, with the quota I wanted to use already gone. Lovely. And if you move the script the task calls, it stops working without telling you: it happened to me with one that gathered metrics and we noticed almost two weeks later. The date of the latest result is the first thing to look at.</p>
 <p>And another: if a task builds its summary by reading everything, it spends like a long session. What can be counted with a script (the week's commits, file sizes, statuses) goes to a script that hands the data over pre-chewed.</p>
 <p class="prompt-titulo">The prompt</p>
 

@@ -1,6 +1,6 @@
 # [Project name]: [what it is, in a few words]
 
-[Two or three lines: why it exists, who it's for, where it lives (folder, repo, Drive)]. The history is in `HISTORY.md` (not loaded).
+[Two or three lines: why it exists, who it's for, where it lives (folder, repo, Drive)]. **When starting, read `STATUS.md`. When closing, rewrite it in full with its structure (don't append).** The history is in `HISTORY.md` (not loaded).
 
 ## What's here
 - `[folder or file]`: [what it contains].
@@ -10,10 +10,4 @@
 - [Project-specific rules: format, style, sources, what not to touch].
 - [What needs my approval first: publishing, sending, deleting].
 
-## Status ([YYYY-MM-DD])
-- **Decided:** [current decisions].
-- **Done:** [the latest thing finished].
-- **Next:** [the next concrete action].
-- **Pending (ask first):** [what's waiting on a decision from me].
-
-<!-- Keep under 3 KB. When Status grows, the old stuff moves to HISTORY.md. -->
+<!-- Only rules that don't expire: 400 words at most. Whatever changes (versions, pending items, what's next) goes in STATUS.md. -->

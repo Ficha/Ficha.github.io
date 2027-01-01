@@ -50,7 +50,7 @@
     "url": "https://ficha.github.io/"
   },
   "datePublished": "2026-10-01",
-  "dateModified": "2026-10-15",
+  "dateModified": "2027-01-01",
   "image": "https://ficha.github.io/assets/img/og-cover.png",
   "mainEntityOfPage": "https://ficha.github.io/guias/claude/carpetas.html",
   "inLanguage": "es-AR"
@@ -88,7 +88,7 @@
   .guia-nivel-folio { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; margin: 10px 0 0; padding: 14px 18px; border: var(--border-w, 3px) solid var(--ink); box-shadow: var(--shadow-hard); }
   .prose .guia-nivel__txt { margin: 0; font: 700 .85rem/1.5 var(--font-mono); }
   .guia-nivel__txt b { display: block; font-size: 1rem; }
-  .guia-nivel__bar { display: flex; gap: 3px; margin: 6px 0; }
+  .guia-nivel__bar { display: flex; flex-wrap: wrap; gap: 3px; margin: 6px 0; }
   .guia-nivel__bar i { width: 12px; height: 12px; border: 2px solid var(--ink); }
   .guia-nivel__bar i.on { background: var(--accent); }
   .guia-cards .card.is-leida .tag::after { content: " ✓"; }
@@ -150,6 +150,7 @@
 <li>Los fechados, con la fecha primero: <code>2026-10-08-auditoria.md</code>, para que se ordenen solos.</li>
 </ul>
 <p>El número va también en el título del archivo de cada proyecto (<code># 202 · Diario</code>) y en el mapa del <a href="contexto-general.html">archivo general</a>. Ahora digo “el 404” y Claude sabe de qué hablo.</p>
+<p>En noviembre junté los proyectos que eran partes de otro y archivé los que no se movían. Quedaron 12 en el mapa. Los números de los que se fueron no los heredó nadie, así que una nota vieja que dice “el 102” todavía se entiende.</p>
 <h2>Por qué conviene hacerlo al principio</h2>
 <p>Renombrar después es caro. La migración me llevó una tarde entera, porque no alcanza con cambiar el nombre de la carpeta: también hay que actualizar las rutas en los archivos de contexto, las skills, las tareas programadas, los entornos de Python y las configuraciones. Y la memoria de Claude Code está atada a la ruta de la carpeta, así que hay que mudarla a mano.</p>
 <p>En la migración, además, se me escaparon tres errores: un script por lotes que siguió de largo después de fallar, unas rutas con barras invertidas que el shell convirtió en otra cosa y un generador que corrió de verdad cuando yo solo quería ver cómo se usaba. Los anoté, con su causa y su prevención, en el registro que cuento en <a href="calidad.html">Calidad sin burocracia</a>. La regla que quedó: los lotes que mueven o escriben archivos van de a uno, o con un control de error en cada paso.</p>
@@ -173,6 +174,7 @@
 <li>Dated ones, with the date first: <code>2026-10-08-auditoria.md</code>, so they sort themselves.</li>
 </ul>
 <p>The number also goes in the title of each project's file (<code># 202 · Diario</code>) and in the map in the <a href="contexto-general.html">general file</a>. Now I say “the 404” and Claude knows what I mean.</p>
+<p>In November I merged the projects that were parts of another one and archived the ones that weren't moving. There are 12 left on the map. Nobody inherited the numbers of the ones that left, so an old note that says “the 102” still makes sense.</p>
 <h2>Why it pays to do it at the start</h2>
 <p>Renaming later is expensive. The migration took me a whole afternoon, because changing the folder name isn't enough: you also have to update the paths in the context files, the skills, the scheduled tasks, the Python environments and the configs. And Claude Code's memory is tied to the folder's path, so you have to move it by hand.</p>
 <p>During the migration, three errors also slipped past me: a batch script that kept going after failing, some paths with backslashes that the shell turned into something else and a generator that actually ran when I only wanted to see how it was used. I wrote them down, with their cause and prevention, in the log I describe in <a href="calidad.html">Quality without bureaucracy</a>. The rule that stuck: batches that move or write files run one at a time, or with an error check at every step.</p>

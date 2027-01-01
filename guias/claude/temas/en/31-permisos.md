@@ -1,7 +1,6 @@
 ---
 slug: permisos
 nivel: 5
-nuevo: si
 titulo: Permissions that don't open the door
 bajada: What I let Claude do without asking, and why a convenient wildcard can be a hole.
 ---

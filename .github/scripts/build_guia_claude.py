@@ -71,7 +71,7 @@ STYLE = """<style>
   .guia-nivel-folio { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; margin: 10px 0 0; padding: 14px 18px; border: var(--border-w, 3px) solid var(--ink); box-shadow: var(--shadow-hard); }
   .prose .guia-nivel__txt { margin: 0; font: 700 .85rem/1.5 var(--font-mono); }
   .guia-nivel__txt b { display: block; font-size: 1rem; }
-  .guia-nivel__bar { display: flex; gap: 3px; margin: 6px 0; }
+  .guia-nivel__bar { display: flex; flex-wrap: wrap; gap: 3px; margin: 6px 0; }
   .guia-nivel__bar i { width: 12px; height: 12px; border: 2px solid var(--ink); }
   .guia-nivel__bar i.on { background: var(--accent); }
   .guia-cards .card.is-leida .tag::after { content: " ✓"; }
@@ -188,7 +188,7 @@ for i, (m, md, _) in enumerate(temas):
            f'    <h1 style="font-size:clamp(1.8rem,6vw,2.6rem);">{es_en(m["titulo"], t_en)}</h1>\n'
            f'    <p class="section__lead">{es_en(m["bajada"], b_en)}</p>')
     pie = quien
-    print(m["slug"], pagina(f'{m["slug"]}.html', m["titulo"], m["bajada"], cab, body, body_en, pie))
+    print(m["slug"], pagina(f'{m["slug"]}.html', m["titulo"], m["bajada"], cab, body, body_en, pie, m.get("actualizado", "2026-10-15")))
 
 # --- Portada con tarjetas ---
 def tarjetas(l):
@@ -233,7 +233,7 @@ empezar = (f'\n    <p class="guia-empezar"><a class="btn btn--accent" href="{PRI
            + es_en("Ir a la primera entrega", "Go to the first card") + '</a></p>')
 # Folio va en la cabecera, fuera de los bloques de idioma: uno solo para los dos.
 cab = cabecera_i18n(miga(ESCRITOS, es_en("Guía de Claude", "Claude guide"), extra=f' <span class="miga__2">· <a href="{PRIMERA}.html" data-i18n="crumb.first">Ir a la primera entrega</a></span>'), indice_meta["titulo"], indice_meta["bajada"]) + empezar + folio
-print("index", pagina("index.html", indice_meta["titulo"], indice_meta["bajada"], cab, body_hub, body_hub_en, quien))
+print("index", pagina("index.html", indice_meta["titulo"], indice_meta["bajada"], cab, body_hub, body_hub_en, quien, indice_meta.get("actualizado", "2026-10-15")))
 
 # --- v1: la primera versión se retiró; la página redirige al índice de la guía ---
 INDICE_URL = "https://ficha.github.io/guias/claude/"

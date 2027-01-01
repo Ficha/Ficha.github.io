@@ -147,21 +147,25 @@ Mejor aún: una vez por semana, un script (o una tarea programada) que sume el g
 Se carga en **todas** las sesiones, en cualquier carpeta. Dice quién sos, cómo querés que te responda, tus reglas de economía de tokens y el mapa de tus proyectos. **Menos de 3 KB.** Plantilla en la sección 8.
 
 ### Un archivo por proyecto (`CLAUDE.md` dentro de cada carpeta)
-Dice qué es el proyecto, cómo se trabaja ahí, sus reglas propias y una sección **Estado** con fecha:
-- **Decidido:** las decisiones vigentes.
+Dice qué es el proyecto, cómo se trabaja ahí y sus reglas propias. Solo reglas que no vencen, 400 palabras como máximo.
+
+Al lado va un `ESTADO.md` con fecha, que se lee al empezar y se reescribe entero al cerrar:
+- **Meta**, y cómo se sabe que está cumplida.
+- **Próximo paso:** uno solo.
+- **Decidido:** las decisiones vigentes, con lo que se descartó y por qué.
 - **Hecho:** lo último que se terminó.
-- **Sigue:** la próxima acción concreta.
-- **Pendiente:** lo que espera una decisión tuya.
+- **Preguntame antes:** lo que no se hace sin tu OK.
+- **Abierto:** lo que falta decidir.
 
 ### El traspaso: el hábito que más rinde
-Al cerrar una sesión en la que avanzaste, pedile a Claude que actualice el Estado. La próxima sesión arranca donde quedó esta y no de cero. Sin Estado, Claude tiene que reconstruir todo leyendo archivo por archivo, y eso se paga.
+Al cerrar una sesión en la que avanzaste, pedile a Claude que reescriba el `ESTADO.md`. La próxima sesión arranca donde quedó esta y no de cero. Sin Estado, Claude tiene que reconstruir todo leyendo archivo por archivo, y eso se paga.
 
 Dos cuidados:
 - **Los Estados envejecen.** Si dice “pendiente” algo que ya hiciste, Claude te va a recomendar hacerlo de nuevo. Mantenelos al día.
 - **El Estado dice lo que creés, no lo que es.** Lo que se puede verificar (que un archivo exista, que algo esté sincronizado), se verifica.
 
 ### Lo viejo, a otro archivo
-Cuando el Estado crece, lo que ya no está vivo pasa a un `HISTORIAL.md` al lado, que no se carga. Así el `CLAUDE.md` del proyecto sigue por debajo de 3 KB.
+El estado anterior pasa a un `HISTORIAL.md` al lado, tal cual estaba. No se carga: se abre cuando hace falta.
 
 ### Versiones (`CHANGELOG.md`)
 Un registro mínimo en cada proyecto: `## v1 · 2026-10-08` y debajo una a tres líneas sobre qué cambió, en lenguaje sencillo. La versión sube cuando algo **se entrega o se publica**, no por cada edición. Sirve para saber qué está listo.
@@ -209,7 +213,7 @@ Quiero [idea o decisión]. Antes de proponer nada, entrevistame en rondas numera
 
 **Cerrar una sesión (traspaso)**
 ```text
-Cerramos acá. Actualizá la sección Estado del CLAUDE.md de este proyecto con la fecha de hoy: qué decidimos, qué se hizo y qué sigue, en cinco líneas como máximo. Lo que ya no está vivo pasalo a HISTORIAL.md. Si algo se entregó o se publicó, sumá una versión al CHANGELOG.md. Mostrame el diff antes de guardar.
+Cerramos acá. Reescribí entero el ESTADO.md de este proyecto con la fecha de hoy y su estructura (meta, próximo paso, decidido, hecho, preguntame antes, abierto). Pasá el anterior a HISTORIAL.md tal cual estaba. Si algo se entregó o se publicó, sumá una versión al CHANGELOG.md. Mostrame el diff antes de guardar.
 ```
 
 **Destilar un documento**
@@ -362,11 +366,11 @@ Principio: el contexto es una mesa de trabajo, no un archivo. Sobre la mesa, sol
 
 **Sesiones**
 - Un tema por sesión, abierta en la carpeta del proyecto (no en la carpeta madre), salvo que sea transversal.
-- **Tope de sesión: ~80 mensajes o ~150 k de contexto.** Al llegar, cerrá con traspaso (Estado del `CLAUDE.md`) y proponé sesión nueva; no sigas de largo.
+- **Tope de sesión: ~80 mensajes o ~150 k de contexto.** Al llegar, cerrá con traspaso (`ESTADO.md`) y proponé sesión nueva; no sigas de largo.
 - Un proyecto grande por día. Si pido arrancar varios a la vez, recordame repartirlos.
 - Proyectos largos: `HOJA-DE-RUTA.md` en bloques de ~30 min, con un solo próximo paso arriba, barra de avance, "Dónde quedé" y "terminado cuando…".
 - Ante un entregable grande con brief ambiguo: primero las 3–5 preguntas que más cambiarían el resultado.
-- Traspaso al cerrar sesiones con avances: actualizá **Estado** del `CLAUDE.md` del proyecto (fecha absoluta, decisiones, qué se hizo, qué sigue). Mantené los `CLAUDE.md` cortos: se cargan siempre.
+- Traspaso al cerrar sesiones con avances: reescribí entero el `ESTADO.md` del proyecto (fecha absoluta, meta, próximo paso, decidido, hecho, preguntame antes, abierto). Mantené los `CLAUDE.md` cortos: se cargan siempre.
 - Procesos repetidos → skills, no instrucciones largas en `CLAUDE.md`. No instales skills de terceros ni corras sus instaladores sin mostrarme antes qué hacen.
 - Proyecto nuevo: antes de construir, preguntame cuánta plata o cuántas horas me ahorra esta semana.
 - Tareas programadas: producen borradores; nunca envían ni publican nada irreversible.
@@ -392,7 +396,7 @@ Principio: el contexto es una mesa de trabajo, no un archivo. Sobre la mesa, sol
 ```markdown
 # [NNN] · [Nombre del proyecto]
 
-[Dos o tres líneas: para qué existe, para quién, dónde vive]. Lo histórico está en `HISTORIAL.md` (no se carga).
+[Dos o tres líneas: para qué existe, para quién, dónde vive]. Al empezar, leé `ESTADO.md`; al cerrar, reescribilo entero. Lo histórico está en `HISTORIAL.md` (no se carga).
 
 ## Qué hay
 - `[carpeta o archivo]`: [qué contiene].
@@ -402,13 +406,34 @@ Principio: el contexto es una mesa de trabajo, no un archivo. Sobre la mesa, sol
 - [Reglas propias: formato, estilo, fuentes, qué no tocar].
 - [Qué requiere mi aprobación antes].
 
-## Estado ([DD/MM/AAAA])
-- **Decidido:** [decisiones vigentes].
-- **Hecho:** [lo último que se terminó].
-- **Sigue:** [la próxima acción concreta].
-- **Pendiente (preguntar antes):** [lo que espera una decisión mía].
+<!-- Solo reglas que no vencen: 400 palabras como máximo. Lo que cambia (versiones, pendientes, qué sigue) va en ESTADO.md. -->
+```
 
-<!-- Menos de 3 KB. Cuando el Estado crece, lo viejo pasa a HISTORIAL.md. -->
+Y al lado, `ESTADO.md`:
+
+```markdown
+# Estado · [Nombre del proyecto]
+
+Reescrito el [AAAA-MM-DD]. Quien cierre una sesión lo reescribe entero con esta estructura; el anterior pasa a `HISTORIAL.md` tal cual estaba.
+
+## Meta
+[Una oración, con fecha si la tiene].
+**Hecho cuando:** [algo que se pueda comprobar mirando].
+
+## Próximo paso
+[Uno solo, concreto; mejor si no necesita de mí].
+
+## Decidido
+- [Decisión] ([fecha]): [por qué]. Descartado: [qué y por qué].
+
+## Hecho
+- [Lo último que se terminó, con la ruta o el link].
+
+## Preguntame antes
+- [Lo que necesita mi OK: publicar, mandar, borrar, gastar, textos firmados por mí].
+
+## Abierto
+- [Solo lo que no está decidido. Lo que no pudiste comprobar va con «(verificar)»].
 ```
 
 ### 8.3. Referencia ampliada: `economia-tokens.md`
@@ -484,7 +509,7 @@ Leé una sola vez el archivo _guia-claude.md de esta carpeta: es una guía para 
 3. Al terminar, proponé en este orden, de a uno, mostrándome cada archivo o diff antes de guardarlo:
    a. Mi ~/.claude/CLAUDE.md general (menos de 3 KB), integrando lo que ya tenía en vez de reemplazarlo.
    b. economia-tokens.md, CRITERIOS.md y NO-CONFORMIDADES.md, en la carpeta que elija.
-   c. El CLAUDE.md de cada proyecto, con su sección Estado.
+   c. El CLAUDE.md de cada proyecto, con su ESTADO.md al lado.
    d. Si quiero cambiar nombres de carpetas: un plan de migración de a una carpeta por vez, con todo lo que nombra esas rutas (archivos, skills, tareas, configuraciones, memoria). No muevas ni renombres nada sin mi aprobación de cada paso.
    e. La primera skill que valdría la pena armar (propia, no de catálogos) y, si quiero, la primera tarea programada (solo borradores).
    f. Si quiero medir el gasto: un script semanal que llene `_gasto-tokens.csv`. Si quiero avisos (contexto, turnos, Opus en tareas mecánicas): propuestas de hooks para elegir, probadas en una sesión real.
@@ -591,7 +616,7 @@ Claude te lo va a ir haciendo de a tres preguntas. Si preferís, podés leerlo a
 1. Mirar tu plan y el día de reinicio en *Settings > Usage*.
 2. Escribir el archivo general, corto (menos de 3 KB).
 3. Ponerle número y nombre fijo a cada carpeta (o decidir no hacerlo, a conciencia).
-4. Un `CLAUDE.md` por proyecto con su Estado, y un `HISTORIAL.md` aparte.
+4. Un `CLAUDE.md` por proyecto con sus reglas, un `ESTADO.md` que se reescribe y un `HISTORIAL.md` aparte.
 5. Cerrar cada sesión con un traspaso.
 6. Sonnet por defecto; Opus para pensar; esfuerzo bajo para lo mecánico.
 7. Convertir los PDF en texto en tu compu.

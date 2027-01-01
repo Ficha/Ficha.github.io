@@ -15,7 +15,7 @@ And if you'd rather have Claude set all this up by asking you questions, skip th
 
 **3. Give every folder a number and a fixed name.** `202-escritura-diario`, not `diario`, `Diario nuevo` or `app (2)`. Renaming later means changing paths everywhere, and Claude's memory is tied to the path. → [Numbering things](carpetas.html)
 
-**4. One file per project with a Status section, and a separate history.** The live stuff on top, dated; the old stuff in a `HISTORY.md` that doesn't get loaded. If I'd done it from the start, I wouldn't have had to trim files of almost 9 KB. → [One file per project](proyectos.html)
+**4. Three files per project: the rules, the status and the history.** The rules, in a short `CLAUDE.md` that hardly changes; what's live, in a `STATUS.md` that gets rewritten at every close; the old stuff, in a `HISTORY.md` that isn't loaded. If I'd done it from the start, I wouldn't have had to trim 51 KB files. → [One file per project](proyectos.html) and [The Status that doesn't bloat](estado-liviano.html)
 
 **5. Close every session with a handoff.** Before I leave, I ask it to write down what we decided, what we did and what's next. It's the habit that saved me the most. → [One file per project](proyectos.html)
 
@@ -38,5 +38,5 @@ And if you'd rather have Claude set all this up by asking you questions, skip th
 And one as a bonus, which isn't about Claude: syncing is not a backup. If you delete something on one computer, it gets deleted on the other. → [Claude on several computers](equipos.html)
 
 ```text
-I want to set up Claude properly from the start. Before doing anything, interview me briefly (three questions at a time, 12 at most): what I do for a living, what projects I have, what plan I'm on and when my weekly limit resets, what tasks I repeat and what you should never do without asking me. With that, propose in order: the general context file (under 3 KB), numbered names for my folders, one file per project with its Status, and the first skill worth building. Show me each thing before saving it.
+I want to set up Claude properly from the start. Before doing anything, interview me briefly (three questions at a time, 12 at most): what I do for a living, what projects I have, what plan I'm on and when my weekly limit resets, what tasks I repeat and what you should never do without asking me. With that, propose in order: the general context file (under 3 KB), numbered names for my folders, one rules file per project with its STATUS.md next to it, and the first skill worth building. Show me each thing before saving it.
 ```

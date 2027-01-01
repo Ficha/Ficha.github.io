@@ -50,7 +50,7 @@
     "url": "https://ficha.github.io/"
   },
   "datePublished": "2026-10-01",
-  "dateModified": "2026-10-15",
+  "dateModified": "2027-01-01",
   "image": "https://ficha.github.io/assets/img/og-cover.png",
   "mainEntityOfPage": "https://ficha.github.io/guias/claude/skills.html",
   "inLanguage": "es-AR"
@@ -88,7 +88,7 @@
   .guia-nivel-folio { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; margin: 10px 0 0; padding: 14px 18px; border: var(--border-w, 3px) solid var(--ink); box-shadow: var(--shadow-hard); }
   .prose .guia-nivel__txt { margin: 0; font: 700 .85rem/1.5 var(--font-mono); }
   .guia-nivel__txt b { display: block; font-size: 1rem; }
-  .guia-nivel__bar { display: flex; gap: 3px; margin: 6px 0; }
+  .guia-nivel__bar { display: flex; flex-wrap: wrap; gap: 3px; margin: 6px 0; }
   .guia-nivel__bar i { width: 12px; height: 12px; border: 2px solid var(--ink); }
   .guia-nivel__bar i.on { background: var(--accent); }
   .guia-cards .card.is-leida .tag::after { content: " ✓"; }
@@ -145,10 +145,14 @@
 <h2>Las que uso</h2>
 <ul>
 <li><strong>Corregir texto.</strong> Corrección ortotipográfica y de estilo de mis textos, con mi hoja de estilo y el <a href="briefs.html">manual de voz</a>. Devuelve los cambios como “original → corregido” y nunca reescribe en una voz que no es la mía.</li>
-<li><strong>Preparar un parcial.</strong> A partir de la carpeta con la bibliografía de una materia, ordena y renombra los archivos, hace el OCR en mi compu (sin gastar cuota), arma apuntes por eje con <a href="modelos.html">subagentes en esfuerzo bajo</a>, un plan de estudio, un simulacro y un cuadernillo para imprimir. La armé con la primera materia y ya la usé en tres.</li>
-<li><strong>Las de mi app de escritura</strong>: fichar textos nuevos, seguir concursos y armar presentaciones. Viven dentro del proyecto de la app, porque solo sirven ahí.</li>
-<li><strong>Las de las <a href="tareas.html">tareas programadas</a></strong>: cada tarea es, en el fondo, una skill que corre a una hora fija.</li>
+<li><strong>Preparar un parcial.</strong> A partir de la carpeta con la bibliografía de una materia, ordena y renombra los archivos, hace el OCR en mi compu (sin gastar cuota), arma apuntes por eje con <a href="modelos.html">subagentes en esfuerzo bajo</a>, un plan de estudio, un simulacro y un cuadernillo para imprimir.</li>
+<li><strong>Diario.</strong> Ficha textos nuevos, sigue concursos y arma presentaciones. Eran tres skills y las junté en una.</li>
+<li><strong>Decisiones.</strong> Arma <a href="decisiones.html">la página semanal</a> con lo que espera una respuesta mía.</li>
+<li><strong>Pasar y recibir.</strong> Dos skills cortitas para <a href="pasar-la-posta.html">llevar un trabajo de una sesión a otra</a>.</li>
+<li><strong>Gemini.</strong> Le <a href="otra-ia.html">presta trabajo a otra IA</a> cuando conviene.</li>
+<li><strong>Biblioteca local.</strong> Busca en mis propios libros, sin salir de mi computadora. A Claude le llega solo el fragmento que responde la pregunta, con la cita.</li>
 </ul>
+<p>Viven todas en un repositorio, junto con el <a href="contexto-general.html">archivo general</a>. Si cambio de computadora, se instalan de ahí. Cada cambio queda con fecha.</p>
 <h2>Cómo armo una</h2>
 <ol>
 <li>Escribo qué hace, cuándo se usa y qué criterios sigue. La descripción importa: es lo que Claude lee para decidir si la carga.</li>
@@ -175,10 +179,14 @@
 <h2>The ones I use</h2>
 <ul>
 <li><strong>Proofread a text.</strong> Typographic and style correction of my texts, with my style sheet and the <a href="briefs.html">voice manual</a>. It returns the changes as “original → corrected” and never rewrites in a voice that isn't mine.</li>
-<li><strong>Prepare an exam.</strong> From the folder with a course's readings, it organizes and renames the files, does the OCR on my computer (without spending quota), builds notes by topic with <a href="modelos.html">subagents at low effort</a>, a study plan, a mock exam and a printable booklet. I built it with the first course and I've already used it on three.</li>
-<li><strong>The ones in my writing app</strong>: logging new texts, tracking contests and building presentations. They live inside the app's project, because they're only useful there.</li>
-<li><strong>The ones behind the <a href="tareas.html">scheduled tasks</a></strong>: at heart, each task is a skill that runs at a fixed time.</li>
+<li><strong>Prepare an exam.</strong> From the folder with a course's readings, it organizes and renames the files, does the OCR on my computer (without spending quota), builds notes by topic with <a href="modelos.html">subagents at low effort</a>, a study plan, a mock exam and a printable booklet.</li>
+<li><strong>Writing log.</strong> It logs new texts, tracks contests and builds submissions. It used to be three skills and I merged them into one.</li>
+<li><strong>Decisions.</strong> It builds <a href="decisiones.html">the weekly page</a> with whatever is waiting for an answer from me.</li>
+<li><strong>Pass and receive.</strong> Two tiny skills to <a href="pasar-la-posta.html">take a job from one session to another</a>.</li>
+<li><strong>Gemini.</strong> It <a href="otra-ia.html">lends work to another AI</a> when that makes sense.</li>
+<li><strong>Local library.</strong> It searches my own books, on my computer, and only the passage that answers the question reaches Claude, with its citation.</li>
 </ul>
+<p>They all live in a repository, along with the <a href="contexto-general.html">general file</a>. If I switch computers they get installed from there, and every change is dated.</p>
 <h2>How I build one</h2>
 <ol>
 <li>I write what it does, when it's used and what criteria it follows. The description matters: it's what Claude reads to decide whether to load it.</li>

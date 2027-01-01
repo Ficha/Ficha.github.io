@@ -5,7 +5,7 @@ titulo: The continuous improvement newsletter
 bajada: A weekly email that tells me what to improve with the quota I have left over.
 ---
 
-I've been writing a newsletter for five years, so it was only a matter of time before I built one for myself (by me, for me, about me: the ideal format). Every week, a [scheduled task](tareas.html) gathers what happened in my projects, crosses it with AI news and sends me an email that takes five minutes to read.
+I've been writing a newsletter for over six years, so it was only a matter of time before I built one for myself (by me, for me, about me: the ideal format). Every week, a [scheduled task](tareas.html) gathers what happened in my projects, crosses it with AI news and sends me an email that takes five minutes to read.
 
 ## What it brings
 
@@ -31,6 +31,14 @@ So that it doesn't spend more than it has to, a script gathers the data: each pr
 ## What I learned building it
 
 Statuses get old and the newsletter was recommending things already done; now it cross-checks each Status against the repositories' history. A project without a written status is expensive. And Claude Code's memory lives in one folder per project, but the task was looking at the root one, which was empty, and calmly concluded there was nothing to remember.
+
+## Why I switched it off
+
+Eight editions came out. The last one is from November 16 and ten days later I archived it. It asked me twice which proposals to drop and I answered neither time. Seven had been carried over, the oldest for seven weeks.
+
+The newsletter did its job well, which was finding me things to do. I needed the opposite. In its place there's now [a decisions page](decisiones.html), which proposes nothing new and only gathers what's already waiting for me.
+
+Do I still recommend it? If you're just starting, yes: with the first editions I brought Opus down from 78 to 15% of the spend. Give it an expiry date. When the proposals start repeating, it has told you what it had to tell you.
 
 ```text
 Create a scheduled task that runs [the day before my weekly reset] at eight, with the weekly-newsletter.md template I'm attaching. Adapt the paths and sources to my projects. Have it keep an _aprendizajes.md log with what it proposes each week and the status of the previous ones. The task reads, builds the edition and saves it (or leaves it as a draft in my email); it doesn't write to anyone else, doesn't publish and doesn't carry out its own proposals. Before activating it, run a test edition and show it to me.

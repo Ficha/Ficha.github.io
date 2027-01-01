@@ -1,7 +1,6 @@
 ---
 slug: signos-ia
 nivel: 6
-nuevo: si
 titulo: Signos de IA
 bajada: Los tics con los que Claude escribe y diseña, cómo encontrarlos y por qué la reescritura la tenés que hacer vos.
 ---
