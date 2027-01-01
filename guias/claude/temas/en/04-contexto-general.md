@@ -30,6 +30,12 @@ One detail I learned late: pointers get old. Mine sent it to read a voice brief 
 
 If you have a project you don't want crossed with anything (health, finances, whatever), say so in the map: it shouldn't be cited, mixed with other projects or used unless you ask.
 
+## The December pruning
+
+Mine is now 433 words, 2.8 KB, and it's different from the one I described above. Four things are left: who I am, ten one-line rules, the notice about [the fronts](frentes.html) and the project map. The saving rules, the plan and the change log format are gone.
+
+There was one criterion: only rules that don't expire go in here. Anything with a date (which version an app is on, what's pending) ends up being false without anyone noticing. Another of my files said the app was on version 189 when it was already on 209. Claude read it at the start of every session and believed it, quite rightly.
+
 ```text
 I want to build my general context file so every conversation starts out knowing who I am. Before writing anything, interview me briefly (three questions at a time, 12 in total at most): what I do for a living, what projects I'm on, how I want you to answer me, what Claude plan I have and what day my weekly limit resets. Then write the file using the CLAUDE-general.md template I'm attaching. It has to weigh under 3 KB: if something isn't used in almost every session, it doesn't go in.
 ```

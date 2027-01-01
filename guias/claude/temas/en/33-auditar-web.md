@@ -1,7 +1,6 @@
 ---
 slug: auditar-web
 nivel: 6
-nuevo: si
 titulo: Auditing a website
 bajada: Measure before touching, Search Console, the SEO you can't see and a check that runs before publishing.
 ---
@@ -32,6 +31,10 @@ What mattered most on my friend's site wasn't technical: there was no way to fol
 ## The check before publishing
 
 On my site, nothing gets merged without passing a script, `verificar_seo.py`, with zero failures. It checks point 3 on the pages that changed. It uses no AI: every new page goes through the same checks, whether I remember or not. Accessibility (44 px buttons, contrast) is in [Accessible from the start](accesibilidad.html).
+
+## What a tool flags isn't always a problem
+
+Any automatic auditor returns a long list. Before fixing, have each point checked against the code. On my sites, one review flagged 149 things and 86 were false alarms. The story is in [The link tray](bandeja-links.html).
 
 ```text
 Audit the site in this folder. First I'll paste the PageSpeed Insights mobile report: sort the problems by impact and tell me which file each one changes. Then check every page: title, description, canonical, og:* with a 1200×630 image and alt text, twitter:card, JSON-LD, presence in the sitemap with a date, RSS feed and llms.txt. Also check whether there's a way to subscribe. Build a script with no AI that fails if a page is missing anything on that list. Show me the plan before changing anything.

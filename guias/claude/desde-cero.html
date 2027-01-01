@@ -50,7 +50,7 @@
     "url": "https://ficha.github.io/"
   },
   "datePublished": "2026-10-01",
-  "dateModified": "2026-10-15",
+  "dateModified": "2027-01-01",
   "image": "https://ficha.github.io/assets/img/og-cover.png",
   "mainEntityOfPage": "https://ficha.github.io/guias/claude/desde-cero.html",
   "inLanguage": "es-AR"
@@ -88,7 +88,7 @@
   .guia-nivel-folio { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; margin: 10px 0 0; padding: 14px 18px; border: var(--border-w, 3px) solid var(--ink); box-shadow: var(--shadow-hard); }
   .prose .guia-nivel__txt { margin: 0; font: 700 .85rem/1.5 var(--font-mono); }
   .guia-nivel__txt b { display: block; font-size: 1rem; }
-  .guia-nivel__bar { display: flex; gap: 3px; margin: 6px 0; }
+  .guia-nivel__bar { display: flex; flex-wrap: wrap; gap: 3px; margin: 6px 0; }
   .guia-nivel__bar i { width: 12px; height: 12px; border: 2px solid var(--ink); }
   .guia-nivel__bar i.on { background: var(--accent); }
   .guia-cards .card.is-leida .tag::after { content: " ✓"; }
@@ -145,7 +145,7 @@
 <p><strong>1. Mirar cuánta cuota tengo y cuándo se reinicia.</strong> Está en <em>Settings &gt; Usage</em>. Todo lo demás se organiza alrededor de ese día y esa hora. → <a href="como-se-gasta.html">Cómo se gasta la cuota</a></p>
 <p><strong>2. Escribir el archivo que dice quién soy, corto.</strong> Quién soy, cómo quiero que me responda y qué proyectos tengo, en menos de 3 KB. Se carga en cada conversación, así que cada línea de más se paga siempre. → <a href="contexto-general.html">El archivo que dice quién sos</a></p>
 <p><strong>3. Ponerle número y nombre fijo a cada carpeta.</strong> <code>202-escritura-diario</code>, no <code>diario</code>, <code>Diario nuevo</code> ni <code>app (2)</code>. Renombrar después obliga a cambiar rutas en todos lados, y la memoria de Claude está atada a la ruta. → <a href="carpetas.html">Ponerle número a las cosas</a></p>
-<p><strong>4. Un archivo por proyecto con una sección Estado, y un historial aparte.</strong> Lo vivo arriba, con fecha; lo viejo, en un <code>HISTORIAL.md</code> que no se carga. Si lo hubiera hecho de entrada, no tendría que haber recortado archivos de casi 9 KB. → <a href="proyectos.html">Un archivo por proyecto</a></p>
+<p><strong>4. Tres archivos por proyecto: las reglas, el estado y el historial.</strong> Las reglas, en un <code>CLAUDE.md</code> corto que casi no cambia; lo vivo, en un <code>ESTADO.md</code> que se reescribe en cada cierre; lo viejo, en un <code>HISTORIAL.md</code> que no se carga. Si lo hubiera hecho de entrada, no tendría que haber recortado archivos de 51 KB. → <a href="proyectos.html">Un archivo por proyecto</a> y <a href="estado-liviano.html">El Estado que no engorda</a></p>
 <p><strong>5. Cerrar cada sesión con un traspaso.</strong> Antes de irme, le pido que anote qué decidimos, qué hicimos y qué sigue. Es el hábito que más me ahorró. → <a href="proyectos.html">Un archivo por proyecto</a></p>
 <p><strong>6. Sonnet por defecto.</strong> Opus para pensar, Sonnet para hacer, y los lotes con esfuerzo bajo. Cuando Opus termina el plan, cambio de modelo: si no, se queda ejecutando y cobra como si pensara. → <a href="modelos.html">Qué modelo y cuánto esfuerzo</a></p>
 <p><strong>7. Convertir los PDF en texto en mi compu.</strong> Un script con OCR la primera vez que tuve que estudiar de escaneos me habría ahorrado semanas de cuota. → <a href="habitos.html">Hábitos de todos los días</a></p>
@@ -158,7 +158,7 @@
 <p>Y una de yapa, que no es de Claude: sincronizar no es hacer backup. Si borrás algo en una computadora, se borra en la otra. → <a href="equipos.html">Claude en varias computadoras</a></p>
 <p class="prompt-titulo">El prompt</p>
 
-<pre class="prompt"><button type="button" class="prompt__copy" data-copiado="¡Copiado!">Copiar</button><code>Quiero configurar Claude bien desde el comienzo. Antes de hacer nada, haceme una entrevista corta (de a tres preguntas, máximo 12): a qué me dedico, qué proyectos tengo, qué plan uso y cuándo se me reinicia el límite semanal, qué tareas repito y qué no querés hacer nunca sin preguntarme. Con eso, proponeme en orden: el archivo de contexto general (menos de 3 KB), los nombres numerados de mis carpetas, un archivo por proyecto con su Estado y la primera skill que valdría la pena armar. Mostrame cada cosa antes de guardarla.
+<pre class="prompt"><button type="button" class="prompt__copy" data-copiado="¡Copiado!">Copiar</button><code>Quiero configurar Claude bien desde el comienzo. Antes de hacer nada, haceme una entrevista corta (de a tres preguntas, máximo 12): a qué me dedico, qué proyectos tengo, qué plan uso y cuándo se me reinicia el límite semanal, qué tareas repito y qué no querés hacer nunca sin preguntarme. Con eso, proponeme en orden: el archivo de contexto general (menos de 3 KB), los nombres numerados de mis carpetas, un archivo de reglas por proyecto con su ESTADO.md al lado y la primera skill que valdría la pena armar. Mostrame cada cosa antes de guardarla.
 </code></pre>
 <nav class="guia-pasos" aria-label="Todas las tarjetas" data-tema-fin="desde-cero"><a class="sig-card" href="como-se-gasta.html"><small>Siguiente tarjeta</small><b>Cómo se gasta la cuota</b></a><p class="sig-idx"><a href="./">Índice de la guía</a> · <a href="como-se-gasta.html">Ir a la primera entrega</a></p></nav>
       </div>
@@ -171,7 +171,7 @@
 <p><strong>1. Check how much quota I have and when it resets.</strong> It's under <em>Settings &gt; Usage</em>. Everything else is organized around that day and that hour. → <a href="como-se-gasta.html">How the quota gets spent</a></p>
 <p><strong>2. Write the file that says who I am, and keep it short.</strong> Who I am, how I want it to answer me and what projects I have, in under 3 KB. It loads in every conversation, so every extra line is paid for every time. → <a href="contexto-general.html">The file that says who you are</a></p>
 <p><strong>3. Give every folder a number and a fixed name.</strong> <code>202-escritura-diario</code>, not <code>diario</code>, <code>Diario nuevo</code> or <code>app (2)</code>. Renaming later means changing paths everywhere, and Claude's memory is tied to the path. → <a href="carpetas.html">Numbering things</a></p>
-<p><strong>4. One file per project with a Status section, and a separate history.</strong> The live stuff on top, dated; the old stuff in a <code>HISTORY.md</code> that doesn't get loaded. If I'd done it from the start, I wouldn't have had to trim files of almost 9 KB. → <a href="proyectos.html">One file per project</a></p>
+<p><strong>4. Three files per project: the rules, the status and the history.</strong> The rules, in a short <code>CLAUDE.md</code> that hardly changes; what's live, in a <code>STATUS.md</code> that gets rewritten at every close; the old stuff, in a <code>HISTORY.md</code> that isn't loaded. If I'd done it from the start, I wouldn't have had to trim 51 KB files. → <a href="proyectos.html">One file per project</a> and <a href="estado-liviano.html">The Status that doesn't bloat</a></p>
 <p><strong>5. Close every session with a handoff.</strong> Before I leave, I ask it to write down what we decided, what we did and what's next. It's the habit that saved me the most. → <a href="proyectos.html">One file per project</a></p>
 <p><strong>6. Sonnet by default.</strong> Opus to think, Sonnet to do, and batches at low effort. When Opus finishes the plan, I switch models: otherwise it stays on to execute and charges as if it were thinking. → <a href="modelos.html">Which model and how much effort</a></p>
 <p><strong>7. Turn PDFs into text on my own computer.</strong> A script with OCR the first time I had to study from scans would have saved me weeks of quota. → <a href="habitos.html">Everyday habits</a></p>
@@ -184,7 +184,7 @@
 <p>And one as a bonus, which isn't about Claude: syncing is not a backup. If you delete something on one computer, it gets deleted on the other. → <a href="equipos.html">Claude on several computers</a></p>
 <p class="prompt-titulo">The prompt</p>
 
-<pre class="prompt"><button type="button" class="prompt__copy" data-copiado="Copied!">Copy</button><code>I want to set up Claude properly from the start. Before doing anything, interview me briefly (three questions at a time, 12 at most): what I do for a living, what projects I have, what plan I'm on and when my weekly limit resets, what tasks I repeat and what you should never do without asking me. With that, propose in order: the general context file (under 3 KB), numbered names for my folders, one file per project with its Status, and the first skill worth building. Show me each thing before saving it.
+<pre class="prompt"><button type="button" class="prompt__copy" data-copiado="Copied!">Copy</button><code>I want to set up Claude properly from the start. Before doing anything, interview me briefly (three questions at a time, 12 at most): what I do for a living, what projects I have, what plan I'm on and when my weekly limit resets, what tasks I repeat and what you should never do without asking me. With that, propose in order: the general context file (under 3 KB), numbered names for my folders, one rules file per project with its STATUS.md next to it, and the first skill worth building. Show me each thing before saving it.
 </code></pre>
 <nav class="guia-pasos" aria-label="All cards" data-tema-fin="desde-cero"><a class="sig-card" href="como-se-gasta.html"><small>Next card</small><b>How the quota gets spent</b></a><p class="sig-idx"><a href="./">Guide index</a> · <a href="como-se-gasta.html">Go to the first card</a></p></nav>
       </div>

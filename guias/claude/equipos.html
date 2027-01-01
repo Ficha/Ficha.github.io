@@ -15,13 +15,13 @@
 <script src="../../assets/js/tema-inicial.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Claude en varias computadoras | Fidel Chaves</title>
-<meta name="description" content="La notebook para trabajar, una PC en casa y el celular para dar órdenes.">
+<meta name="description" content="La notebook, la PC de casa y el celular, primero con carpetas sincronizadas y después con algo más simple.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://ficha.github.io/guias/claude/equipos.html">
 
 <meta property="og:type" content="article">
 <meta property="og:title" content="Claude en varias computadoras | Fidel Chaves">
-<meta property="og:description" content="La notebook para trabajar, una PC en casa y el celular para dar órdenes.">
+<meta property="og:description" content="La notebook, la PC de casa y el celular, primero con carpetas sincronizadas y después con algo más simple.">
 <meta property="og:url" content="https://ficha.github.io/guias/claude/equipos.html">
 <meta property="og:image" content="https://ficha.github.io/assets/img/og-cover.png">
 <meta property="og:image:alt" content="Fidel Chaves | Redactor científico y editor">
@@ -50,7 +50,7 @@
     "url": "https://ficha.github.io/"
   },
   "datePublished": "2026-10-01",
-  "dateModified": "2026-10-15",
+  "dateModified": "2027-01-01",
   "image": "https://ficha.github.io/assets/img/og-cover.png",
   "mainEntityOfPage": "https://ficha.github.io/guias/claude/equipos.html",
   "inLanguage": "es-AR"
@@ -88,7 +88,7 @@
   .guia-nivel-folio { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; margin: 10px 0 0; padding: 14px 18px; border: var(--border-w, 3px) solid var(--ink); box-shadow: var(--shadow-hard); }
   .prose .guia-nivel__txt { margin: 0; font: 700 .85rem/1.5 var(--font-mono); }
   .guia-nivel__txt b { display: block; font-size: 1rem; }
-  .guia-nivel__bar { display: flex; gap: 3px; margin: 6px 0; }
+  .guia-nivel__bar { display: flex; flex-wrap: wrap; gap: 3px; margin: 6px 0; }
   .guia-nivel__bar i { width: 12px; height: 12px; border: 2px solid var(--ink); }
   .guia-nivel__bar i.on { background: var(--accent); }
   .guia-cards .card.is-leida .tag::after { content: " ✓"; }
@@ -136,24 +136,29 @@
   <article class="section wrap--narrow wrap">
     <p class="miga"><a href="./" data-i18n="crumb.guide">Guía de Claude</a><span aria-hidden="true">›</span><span data-lang-content="es">Nivel 3 · Automatizar</span><span data-lang-content="en" lang="en">Level 3 · Automating</span></p>
     <h1 style="font-size:clamp(1.8rem,6vw,2.6rem);"><span data-lang-content="es">Claude en varias computadoras</span><span data-lang-content="en" lang="en">Claude on several computers</span></h1>
-    <p class="section__lead"><span data-lang-content="es">La notebook para trabajar, una PC en casa y el celular para dar órdenes.</span><span data-lang-content="en" lang="en">The laptop for working, a PC at home and the phone for giving orders.</span></p>
+    <p class="section__lead"><span data-lang-content="es">La notebook, la PC de casa y el celular, primero con carpetas sincronizadas y después con algo más simple.</span><span data-lang-content="en" lang="en">The laptop, the home PC and the phone, first with synced folders and then with something simpler.</span></p>
 
     <div data-lang-content="es">
       <div class="prose">
-        <p>Trabajo en una notebook, tengo una PC de escritorio en casa y vivo con el celular en la mano. Durante un tiempo, cada uno tenía su propia versión de mis proyectos, y yo era el cable que los unía (un cable bastante distraído). Ahora estoy armando un sistema para que funcionen como uno solo. No está terminado; cuento lo que ya anda.</p>
-<h2>Las carpetas sincronizadas</h2>
-<p>La carpeta de proyectos se sincroniza entre la notebook y la PC con Syncthing, un programa libre que copia los cambios de una a otra sin pasar por la nube. Guarda versiones de los archivos durante 30 días y tiene una lista de lo que no se sincroniza (entornos de Python, archivos temporales).</p>
-<p>Para que Claude Code no se confunda, las dos computadoras usan el mismo usuario y la carpeta de proyectos está en la misma ruta. La memoria de Claude está atada a esa ruta, y así coincide en los dos equipos. Los repositorios viajan con su carpeta <code>.git</code> y GitHub sigue siendo el remoto, con una regla: no editar el mismo repositorio en las dos computadoras a la vez.</p>
-<h2>El celular como control remoto</h2>
-<p>Con Remote Control, una sesión de Claude que corre en la computadora se maneja desde el celular o desde cualquier navegador. Le pido algo desde la calle y lo hace en casa, con todos mis archivos.</p>
-<h2>Sincronizar no es hacer backup</h2>
-<p>Esto es lo más importante de la tarjeta. Si borro un archivo en la notebook, Syncthing lo borra en la PC; si un archivo se corrompe, se copia corrompido. Prolijamente. Un backup de verdad sigue la regla 3-2-1: tres copias, en dos soportes distintos, una fuera de casa. El mío la va a seguir, con un programa que guarda versiones y cifra antes de subir. Lo sensible (el trabajo y lo personal) no va a la nube.</p>
-<p>Lo que ya anda es una primera capa: una copia diaria y automática de mis textos y documentos, con un freno que busca contraseñas antes de subir. El resto va por etapas.</p>
-<p>Otra cosa que aprendí: cuando dos equipos cambian el mismo archivo sin sincronizar, Syncthing guarda las dos versiones y le pone “conflicto” a una. Un día encontré 43. No las borré: las mudé a una carpeta de archivo, con una lista de dónde venía cada una.</p>
-<p>Y una advertencia que me tocó: el Estado de este proyecto decía que las dos computadoras estaban sincronizadas al cien por ciento. La PC no tenía nada. Lo anoté como error en el <a href="calidad.html">registro de calidad</a>, y la revisión semanal va a comparar el estado real con el que está escrito.</p>
+        <p>Trabajo en una notebook, tengo una PC de escritorio en casa y vivo con el celular en la mano. Durante un tiempo, cada uno tenía su propia versión de mis proyectos, y yo era el cable que los unía (un cable bastante distraído). Probé dos maneras de arreglarlo. Cuento las dos, porque la primera también enseña.</p>
+<h2>La primera: sincronizar las carpetas</h2>
+<p>Usé Syncthing, un programa libre que copia los cambios de una computadora a otra sin pasar por la nube. Anda bien para lo que es. El problema era lo que yo le pedía. Cuando dos equipos cambian el mismo archivo sin sincronizar, guarda las dos versiones y le pone “conflicto” a una. Un día encontré 43.</p>
+<p>Además alrededor fue creciendo todo lo demás: un programa para los avisos, otro para las automatizaciones, un panel. Cada uno razonable. Juntos eran un segundo trabajo.</p>
+<h2>La segunda: un repositorio por proyecto</h2>
+<p>A fines de noviembre lo simplifiqué. Cada proyecto es un repositorio privado. Al empezar se baja lo último y al terminar se sube. Lo pesado (videos, PDF grandes) no va al repositorio, va a una carpeta en la nube que copia la misma estructura. Nada más.</p>
+<p>Con eso gané cosas que la sincronización no me daba. Si dos sesiones cambian lo mismo, Git me muestra el choque en vez de dejarme un archivo duplicado. Cada cambio tiene fecha y explicación. Y Claude puede trabajar desde una máquina en la nube sobre los mismos archivos, sin ninguna computadora prendida en casa.</p>
+<p>El costo es un hábito: lo que no se sube no existe para los demás. Está contado en <a href="pasar-la-posta.html">Pasar la posta</a>.</p>
+<h2>La configuración también viaja</h2>
+<p>El <a href="contexto-general.html">archivo general</a>, las <a href="skills.html">skills</a> y la memoria de Claude Code vivían sueltos en cada computadora. Cada una sabía cosas distintas. Ahora están en un repositorio y un script los conecta en una computadora nueva. Las contraseñas no viajan ahí: se cargan a mano en cada equipo.</p>
+<p>La memoria de Claude Code está atada a la ruta de la carpeta. Por eso conviene usar la misma ruta en todos lados.</p>
+<h2>El celular</h2>
+<p>Hay dos caminos. Con <em>Remote Control</em> manejás desde el teléfono una sesión que corre en tu computadora, con todos tus archivos, pero la computadora tiene que estar prendida. Con una sesión en la nube no hace falta ninguna, pero solo ve lo que está en el repositorio. Para contestar algo rápido o revisar un cambio, el segundo me alcanza.</p>
+<h2>Nada de esto es un backup</h2>
+<p>Si borro un archivo y sincronizo, se borra en todos lados. Prolijamente. Un backup de verdad sigue la regla 3-2-1: tres copias, en dos soportes distintos, una fuera de casa. Un repositorio ayuda, porque guarda la historia, pero cuenta como una sola copia.</p>
+<p>Y comprobá que ande. Uno de mis archivos decía que dos computadoras estaban sincronizadas al 100 %. Una de las dos no tenía nada.</p>
 <p class="prompt-titulo">El prompt</p>
 
-<pre class="prompt"><button type="button" class="prompt__copy" data-copiado="¡Copiado!">Copiar</button><code>Quiero que mis proyectos funcionen en [mis equipos]. Proponé un plan por etapas: cuál hace de servidor, cómo se sincronizan las carpetas (misma ruta y usuario en todos, para que coincida la memoria de Claude), cómo controlo Claude desde el celular y cómo armo un backup 3-2-1 que no dependa de la sincronización. Nada automático borra archivos en ningún equipo. Marcá con “(verificar)” todo lo que no sepas con certeza, como precios o menús de configuración.
+<pre class="prompt"><button type="button" class="prompt__copy" data-copiado="¡Copiado!">Copiar</button><code>Quiero que mis proyectos funcionen en [mis equipos] con la menor cantidad de programas posible. Listá primero qué uso hoy para mover archivos de un equipo a otro y qué se podría sacar. Después proponé un plan por etapas: un repositorio privado por proyecto, dónde va lo pesado, cómo viaja la configuración de Claude Code (archivo general, skills y memoria, con la misma ruta en todos los equipos), cómo trabajo desde el celular y cómo armo un backup 3-2-1 aparte. Antes de subir nada, buscá contraseñas y datos personales en los archivos. Nada automático borra archivos. Marcá con “(verificar)” lo que no sepas con certeza y no muevas nada sin que lo apruebe.
 </code></pre>
 <nav class="guia-pasos" aria-label="Todas las tarjetas" data-tema-fin="equipos"><a class="sig-card" href="criterio-diseno.html"><small>Siguiente tarjeta</small><b>Pedirle criterio de diseño</b></a><p class="sig-idx"><a href="./">Índice de la guía</a> · <a href="como-se-gasta.html">Ir a la primera entrega</a> · <a href="calidad.html">← Calidad sin burocracia</a></p></nav>
       </div>
@@ -161,20 +166,25 @@
 
     <div data-lang-content="en" lang="en">
       <div class="prose">
-        <p>I work on a laptop, I have a desktop PC at home and I live with my phone in my hand. For a while, each one had its own version of my projects, and I was the cable that tied them together (a rather distracted cable). Now I'm building a system so they work as one. It's not finished; I'm telling you what already works.</p>
-<h2>Synced folders</h2>
-<p>The projects folder syncs between the laptop and the PC with Syncthing, a free program that copies changes from one to the other without going through the cloud. It keeps versions of the files for 30 days and has a list of what doesn't sync (Python environments, temporary files).</p>
-<p>So that Claude Code doesn't get confused, both computers use the same user and the projects folder sits at the same path. Claude's memory is tied to that path, so it matches on both machines. Repositories travel with their <code>.git</code> folder and GitHub remains the remote, with one rule: don't edit the same repository on both computers at the same time.</p>
-<h2>The phone as a remote control</h2>
-<p>With Remote Control, a Claude session running on the computer can be driven from the phone or any browser. I ask it for something from the street and it does it at home, with all my files.</p>
-<h2>Syncing is not a backup</h2>
-<p>This is the most important part of the card. If I delete a file on the laptop, Syncthing deletes it on the PC; if a file gets corrupted, it gets copied corrupted. Neatly. A real backup follows the 3-2-1 rule: three copies, on two different media, one off-site. Mine is going to follow it, with a program that keeps versions and encrypts before uploading. The sensitive stuff (work and personal) doesn't go to the cloud.</p>
-<p>What already works is a first layer: a daily automatic copy of my texts and documents, with a brake that looks for passwords before uploading. The rest comes in stages.</p>
-<p>Something else I learned: when two machines change the same file without syncing, Syncthing keeps both versions and marks one as a “conflict”. One day I found 43. I didn't delete them: I moved them to an archive folder, with a list of where each one came from.</p>
-<p>And a warning that happened to me: this project's Status said the two computers were one hundred percent in sync. The PC had nothing. I logged it as an error in the <a href="calidad.html">quality log</a>, and the weekly review is going to compare the real state with the written one.</p>
+        <p>I work on a laptop, I have a desktop PC at home and I live with my phone in my hand. For a while, each one had its own version of my projects, and I was the cable that tied them together (a rather distracted cable). I tried two ways of fixing it. I'm describing both, because the first one teaches something too.</p>
+<h2>The first: syncing the folders</h2>
+<p>I used Syncthing, a free program that copies changes from one computer to another without going through the cloud. It does its job well. The problem was what I was asking of it. When two machines change the same file without syncing, it keeps both versions and marks one as a “conflict”. One day I found 43.</p>
+<p>And around it everything else kept growing: one program for notifications, another for automations, a dashboard. Each one reasonable. Together they were a second job.</p>
+<h2>The second: one repository per project</h2>
+<p>At the end of November I simplified it. Each project is a private repository. When starting, you pull the latest; when finishing, you push. Heavy stuff (videos, big PDFs) doesn't go in the repository, it goes in a cloud folder with the same structure. That's all.</p>
+<p>That gave me things syncing didn't. If two sessions change the same thing, Git shows me the conflict instead of leaving me a duplicate file. Every change has a date and an explanation. And Claude can work from a machine in the cloud on the same files, with no computer switched on at home.</p>
+<p>The cost is a habit: what isn't pushed doesn't exist for the others. That story is in <a href="pasar-la-posta.html">Passing the baton</a>.</p>
+<h2>The settings travel too</h2>
+<p>The <a href="contexto-general.html">general file</a>, the <a href="skills.html">skills</a> and Claude Code's memory lived loose on each computer, and each one knew different things. Now they're in a repository, and a script connects them on a new computer. Passwords don't travel there: they're entered by hand on each machine.</p>
+<p>Claude Code's memory is tied to the folder's path. That's why it helps to use the same path everywhere.</p>
+<h2>The phone</h2>
+<p>There are two ways. With <em>Remote Control</em> you drive, from the phone, a session running on your computer, with all your files, but the computer has to be on. With a cloud session you don't need any computer, but it only sees what's in the repository. For answering something quickly or reviewing a change, the second is enough for me.</p>
+<h2>None of this is a backup</h2>
+<p>If I delete a file and sync, it gets deleted everywhere. Neatly. A real backup follows the 3-2-1 rule: three copies, on two different media, one off-site. A repository helps, because it keeps the history, but it counts as a single copy.</p>
+<p>And check that it works. One of my files said two computers were 100% in sync. One of the two had nothing.</p>
 <p class="prompt-titulo">The prompt</p>
 
-<pre class="prompt"><button type="button" class="prompt__copy" data-copiado="Copied!">Copy</button><code>I want my projects to work on [my devices]. Propose a plan in stages: which one acts as the server, how the folders sync (same path and user on all of them, so Claude's memory matches), how I control Claude from my phone and how I build a 3-2-1 backup that doesn't depend on syncing. Nothing automatic deletes files on any device. Mark with “(verify)” anything you're not certain about, like prices or settings menus.
+<pre class="prompt"><button type="button" class="prompt__copy" data-copiado="Copied!">Copy</button><code>I want my projects to work on [my devices] with as few programs as possible. First list what I use today to move files between devices and what could be removed. Then propose a plan in stages: one private repository per project, where the heavy stuff goes, how Claude Code's settings travel (general file, skills and memory, with the same path on every device), how I work from my phone and how I build a separate 3-2-1 backup. Before pushing anything, look for passwords and personal data in the files. Nothing automatic deletes files. Mark with “(verify)” anything you're not certain about and don't move anything until I approve it.
 </code></pre>
 <nav class="guia-pasos" aria-label="All cards" data-tema-fin="equipos"><a class="sig-card" href="criterio-diseno.html"><small>Next card</small><b>Asking it for design judgment</b></a><p class="sig-idx"><a href="./">Guide index</a> · <a href="como-se-gasta.html">Go to the first card</a> · <a href="calidad.html">← Quality without bureaucracy</a></p></nav>
       </div>

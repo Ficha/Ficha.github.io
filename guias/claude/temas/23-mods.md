@@ -2,6 +2,7 @@
 slug: mods
 nivel: 5
 titulo: Mods que avisan
+actualizado: 2027-01-01
 bajada: Cambios en la interfaz de Claude Code que me frenan antes de gastar de más.
 ---
 
@@ -31,11 +32,13 @@ Empezó con una sola cosa: un aviso cuando la sesión llega a los 150 k de conte
 - **Casi sin tests.** De los siete, solo la guardia de lecturas tiene pruebas, y ninguno se probó todavía en una sesión real, que es donde se ve si un aviso ayuda o molesta. Lo anoto como pendiente, no como logro.
 - **Pedir aclaración.** En otra sesión escribí “8 top mods” y Claude entendió “los 8 proyectos que sobreviven”. Desde entonces conviene que repita qué entendió antes de armar nada (dramatizo, pero poco).
 
-## Un mes después
+## Qué quedó
 
-Hoy tengo dos mods instalados, que cargan en todas las sesiones: el aviso de contexto y Strategos. Strategos dejó de ser un comando y pasó a ser una banda arriba del cuadro de texto, con lo vencido, lo de esta semana y las decisiones que me esperan, y un panel con tres pestañas: Hoy, Decisiones y Frentes. Las decisiones son preguntas que Claude me deja escritas en un archivo cuando necesita que elija algo; las contesto desde el panel, sin abrir el archivo.
+Casi nada. De los siete quedaron dos, el aviso de contexto y una versión más grande de Strategos: una banda arriba del cuadro de texto con lo vencido, lo de la semana y las decisiones que me esperaban. A fines de noviembre archivé Strategos junto con el resto de la infraestructura.
 
-La última versión suma un aviso al celular cuando queda una pregunta nueva o un turno termina con error. Está escrito y con pruebas, pero todavía no lo vi llegar a mi celular de verdad. Lo anoto igual que antes: como pendiente, no como logro.
+El panel me mostraba lo pendiente muy bien. Lo pendiente seguía pendiente. De ahí rescaté una idea, la de juntar en un solo lugar las preguntas que Claude me deja para contestar, que hoy es [la página de decisiones](decisiones.html).
+
+Un mod es código mío que hay que mantener. Claude Code cambia todas las semanas. Hoy haría uno solo, el del contexto.
 
 ## Cuándo conviene
 

@@ -50,7 +50,7 @@
     "url": "https://ficha.github.io/"
   },
   "datePublished": "2026-10-01",
-  "dateModified": "2026-10-15",
+  "dateModified": "2027-01-01",
   "image": "https://ficha.github.io/assets/img/og-cover.png",
   "mainEntityOfPage": "https://ficha.github.io/guias/claude/criterio-diseno.html",
   "inLanguage": "es-AR"
@@ -88,7 +88,7 @@
   .guia-nivel-folio { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; margin: 10px 0 0; padding: 14px 18px; border: var(--border-w, 3px) solid var(--ink); box-shadow: var(--shadow-hard); }
   .prose .guia-nivel__txt { margin: 0; font: 700 .85rem/1.5 var(--font-mono); }
   .guia-nivel__txt b { display: block; font-size: 1rem; }
-  .guia-nivel__bar { display: flex; gap: 3px; margin: 6px 0; }
+  .guia-nivel__bar { display: flex; flex-wrap: wrap; gap: 3px; margin: 6px 0; }
   .guia-nivel__bar i { width: 12px; height: 12px; border: 2px solid var(--ink); }
   .guia-nivel__bar i.on { background: var(--accent); }
   .guia-cards .card.is-leida .tag::after { content: " ✓"; }
@@ -156,6 +156,9 @@
 <p>Todo esto lo vimos en un navegador con el ancho achicado. No lo probé en un celular físico, y un celular de verdad tiene un pulgar, una pantalla sucia y un sol que pega de costado. Tomalo como una primera pasada y no como una aprobación. La <a href="accesibilidad.html">accesibilidad</a> tiene su propia tarjeta porque ahí la vara es otra.</p>
 <h2>Cuándo sirve y cuándo no</h2>
 <p>Sirve cuando ya hay algo hecho y querés una crítica con fuente. No sirve para decidir qué construir; eso va antes, en la <a href="entrevista.html">entrevista</a>. Y no reemplaza a una persona usándolo. Si un amigo tarda diez segundos en encontrar un botón, ese dato vale más que cualquier cita de pauta.</p>
+<h2>La que uso ahora</h2>
+<p>Después cambié de skill. Hoy la que tengo instalada para todos los proyectos es <a href="https://github.com/pbakaus/impeccable">impeccable</a>, que critica y corrige interfaces y trae una parte que es código: un detector que marca lo mecánico (contraste, texto que se desborda, imágenes rotas) sin gastar criterio en eso. La idea de la vara es la misma.</p>
+<p>Lo que sumé es una referencia propia. Mi app tiene su sistema de diseño en una sola página, con colores, tipografías y piezas. Claude lo lee antes de dibujar algo nuevo. Las pautas de Apple dicen qué es un buen botón; esa página dice cómo es un botón mío.</p>
 <p class="prompt-titulo">El prompt</p>
 
 <pre class="prompt"><button type="button" class="prompt__copy" data-copiado="¡Copiado!">Copiar</button><code>Revisá el diseño de esta app como lo haría la skill apple-design, mirándola a 375 píxeles de ancho. Elegí entre 8 y 12 archivos que definan la interfaz y decime cuáles elegiste. Para cada problema, citá la pauta de la que sale, el archivo y la línea, y qué cambiarías. Ordenalos por cuánto estorban a quien la usa. Aclará qué cosas no pudiste verificar sin un celular real. Proponé los cambios como diff y no guardes nada sin que lo apruebe.
@@ -182,6 +185,9 @@
 <p>We saw all this in a browser with the width squeezed. I didn't test it on a physical phone, and a real phone comes with a thumb, a smudged screen and sun hitting it from the side. Take it as a first pass, not as an approval. <a href="accesibilidad.html">Accessibility</a> has its own card because the yardstick there is a different one.</p>
 <h2>When it helps and when it doesn't</h2>
 <p>It helps when something already exists and you want a critique with a source. It doesn't help to decide what to build; that comes earlier, in the <a href="entrevista.html">interview</a>. And it doesn't replace a person using the thing. If a friend takes ten seconds to find a button, that fact is worth more than any guideline citation.</p>
+<h2>The one I use now</h2>
+<p>Later I switched skills. The one I now have installed for every project is <a href="https://github.com/pbakaus/impeccable">impeccable</a>, which critiques and fixes interfaces and includes a part that is code: a detector that flags the mechanical stuff (contrast, overflowing text, broken images) without spending judgment on it. The idea of the yardstick is the same.</p>
+<p>What I added is a reference of my own. My app has its design system on a single page, with colors, typefaces and pieces, and Claude reads it before drawing anything new. Apple's guidelines say what a good button is; that page says what one of my buttons looks like.</p>
 <p class="prompt-titulo">The prompt</p>
 
 <pre class="prompt"><button type="button" class="prompt__copy" data-copiado="Copied!">Copy</button><code>Review this app's design the way the apple-design skill would, looking at it at 375 pixels wide. Pick between 8 and 12 files that define the interface and tell me which ones you picked. For each problem, cite the guideline it comes from, the file and the line, and say what you'd change. Order them by how much they get in the user's way. Say what you couldn't verify without a real phone. Propose the changes as a diff and don't save anything until I approve it.

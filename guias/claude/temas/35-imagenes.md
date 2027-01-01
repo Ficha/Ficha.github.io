@@ -1,7 +1,6 @@
 ---
 slug: imagenes
 nivel: 6
-nuevo: si
 titulo: Imágenes de Commons con tratamiento propio
 bajada: Millones de imágenes libres, qué dice cada licencia y un filtro hecho con un script para que parezcan de la casa.
 ---

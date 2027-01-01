@@ -2,6 +2,7 @@
 slug: contexto-general
 nivel: 2
 titulo: El archivo que dice quién sos
+actualizado: 2027-01-01
 bajada: Un solo archivo corto para dejar de presentarte en cada conversación.
 ---
 
@@ -29,6 +30,12 @@ Un detalle que aprendí tarde: los punteros envejecen. El mío mandaba a leer un
 ## Proyectos sensibles
 
 Si tenés un proyecto que no querés que se cruce con nada (salud, finanzas, lo que sea), decilo en el mapa: que no se cite, no se mezcle con otros proyectos y no se use salvo que lo pidas.
+
+## La poda de diciembre
+
+El mío hoy tiene 433 palabras (2,8 KB). Es distinto del que describí arriba: quedaron cuatro cosas: quién soy, diez reglas de una línea, el aviso de [los frentes](frentes.html) y el mapa de proyectos. Las reglas de ahorro, el plan y el formato de los cambios salieron.
+
+El criterio fue uno: acá van solo las reglas que no vencen. Todo lo que tiene fecha (en qué versión va una app, qué está pendiente) termina siendo mentira sin que nadie lo note. En otro de mis archivos decía que la aplicación iba por la versión 189 y ya estaba en la 209. Claude lo leía al empezar cada sesión y le creía, con toda razón.
 
 ```text
 Quiero armar mi archivo de contexto general para que cada conversación arranque sabiendo quién soy. Antes de escribir nada, haceme una entrevista corta (de a tres preguntas por vez, máximo 12 en total): a qué me dedico, en qué proyectos estoy, cómo quiero que me respondas, qué plan de Claude tengo y qué día se me reinicia el límite semanal. Después escribí el archivo usando la plantilla CLAUDE-general.md que te adjunto. Tiene que pesar menos de 3 KB: si algo no se usa en casi todas las sesiones, no va.

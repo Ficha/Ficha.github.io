@@ -62,9 +62,11 @@ figura en el índice del blog como "a la espera de publicación".
   tarjetas, de lo simple a lo complejo: cómo se gasta la cuota, hábitos,
   modelos y esfuerzo, archivos de contexto, Estado por proyecto, nomenclatura
   de carpetas, briefs, skills, tareas programadas, newsletter de mejora
-  continua, sistema de calidad y Claude en varias computadoras, más "Diez
-  cosas que haría el primer día". Cada tarjeta trae su prompt; plantillas .md
-  en `/guias/claude/kit/`.
+  continua, sistema de calidad y Claude en varias computadoras; pedir metas,
+  decidir una vez por semana, limitar los frentes, traspasos entre sesiones,
+  sesiones en paralelo y subagentes, más "Trece cosas que haría el primer
+  día". 47 tarjetas, en castellano y en inglés. Cada una trae su prompt;
+  plantillas .md en `/guias/claude/kit/`.
 
 ## Testimonios
 

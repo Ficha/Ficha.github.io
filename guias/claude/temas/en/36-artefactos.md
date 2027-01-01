@@ -1,7 +1,6 @@
 ---
 slug: artefactos
 nivel: 6
-nuevo: si
 titulo: Pages to share
 bajada: What Claude builds as a page on claude.ai, private until you share it, and even editable from the page itself.
 ---
@@ -21,6 +20,7 @@ The page is built by a script from an `.md` that lives in my folder. That has a 
 ## What else it's for
 
 - **A design system.** An app's colors, fonts and pieces, on a page Claude reads before designing anything new. Galera's pieces live in one place, not in twenty loose artifacts.
+- **An app with data**, for you or your team. An artifact can have its own database. Mine is in [An app just for me](app-propia.html).
 - **Something to look at, not edit**: a diagram, a comparison, a dashboard.
 - **What not**: notes to myself, text that will end up somewhere else, and anything with data from people who didn't ask to be there.
 

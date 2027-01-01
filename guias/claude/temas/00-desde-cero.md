@@ -2,6 +2,7 @@
 slug: desde-cero
 nivel: 0
 titulo: Trece cosas que haría el primer día
+actualizado: 2027-01-01
 bajada: Si tuviera que configurar Claude de nuevo, esto es lo que haría antes de pedirle nada.
 ---
 
@@ -15,7 +16,7 @@ Y si preferís que Claude te arme todo esto haciéndote preguntas, salteá la li
 
 **3. Ponerle número y nombre fijo a cada carpeta.** `202-escritura-diario`, no `diario`, `Diario nuevo` ni `app (2)`. Renombrar después obliga a cambiar rutas en todos lados, y la memoria de Claude está atada a la ruta. → [Ponerle número a las cosas](carpetas.html)
 
-**4. Un archivo por proyecto con una sección Estado, y un historial aparte.** Lo vivo arriba, con fecha; lo viejo, en un `HISTORIAL.md` que no se carga. Si lo hubiera hecho de entrada, no tendría que haber recortado archivos de casi 9 KB. → [Un archivo por proyecto](proyectos.html)
+**4. Tres archivos por proyecto: las reglas, el estado y el historial.** Las reglas, en un `CLAUDE.md` corto que casi no cambia; lo vivo, en un `ESTADO.md` que se reescribe en cada cierre; lo viejo, en un `HISTORIAL.md` que no se carga. Si lo hubiera hecho de entrada, no tendría que haber recortado archivos de 51 KB. → [Un archivo por proyecto](proyectos.html) y [El Estado que no engorda](estado-liviano.html)
 
 **5. Cerrar cada sesión con un traspaso.** Antes de irme, le pido que anote qué decidimos, qué hicimos y qué sigue. Es el hábito que más me ahorró. → [Un archivo por proyecto](proyectos.html)
 
@@ -38,5 +39,5 @@ Y si preferís que Claude te arme todo esto haciéndote preguntas, salteá la li
 Y una de yapa, que no es de Claude: sincronizar no es hacer backup. Si borrás algo en una computadora, se borra en la otra. → [Claude en varias computadoras](equipos.html)
 
 ```text
-Quiero configurar Claude bien desde el comienzo. Antes de hacer nada, haceme una entrevista corta (de a tres preguntas, máximo 12): a qué me dedico, qué proyectos tengo, qué plan uso y cuándo se me reinicia el límite semanal, qué tareas repito y qué no querés hacer nunca sin preguntarme. Con eso, proponeme en orden: el archivo de contexto general (menos de 3 KB), los nombres numerados de mis carpetas, un archivo por proyecto con su Estado y la primera skill que valdría la pena armar. Mostrame cada cosa antes de guardarla.
+Quiero configurar Claude bien desde el comienzo. Antes de hacer nada, haceme una entrevista corta (de a tres preguntas, máximo 12): a qué me dedico, qué proyectos tengo, qué plan uso y cuándo se me reinicia el límite semanal, qué tareas repito y qué no querés hacer nunca sin preguntarme. Con eso, proponeme en orden: el archivo de contexto general (menos de 3 KB), los nombres numerados de mis carpetas, un archivo de reglas por proyecto con su ESTADO.md al lado y la primera skill que valdría la pena armar. Mostrame cada cosa antes de guardarla.
 ```

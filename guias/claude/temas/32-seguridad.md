@@ -1,7 +1,6 @@
 ---
 slug: seguridad
 nivel: 5
-nuevo: si
 titulo: Una revisión de seguridad
 bajada: Cómo le pido a Claude que revise mis proyectos, qué conviene buscar y qué no conviene contar.
 ---

@@ -147,21 +147,25 @@ Better still: once a week, a script (or a scheduled task) that adds up the sessi
 It loads in **every** session, in any folder. It says who you are, how you want it to answer, your token-economy rules and the map of your projects. **Under 3 KB.** Template in section 8.
 
 ### One file per project (`CLAUDE.md` inside each folder)
-It says what the project is, how work is done there, its own rules and a dated **Status** section:
-- **Decided:** the decisions in force.
+It says what the project is, how work is done there and its own rules. Only rules that don't expire, 400 words at most.
+
+Next to it goes a dated `STATUS.md`, read when starting and rewritten in full when closing:
+- **Goal**, and how you'll know it's been met.
+- **Next step:** just one.
+- **Decided:** the decisions in force, with what was ruled out and why.
 - **Done:** the last thing finished.
-- **Next:** the next concrete action.
-- **Pending:** what's waiting on a decision from you.
+- **Ask me first:** what doesn't get done without your OK.
+- **Open:** what's still undecided.
 
 ### The handoff: the habit that pays off most
-When you close a session in which you made progress, ask Claude to update the Status. The next session starts where this one left off and not from zero. Without a Status, Claude has to reconstruct everything by reading file by file, and that gets paid for.
+When you close a session in which you made progress, ask Claude to rewrite `STATUS.md`. The next session starts where this one left off and not from zero. Without a Status, Claude has to reconstruct everything by reading file by file, and that gets paid for.
 
 Two cautions:
 - **Statuses age.** If it says “pending” about something you've already done, Claude will recommend doing it again. Keep them up to date.
 - **The Status says what you believe, not what is.** What can be verified (that a file exists, that something is synced) gets verified.
 
 ### The old stuff goes to another file
-When the Status grows, whatever is no longer live moves to a `HISTORY.md` next to it, which doesn't get loaded. That way the project's `CLAUDE.md` stays under 3 KB.
+The previous status moves to a `HISTORY.md` next to it, exactly as it was. It doesn't get loaded: you open it when you need it.
 
 ### Versions (`CHANGELOG.md`)
 A minimal log in each project: `## v1 · 2026-10-08` and below it one to three lines about what changed, in plain language. The version goes up when something **is delivered or published**, not with every edit. It tells you what's ready.
@@ -209,7 +213,7 @@ I want [idea or decision]. Before proposing anything, interview me in numbered r
 
 **Closing a session (handoff)**
 ```text
-We're closing here. Update the Status section of this project's CLAUDE.md with today's date: what we decided, what was done and what's next, in five lines at most. Move whatever is no longer live to HISTORY.md. If something was delivered or published, add a version to CHANGELOG.md. Show me the diff before saving.
+We're closing here. Rewrite this project's STATUS.md in full with today's date and its structure (goal, next step, decided, done, ask me first, open). Move the previous one to HISTORY.md exactly as it was. If something was delivered or published, add a version to CHANGELOG.md. Show me the diff before saving.
 ```
 
 **Distilling a document**
@@ -362,11 +366,11 @@ Principle: context is a work table, not a file cabinet. On the table, only what'
 
 **Sessions**
 - One topic per session, opened in the project's folder (not the parent folder), unless it's cross-cutting.
-- **Session cap: ~80 messages or ~150k of context.** When you hit it, close with a handoff (the `CLAUDE.md` Status) and propose a new session; don't just keep going.
+- **Session cap: ~80 messages or ~150k of context.** When you hit it, close with a handoff (`STATUS.md`) and propose a new session; don't just keep going.
 - One big project per day. If I ask to start several at once, remind me to spread them out.
 - Long projects: `ROADMAP.md` in ~30-minute blocks, with a single next step on top, a progress bar, "Where I left off" and "done when…".
 - For a big deliverable with an ambiguous brief: first the 3–5 questions that would change the result the most.
-- Handoff when closing sessions with progress: update the project `CLAUDE.md`'s **Status** (absolute date, decisions, what was done, what's next). Keep the `CLAUDE.md` files short: they always load.
+- Handoff when closing sessions with progress: rewrite the project's `STATUS.md` in full (absolute date, goal, next step, decided, done, ask me first, open). Keep the `CLAUDE.md` files short: they always load.
 - Repeated processes → skills, not long instructions in `CLAUDE.md`. Don't install third-party skills or run their installers without first showing me what they do.
 - New project: before building, ask me how much money or how many hours it saves me this week.
 - Scheduled tasks: they produce drafts; they never send or publish anything irreversible.
@@ -392,7 +396,7 @@ Principle: context is a work table, not a file cabinet. On the table, only what'
 ```markdown
 # [NNN] · [Project name]
 
-[Two or three lines: what it's for, who it's for, where it lives]. History is in `HISTORY.md` (not loaded).
+[Two or three lines: what it's for, who it's for, where it lives]. When starting, read `STATUS.md`; when closing, rewrite it in full. History is in `HISTORY.md` (not loaded).
 
 ## What's here
 - `[folder or file]`: [what it contains].
@@ -402,13 +406,34 @@ Principle: context is a work table, not a file cabinet. On the table, only what'
 - [Own rules: format, style, sources, what not to touch].
 - [What requires my approval beforehand].
 
-## Status ([DD/MM/YYYY])
-- **Decided:** [decisions in force].
-- **Done:** [the last thing finished].
-- **Next:** [the next concrete action].
-- **Pending (ask first):** [what's waiting on a decision from me].
+<!-- Only rules that don't expire: 400 words at most. Whatever changes (versions, pending items, what's next) goes in STATUS.md. -->
+```
 
-<!-- Under 3 KB. When the Status grows, the old stuff moves to HISTORY.md. -->
+And next to it, `STATUS.md`:
+
+```markdown
+# Status · [Project name]
+
+Rewritten on [YYYY-MM-DD]. Whoever closes a session rewrites it in full with this structure; the previous one moves to `HISTORY.md` exactly as it was.
+
+## Goal
+[One sentence, with a date if it has one].
+**Done when:** [something that can be checked by looking].
+
+## Next step
+[Just one, concrete; better if it doesn't need me].
+
+## Decided
+- [Decision] ([date]): [why]. Ruled out: [what and why].
+
+## Done
+- [The latest thing finished, with the path or link].
+
+## Ask me first
+- [What needs my OK: publishing, sending, deleting, spending, texts I sign].
+
+## Open
+- [Only what isn't decided. Anything you couldn't check goes with “(verify)”].
 ```
 
 ### 8.3. Extended reference: `token-economy.md`
@@ -484,7 +509,7 @@ Read the file _claude-guide.md in this folder once: it's a guide to organizing p
 3. When you're done, propose in this order, one at a time, showing me each file or diff before saving it:
    a. My general ~/.claude/CLAUDE.md (under 3 KB), integrating what I already had instead of replacing it.
    b. token-economy.md, CRITERIA.md and NONCONFORMITIES.md, in the folder I choose.
-   c. Each project's CLAUDE.md, with its Status section.
+   c. Each project's CLAUDE.md, with its STATUS.md next to it.
    d. If I want to change folder names: a migration plan, one folder at a time, with everything that names those paths (files, skills, tasks, settings, memory). Don't move or rename anything without my approval of each step.
    e. The first skill worth building (my own, not from catalogs) and, if I want, the first scheduled task (drafts only).
    f. If I want to measure spend: a weekly script that fills `_gasto-tokens.csv`. If I want alerts (context, turns, Opus on mechanical tasks): hook proposals to choose from, tested in a real session.
@@ -591,7 +616,7 @@ Claude will ask you these three questions at a time. If you prefer, you can read
 1. Check your plan and the reset day in *Settings > Usage*.
 2. Write the general file, short (under 3 KB).
 3. Give every folder a number and a fixed name (or decide, deliberately, not to).
-4. One `CLAUDE.md` per project with its Status, and a separate `HISTORY.md`.
+4. One `CLAUDE.md` per project with its rules, a `STATUS.md` that gets rewritten and a separate `HISTORY.md`.
 5. Close every session with a handoff.
 6. Sonnet by default; Opus for thinking; low effort for the mechanical stuff.
 7. Turn PDFs into text on your computer.

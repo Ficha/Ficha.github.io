@@ -50,7 +50,7 @@
     "url": "https://ficha.github.io/"
   },
   "datePublished": "2026-10-01",
-  "dateModified": "2026-10-15",
+  "dateModified": "2027-01-01",
   "image": "https://ficha.github.io/assets/img/og-cover.png",
   "mainEntityOfPage": "https://ficha.github.io/guias/claude/contexto-general.html",
   "inLanguage": "es-AR"
@@ -88,7 +88,7 @@
   .guia-nivel-folio { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; margin: 10px 0 0; padding: 14px 18px; border: var(--border-w, 3px) solid var(--ink); box-shadow: var(--shadow-hard); }
   .prose .guia-nivel__txt { margin: 0; font: 700 .85rem/1.5 var(--font-mono); }
   .guia-nivel__txt b { display: block; font-size: 1rem; }
-  .guia-nivel__bar { display: flex; gap: 3px; margin: 6px 0; }
+  .guia-nivel__bar { display: flex; flex-wrap: wrap; gap: 3px; margin: 6px 0; }
   .guia-nivel__bar i { width: 12px; height: 12px; border: 2px solid var(--ink); }
   .guia-nivel__bar i.on { background: var(--accent); }
   .guia-cards .card.is-leida .tag::after { content: " ✓"; }
@@ -157,6 +157,9 @@
 <p>Un detalle que aprendí tarde: los punteros envejecen. El mío mandaba a leer un brief de voz que yo había reemplazado por un manual nuevo, y durante días cualquier corrección en mi voz leyó el documento equivocado. Nadie se dio cuenta. Si cambiás de lugar un archivo, buscá quién lo nombra.</p>
 <h2>Proyectos sensibles</h2>
 <p>Si tenés un proyecto que no querés que se cruce con nada (salud, finanzas, lo que sea), decilo en el mapa: que no se cite, no se mezcle con otros proyectos y no se use salvo que lo pidas.</p>
+<h2>La poda de diciembre</h2>
+<p>El mío hoy tiene 433 palabras (2,8 KB). Es distinto del que describí arriba: quedaron cuatro cosas: quién soy, diez reglas de una línea, el aviso de <a href="frentes.html">los frentes</a> y el mapa de proyectos. Las reglas de ahorro, el plan y el formato de los cambios salieron.</p>
+<p>El criterio fue uno: acá van solo las reglas que no vencen. Todo lo que tiene fecha (en qué versión va una app, qué está pendiente) termina siendo mentira sin que nadie lo note. En otro de mis archivos decía que la aplicación iba por la versión 189 y ya estaba en la 209. Claude lo leía al empezar cada sesión y le creía, con toda razón.</p>
 <p class="prompt-titulo">El prompt</p>
 
 <pre class="prompt"><button type="button" class="prompt__copy" data-copiado="¡Copiado!">Copiar</button><code>Quiero armar mi archivo de contexto general para que cada conversación arranque sabiendo quién soy. Antes de escribir nada, haceme una entrevista corta (de a tres preguntas por vez, máximo 12 en total): a qué me dedico, en qué proyectos estoy, cómo quiero que me respondas, qué plan de Claude tengo y qué día se me reinicia el límite semanal. Después escribí el archivo usando la plantilla CLAUDE-general.md que te adjunto. Tiene que pesar menos de 3 KB: si algo no se usa en casi todas las sesiones, no va.
@@ -184,6 +187,9 @@
 <p>One detail I learned late: pointers get old. Mine sent it to read a voice brief that I had replaced with a new manual, and for days any correction in my voice read the wrong document. Nobody noticed. If you move a file, look for who mentions it.</p>
 <h2>Sensitive projects</h2>
 <p>If you have a project you don't want crossed with anything (health, finances, whatever), say so in the map: it shouldn't be cited, mixed with other projects or used unless you ask.</p>
+<h2>The December pruning</h2>
+<p>Mine is now 433 words, 2.8 KB, and it's different from the one I described above. Four things are left: who I am, ten one-line rules, the notice about <a href="frentes.html">the fronts</a> and the project map. The saving rules, the plan and the change log format are gone.</p>
+<p>There was one criterion: only rules that don't expire go in here. Anything with a date (which version an app is on, what's pending) ends up being false without anyone noticing. Another of my files said the app was on version 189 when it was already on 209. Claude read it at the start of every session and believed it, quite rightly.</p>
 <p class="prompt-titulo">The prompt</p>
 
 <pre class="prompt"><button type="button" class="prompt__copy" data-copiado="Copied!">Copy</button><code>I want to build my general context file so every conversation starts out knowing who I am. Before writing anything, interview me briefly (three questions at a time, 12 in total at most): what I do for a living, what projects I'm on, how I want you to answer me, what Claude plan I have and what day my weekly limit resets. Then write the file using the CLAUDE-general.md template I'm attaching. It has to weigh under 3 KB: if something isn't used in almost every session, it doesn't go in.

@@ -2,6 +2,7 @@
 slug: carpetas
 nivel: 2
 titulo: Ponerle número a las cosas
+actualizado: 2027-01-01
 bajada: Nombres fijos para que Claude, los scripts y yo hablemos de lo mismo.
 ---
 
@@ -18,6 +19,8 @@ Dentro de cada proyecto, otra convención:
 - Los fechados, con la fecha primero: `2026-10-08-auditoria.md`, para que se ordenen solos.
 
 El número va también en el título del archivo de cada proyecto (`# 202 · Diario`) y en el mapa del [archivo general](contexto-general.html). Ahora digo “el 404” y Claude sabe de qué hablo.
+
+En noviembre junté los proyectos que eran partes de otro y archivé los que no se movían. Quedaron 12 en el mapa. Los números de los que se fueron no los heredó nadie, así que una nota vieja que dice “el 102” todavía se entiende.
 
 ## Por qué conviene hacerlo al principio
 

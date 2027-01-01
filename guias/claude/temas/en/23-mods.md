@@ -31,11 +31,13 @@ It started with a single thing: a warning when the session reaches 150k of conte
 - **Almost no tests.** Of the seven, only the reading guard has tests, and none has been tried yet in a real session, which is where you see whether an alert helps or annoys. I'm noting it as pending, not as an achievement.
 - **Ask for clarification.** In another session I wrote “8 top mods” and Claude understood “the 8 projects that survive.” Since then it pays to have it repeat what it understood before building anything (I'm dramatizing, but only a little).
 
-## A month later
+## What's left
 
-Today I have two mods installed, loaded in every session: the context alert and Strategos. Strategos stopped being a command and became a band above the text box, with what's overdue, what's due this week and the decisions waiting for me, and a panel with three tabs: Today, Decisions and Fronts. Decisions are questions Claude leaves written in a file when it needs me to choose something; I answer them from the panel, without opening the file.
+Almost nothing. Two of the seven stayed, the context alert and a bigger version of Strategos: a band above the text box with what was overdue, what was due that week and the decisions waiting for me. At the end of November I archived Strategos along with the rest of the infrastructure.
 
-The latest version adds a phone alert when a new question comes up or a turn ends with an error. It's written and tested, but I haven't seen it reach my actual phone yet. I log it the same as before: as pending, not as an achievement.
+The panel was very good at showing me what was pending. What was pending stayed pending. I rescued one idea from it, gathering in one place the questions Claude leaves for me to answer, which today is [the decisions page](decisiones.html).
+
+A mod is my own code that has to be maintained, and Claude Code changes every week. Today I'd build just one, the context alert.
 
 ## When it's worth it
 

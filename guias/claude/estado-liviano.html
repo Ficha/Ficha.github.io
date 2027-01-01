@@ -15,13 +15,13 @@
 <script src="../../assets/js/tema-inicial.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>El Estado que no engorda | Fidel Chaves</title>
-<meta name="description" content="Un solo Estado por proyecto, de 1,5 KB como máximo, y lo viejo a otro archivo, palabra por palabra.">
+<meta name="description" content="Un solo Estado por proyecto, en su propio archivo, que se reescribe en cada cierre. Lo viejo va al historial, palabra por palabra.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://ficha.github.io/guias/claude/estado-liviano.html">
 
 <meta property="og:type" content="article">
 <meta property="og:title" content="El Estado que no engorda | Fidel Chaves">
-<meta property="og:description" content="Un solo Estado por proyecto, de 1,5 KB como máximo, y lo viejo a otro archivo, palabra por palabra.">
+<meta property="og:description" content="Un solo Estado por proyecto, en su propio archivo, que se reescribe en cada cierre. Lo viejo va al historial, palabra por palabra.">
 <meta property="og:url" content="https://ficha.github.io/guias/claude/estado-liviano.html">
 <meta property="og:image" content="https://ficha.github.io/assets/img/og-cover.png">
 <meta property="og:image:alt" content="Fidel Chaves | Redactor científico y editor">
@@ -50,7 +50,7 @@
     "url": "https://ficha.github.io/"
   },
   "datePublished": "2026-10-01",
-  "dateModified": "2026-10-15",
+  "dateModified": "2027-01-01",
   "image": "https://ficha.github.io/assets/img/og-cover.png",
   "mainEntityOfPage": "https://ficha.github.io/guias/claude/estado-liviano.html",
   "inLanguage": "es-AR"
@@ -88,7 +88,7 @@
   .guia-nivel-folio { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; margin: 10px 0 0; padding: 14px 18px; border: var(--border-w, 3px) solid var(--ink); box-shadow: var(--shadow-hard); }
   .prose .guia-nivel__txt { margin: 0; font: 700 .85rem/1.5 var(--font-mono); }
   .guia-nivel__txt b { display: block; font-size: 1rem; }
-  .guia-nivel__bar { display: flex; gap: 3px; margin: 6px 0; }
+  .guia-nivel__bar { display: flex; flex-wrap: wrap; gap: 3px; margin: 6px 0; }
   .guia-nivel__bar i { width: 12px; height: 12px; border: 2px solid var(--ink); }
   .guia-nivel__bar i.on { background: var(--accent); }
   .guia-cards .card.is-leida .tag::after { content: " ✓"; }
@@ -136,13 +136,13 @@
   <article class="section wrap--narrow wrap">
     <p class="miga"><a href="./" data-i18n="crumb.guide">Guía de Claude</a><span aria-hidden="true">›</span><span data-lang-content="es">Nivel 2 · Ordenar</span><span data-lang-content="en" lang="en">Level 2 · Getting organized</span></p>
     <h1 style="font-size:clamp(1.8rem,6vw,2.6rem);"><span data-lang-content="es">El Estado que no engorda</span><span data-lang-content="en" lang="en">The Status that doesn't bloat</span></h1>
-    <p class="section__lead"><span data-lang-content="es">Un solo Estado por proyecto, de 1,5 KB como máximo, y lo viejo a otro archivo, palabra por palabra.</span><span data-lang-content="en" lang="en">One Status per project, 1.5 KB at most, and the old one moved to another file, word for word.</span></p>
+    <p class="section__lead"><span data-lang-content="es">Un solo Estado por proyecto, en su propio archivo, que se reescribe en cada cierre. Lo viejo va al historial, palabra por palabra.</span><span data-lang-content="en" lang="en">One Status per project, in its own file, rewritten at every close. The old one goes to the history, word for word.</span></p>
 
     <div data-lang-content="es">
       <div class="prose">
         <p>En <a href="proyectos.html">Un archivo por proyecto</a> conté que lo viejo se muda a un <code>HISTORIAL.md</code>. Lo cumplía a medias. En noviembre sumé lo que pesaban todos mis <code>CLAUDE.md</code>: 133 KB, unos 35.000 tokens que se cargaban antes de que yo dijera hola. El de Galera, solo, pesaba 51 KB. Cada sesión arrancaba leyendo una novela sobre sí misma.</p>
 <p>El problema no era la regla, era cómo la aplicaba. Al cerrar una sesión, Claude sumaba un Estado nuevo arriba del anterior. Nadie borraba el viejo, por las dudas. Y “por las dudas”, multiplicado por veinte sesiones, es un archivo de 51 KB.</p>
-<h2>La regla</h2>
+<h2>La primera regla</h2>
 <p>Un solo Estado por proyecto, con fecha, de 1,5 KB como máximo. Se <strong>reemplaza</strong>, no se agrega. El anterior va a <code>HISTORIAL.md</code> tal cual estaba, sin resumir, porque un resumen pierde justo el dato que vas a buscar dentro de dos meses. <code>HISTORIAL.md</code> no se carga en cada sesión: se abre cuando hace falta.</p>
 <h2>Con prueba de que no se perdió nada</h2>
 <p>Mudar texto a mano entre archivos es la forma más segura de perder una línea. Así que el traspaso lo hace un script, <code>peso_claude_md.py</code>, que no usa IA:</p>
@@ -152,12 +152,27 @@
 <li><code>verificar</code> comprueba que cada línea del original esté en el archivo nuevo o en el historial.</li>
 </ul>
 <p>Resultado: de 133 a 57 KB entre todos los proyectos, de unos 35.000 a unos 15.000 tokens por sesión. Galera pasó de 51 a 5 KB.</p>
-<h2>El gancho que todavía no pegué</h2>
-<p>Para que no vuelva a engordar escribí dos ganchos: uno que avisa al abrir una sesión si el archivo pasa de 6 KB, y otro que archiva los Estados de más al cerrar. Están listos. Falta pegarlos en mi configuración, y eso lo tengo que hacer yo: Claude no puede editar sus propios permisos sin mí (y está bien que no pueda). Está en mi lista de pendientes desde el 9 de noviembre.</p>
-<p>Mientras tanto, la regla vive en mi <a href="contexto-general.html">archivo general</a> y Claude la cumple al cerrar. El gancho es el cinturón; la regla escrita, los tiradores.</p>
+<h2>El Estado se mudó</h2>
+<p>Para que no volviera a engordar escribí dos avisos automáticos. En la versión anterior de esta tarjeta conté que me faltaba instalarlos. No hizo falta. En diciembre cambié la estructura, que es más barato que vigilarla.</p>
+<p>El <code>CLAUDE.md</code> mezclaba dos cosas que envejecen a ritmos distintos: las reglas, que duran meses, y el estado, que dura un día. El de Galera decía que la app iba por la versión 189. Iba por la 209. Ahora son dos archivos:</p>
+<ul>
+<li><strong><code>CLAUDE.md</code></strong>: solo reglas que no vencen, 400 palabras como máximo. El de Galera pasó de 1.002 a 550, así que todavía se pasa.</li>
+<li><strong><code>ESTADO.md</code></strong>: lo de hoy. Claude lo lee al empezar y lo reescribe entero al cerrar.</li>
+</ul>
+<h2>Qué lleva el <code>ESTADO.md</code></h2>
+<p>Siempre las mismas seis partes, en el mismo orden:</p>
+<ol>
+<li><strong>Meta</strong>, y cómo se sabe que está cumplida (<a href="pedir-la-meta.html">tiene su tarjeta</a>).</li>
+<li><strong>Próximo paso.</strong> Uno solo.</li>
+<li><strong>Decidido</strong>, con lo que se descartó y por qué.</li>
+<li><strong>Hecho.</strong></li>
+<li><strong>Preguntame antes</strong>: lo que Claude no puede hacer sin mí.</li>
+<li><strong>Abierto.</strong></li>
+</ol>
+<p>La que más me importa es la tercera. Sin lo descartado a la vista, cada sesión nueva puede volver a proponer lo que ya habíamos tirado. Migré nueve proyectos en un día. La plantilla está en el <a href="kit.html">kit</a>.</p>
 <p class="prompt-titulo">El prompt</p>
 
-<pre class="prompt"><button type="button" class="prompt__copy" data-copiado="¡Copiado!">Copiar</button><code>Medí cuánto pesa cada CLAUDE.md de mis proyectos y mostrame una tabla ordenada de mayor a menor. Para cada uno que pase de 3 KB, proponé cómo dejar un solo Estado, con fecha y de 1,5 KB como máximo, y mové los Estados anteriores a un HISTORIAL.md al lado, textuales, sin resumir. Antes de tocar nada, hacé una copia de respaldo. Después de mover, comprobá con un script que ninguna línea del original se haya perdido. Mostrame el diff de cada archivo y no guardes nada sin que lo apruebe.
+<pre class="prompt"><button type="button" class="prompt__copy" data-copiado="¡Copiado!">Copiar</button><code>Medí cuánto pesa cada CLAUDE.md de mis proyectos y mostrame una tabla ordenada de mayor a menor. Después separá cada uno en tres: CLAUDE.md, con las reglas que no vencen y 400 palabras como máximo; ESTADO.md, con la plantilla que te adjunto; e HISTORIAL.md, con los estados anteriores, textuales, sin resumir. Antes de dar por bueno un dato del estado (una versión, un pendiente), comprobalo en el repositorio. Antes de tocar nada, hacé una copia de respaldo. Después de mover, comprobá con un script que ninguna línea del original se haya perdido. Mostrame el diff de cada archivo y no guardes nada sin que lo apruebe.
 </code></pre>
 <nav class="guia-pasos" aria-label="Todas las tarjetas" data-tema-fin="estado-liviano"><a class="sig-card" href="tareas.html"><small>Siguiente tarjeta</small><b>Tareas que corren solas</b></a><p class="sig-idx"><a href="./">Índice de la guía</a> · <a href="como-se-gasta.html">Ir a la primera entrega</a> · <a href="skills.html">← De proceso repetido a skill</a></p></nav>
       </div>
@@ -167,7 +182,7 @@
       <div class="prose">
         <p>In <a href="proyectos.html">One file per project</a> I said old stuff moves to a <code>HISTORY.md</code>. I followed that halfway. In November I added up the size of all my <code>CLAUDE.md</code> files: 133 KB, about 35,000 tokens loaded before I even said hello. The one for Galera alone weighed 51 KB. Every session started by reading a novel about itself.</p>
 <p>The problem wasn't the rule, it was how I applied it. When closing a session, Claude added a new Status on top of the previous one. Nobody deleted the old one, just in case. And “just in case”, times twenty sessions, is a 51 KB file.</p>
-<h2>The rule</h2>
+<h2>The first rule</h2>
 <p>One Status per project, dated, 1.5 KB at most. It gets <strong>replaced</strong>, not appended. The previous one goes to <code>HISTORY.md</code> exactly as it was, unsummarized, because a summary loses precisely the detail you'll look for two months from now. <code>HISTORY.md</code> isn't loaded every session: you open it when you need it.</p>
 <h2>With proof nothing got lost</h2>
 <p>Moving text between files by hand is the surest way to lose a line. So the handoff is done by a script, <code>peso_claude_md.py</code>, which uses no AI:</p>
@@ -177,12 +192,27 @@
 <li><code>verificar</code> checks that every line of the original is in the new file or in the history.</li>
 </ul>
 <p>Result: from 133 to 57 KB across all projects, from about 35,000 to about 15,000 tokens per session. Galera went from 51 to 5 KB.</p>
-<h2>The hook I haven't pasted yet</h2>
-<p>So it doesn't bloat again, I wrote two hooks: one that warns when a session opens if the file is over 6 KB, and another that archives extra Statuses on close. They're ready. They still need to be pasted into my settings, and that's on me: Claude can't edit its own permissions without me (and it's good that it can't). It's been on my to-do list since November 9.</p>
-<p>Meanwhile, the rule lives in my <a href="contexto-general.html">general file</a> and Claude follows it when closing. The hook is the belt; the written rule, the suspenders.</p>
+<h2>The Status moved out</h2>
+<p>So it wouldn't bloat again I wrote two automatic warnings, and in the previous version of this card I said I still had to install them. There was no need. In December I changed the structure, which is cheaper than policing it.</p>
+<p>The <code>CLAUDE.md</code> mixed two things that age at different speeds: the rules, which last months, and the status, which lasts a day. Galera's said the app was on version 189. It was on 209. Now they're two files:</p>
+<ul>
+<li><strong><code>CLAUDE.md</code></strong>: only rules that don't expire, 400 words at most. Galera's went from 1,002 to 550, so it's still over.</li>
+<li><strong><code>STATUS.md</code></strong>: today's stuff. Claude reads it when starting and rewrites it in full when closing.</li>
+</ul>
+<h2>What goes in <code>STATUS.md</code></h2>
+<p>Always the same six parts, in the same order:</p>
+<ol>
+<li><strong>Goal</strong>, and how we'll know it's been met (<a href="pedir-la-meta.html">it has its own card</a>).</li>
+<li><strong>Next step.</strong> Just one.</li>
+<li><strong>Decided</strong>, including what was ruled out and why.</li>
+<li><strong>Done.</strong></li>
+<li><strong>Ask me first</strong>: what Claude can't do without me.</li>
+<li><strong>Open.</strong></li>
+</ol>
+<p>The third one matters the most to me. Without the ruled-out options in view, each new session can propose again what we already threw away. I migrated nine projects in a day. The template is in the <a href="kit.html">kit</a>.</p>
 <p class="prompt-titulo">The prompt</p>
 
-<pre class="prompt"><button type="button" class="prompt__copy" data-copiado="Copied!">Copy</button><code>Measure how much each CLAUDE.md in my projects weighs and show me a table sorted from largest to smallest. For each one over 3 KB, propose how to leave a single Status, dated and 1.5 KB at most, and move the previous Statuses to a HISTORY.md next to it, verbatim, without summarizing. Before touching anything, make a backup copy. After moving, check with a script that no line of the original was lost. Show me the diff of each file and don't save anything until I approve it.
+<pre class="prompt"><button type="button" class="prompt__copy" data-copiado="Copied!">Copy</button><code>Measure how much each CLAUDE.md in my projects weighs and show me a table sorted from largest to smallest. Then split each one in three: CLAUDE.md, with rules that don't expire and 400 words at most; STATUS.md, with the template I'm attaching; and HISTORY.md, with the previous statuses, verbatim, without summarizing. Before accepting any fact in the status (a version, a pending item), check it against the repository. Before touching anything, make a backup copy. After moving, check with a script that no line of the original was lost. Show me the diff of each file and don't save anything until I approve it.
 </code></pre>
 <nav class="guia-pasos" aria-label="All cards" data-tema-fin="estado-liviano"><a class="sig-card" href="tareas.html"><small>Next card</small><b>Tasks that run on their own</b></a><p class="sig-idx"><a href="./">Guide index</a> · <a href="como-se-gasta.html">Go to the first card</a> · <a href="skills.html">← From repeated process to skill</a></p></nav>
       </div>

@@ -29,9 +29,9 @@ They're few on purpose. With more columns the file turns into a dashboard, and d
 
 ## The comparison
 
-My Wednesday [newsletter](newsletter.html) runs the script, adds the new row to the CSV and compares it with the previous week. I don't have to remember or open anything: it shows up in the same edition I already read, as one more [scheduled task](tareas.html). If something drifts past the target, it shows up there, without my going looking.
+My Wednesday [newsletter](newsletter.html) ran the script, added the new row to the CSV and compared it with the previous week. I didn't have to remember or open anything: it showed up in the same edition I already read, as one more [scheduled task](tareas.html). If something drifted past the target, it showed up there, without my going looking.
 
-There are three targets, written down before looking at the data so I couldn't fudge them afterward:
+There were three targets, written down before looking at the data so I couldn't fudge them afterward:
 
 - Opus under 40%.
 - Average context under 90k.
@@ -42,6 +42,12 @@ There are three targets, written down before looking at the data so I couldn't f
 Five weeks measured, and none met all three goals. Opus was 20, 15, 23, 57 and 57%: three good weeks and two that weren't. Average context stayed between 150k and 166k every week, almost double what I'd set. Rereading the conversation took between 47% and 59% of the spend each week.
 
 So, did it help? Yes, for what I said above: now I know how much, and it isn't a feeling. The two high-Opus weeks were of very long sessions (a batch of “I'm leaving, keep going” in one app and a 487-turn plan in another), and in the last one 60% of the spend fell on the weekend. With that I changed a setting (see [Which model and how much effort](modelos.html)) instead of writing another rule.
+
+## I stopped measuring
+
+The last row is from November 16. The [newsletter](newsletter.html) ran the script and, when I archived the newsletter, it went along with it. Nobody decided that: it was one piece hanging from another.
+
+So I can't say whether I spent more or less in December, and in a month with six sessions at once I'd like to know. If you're going to measure, have the script run on its own, without depending on anything you might switch off.
 
 ## What it measures and what it doesn't
 

@@ -2,6 +2,7 @@
 slug: criterio-diseno
 nivel: 3
 titulo: Pedirle criterio de diseño
+actualizado: 2027-01-01
 bajada: Una skill con las pautas de Apple como vara, y lo que encontró en una app mía mirada en un celular.
 ---
 
@@ -30,6 +31,12 @@ Todo esto lo vimos en un navegador con el ancho achicado. No lo probé en un cel
 ## Cuándo sirve y cuándo no
 
 Sirve cuando ya hay algo hecho y querés una crítica con fuente. No sirve para decidir qué construir; eso va antes, en la [entrevista](entrevista.html). Y no reemplaza a una persona usándolo. Si un amigo tarda diez segundos en encontrar un botón, ese dato vale más que cualquier cita de pauta.
+
+## La que uso ahora
+
+Después cambié de skill. Hoy la que tengo instalada para todos los proyectos es [impeccable](https://github.com/pbakaus/impeccable), que critica y corrige interfaces y trae una parte que es código: un detector que marca lo mecánico (contraste, texto que se desborda, imágenes rotas) sin gastar criterio en eso. La idea de la vara es la misma.
+
+Lo que sumé es una referencia propia. Mi app tiene su sistema de diseño en una sola página, con colores, tipografías y piezas. Claude lo lee antes de dibujar algo nuevo. Las pautas de Apple dicen qué es un buen botón; esa página dice cómo es un botón mío.
 
 ```text
 Revisá el diseño de esta app como lo haría la skill apple-design, mirándola a 375 píxeles de ancho. Elegí entre 8 y 12 archivos que definan la interfaz y decime cuáles elegiste. Para cada problema, citá la pauta de la que sale, el archivo y la línea, y qué cambiarías. Ordenalos por cuánto estorban a quien la usa. Aclará qué cosas no pudiste verificar sin un celular real. Proponé los cambios como diff y no guardes nada sin que lo apruebe.

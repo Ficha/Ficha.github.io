@@ -16,7 +16,7 @@ Armá mi newsletter semanal personal. Escribí en [idioma], con tono cercano y c
 - **2 tips de IA en general** útiles para [mi trabajo].
 
 ## 2. Para vos
-Para cada proyecto del mapa, leé SOLO la sección "Estado" de su `CLAUDE.md` y crucela con algo real (historial de cambios, fechas de archivos, calendario, [otras fuentes]). Si el Estado dice "pendiente" pero ya está hecho, decilo.
+Para cada proyecto del mapa, leé SOLO su `ESTADO.md` y cruzalo con algo real (historial de cambios, fechas de archivos, calendario, [otras fuentes]). Si el Estado dice "pendiente" pero ya está hecho, decilo.
 - Por proyecto: una línea de estado y **una** acción concreta para esta semana.
 - Fechas de los próximos 14 días: [entregas, vencimientos, convocatorias].
 - Cerrá con "Lo más importante de la semana" (1 o 2 cosas).

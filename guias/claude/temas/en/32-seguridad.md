@@ -1,7 +1,6 @@
 ---
 slug: seguridad
 nivel: 5
-nuevo: si
 titulo: A security review
 bajada: How I ask Claude to review my projects, what's worth looking for and what's better left unsaid.
 ---
